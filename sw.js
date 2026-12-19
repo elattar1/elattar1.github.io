@@ -20,6 +20,27 @@ const ASSETS = [
 
 const PRECACHED = new Set(ASSETS.map((a) => new URL(a, self.location.href).pathname));
 
+const VERSION = 'mcq-v3';
+const CACHE = VERSION;
+
+/* Everything listed here is downloaded once and then served from the cache,
+   so it keeps working with no network. Add new quiz pages here. */
+const ASSETS = [
+  './',
+  './index.html',
+  './gerd',
+  './git1',
+  './git2',
+  './git3',
+  './git4',
+  './git5',
+  './manifest.webmanifest',
+  './icon-192.png',
+  './icon-512.png'
+];
+
+const PRECACHED = new Set(ASSETS.map((a) => new URL(a, self.location.href).pathname));
+
 function markCached(res) {
   try {
     const headers = new Headers(res.headers);
