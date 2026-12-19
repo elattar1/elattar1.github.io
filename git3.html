@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MCQ — Irritable Bowel Syndrome</title>
+<style>
+:root{--ink:#14212b;--teal:#0f4c5c;--teal2:#16697a;--bg:#f4f7f8;--ok:#1e7a3c;--okbg:#e8f6ec;--bad:#a3231f;--badbg:#fdecea;--muted:#5b6b75;}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+.wrap{max-width:820px;margin:0 auto;padding:18px 16px 60px}
+header{background:linear-gradient(135deg,#0f4c5c,#16697a);color:#fff;border-radius:14px;padding:18px 20px;margin-bottom:16px}
+header h1{margin:0 0 4px;font-size:19px;letter-spacing:-.2px}
+header p{margin:0;font-size:13px;opacity:.9}
+.bar{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--muted);margin:0 2px 10px}
+.bar b{color:var(--teal)}
+.card{background:#fff;border-radius:14px;padding:18px 18px 16px;box-shadow:0 1px 3px rgba(0,0,0,.07),0 8px 24px rgba(15,76,92,.05)}
+.qnum{font-size:12px;font-weight:700;color:var(--teal2);letter-spacing:.4px;text-transform:uppercase;margin-bottom:6px}
+.qtext{font-size:15.5px;font-weight:600;margin-bottom:14px}
+.opt{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;background:#fff;border:1.5px solid #dbe4e8;border-radius:10px;padding:11px 13px;margin-bottom:9px;font-size:14.2px;cursor:pointer;transition:all .12s;color:var(--ink);font-family:inherit}
+.opt:hover:not(:disabled){border-color:var(--teal2);background:#f7fbfc}
+.opt .k{flex:0 0 22px;height:22px;border-radius:50%;background:#eef3f5;color:var(--teal);font-weight:700;font-size:12px;display:flex;align-items:center;justify-content:center}
+.opt:disabled{cursor:default}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}
+.opt.ok .k{background:var(--ok);color:#fff}
+.opt.bad{border-color:var(--bad);background:var(--badbg)}
+.opt.bad .k{background:var(--bad);color:#fff}
+.exp{display:none;margin-top:12px;padding:12px 14px;border-radius:10px;background:#f3f8f9;border-left:4px solid var(--teal2);font-size:13.8px}
+.exp.show{display:block}
+.exp b{color:var(--teal)}
+.nav{display:flex;justify-content:space-between;align-items:center;margin-top:14px;gap:10px}
+button.primary{background:var(--teal);color:#fff;border:0;border-radius:10px;padding:11px 18px;font-size:14px;font-weight:600;cursor:pointer}
+button.primary:disabled{opacity:.45;cursor:default}
+button.ghost{background:#fff;border:1.5px solid #dbe4e8;color:var(--teal);border-radius:10px;padding:10px 16px;font-size:13.5px;cursor:pointer}
+.dots{display:flex;gap:5px;flex-wrap:wrap}
+.dot{width:9px;height:9px;border-radius:50%;background:#dbe4e8}
+.dot.ok{background:var(--ok)} .dot.bad{background:var(--bad)} .dot.cur{outline:2px solid var(--teal2);outline-offset:1px}
+.result{display:none}
+.result.show{display:block}
+.score{font-size:40px;font-weight:800;color:var(--teal);margin:6px 0}
+.rline{font-size:13.5px;color:var(--muted);margin-bottom:4px}
+</style></head><body>
+<div class="wrap">
+<header><h1>Irritable Bowel Syndrome — MCQ</h1><p>27 questions · instant feedback with a line of explanation · works offline</p></header>
+<div class="bar"><span>Question <b id="qn">1</b> of <b id="qt">27</b></span><span>Score <b id="sc">0</b></span></div>
+<div class="dots" id="dots"></div>
+<div class="card" id="card">
+  <div class="qnum" id="qnum">Question 1</div>
+  <div class="qtext" id="qtext"></div>
+  <div id="opts"></div>
+  <div class="exp" id="exp"></div>
+  <div class="nav"><button class="ghost" id="prev">Back</button><button class="primary" id="next" disabled>Next</button></div>
+</div>
+<div class="card result" id="result">
+  <div class="qnum">Result</div>
+  <div class="score" id="scoreBig">0</div>
+  <div class="rline" id="verdict"></div>
+  <div class="rline" id="breakdown"></div>
+  <div class="nav"><button class="primary" id="restart">Restart</button></div>
+</div>
+</div>
+<script>
+const QS = [{"q": "A 28-year-old woman has recurrent periumbilical pain for one year, related to defecation, with alternating stool frequency and consistency. Which set of criteria establishes the diagnosis of IBS?", "o": ["Pain at least 1 day per week for 3 months plus 2 of: relation to defecation, change in frequency, change in consistency", "Pain every day for 6 months plus weight loss", "Pain plus rectal bleeding plus anaemia", "Diarrhoea for 4 weeks plus fever", "Pain plus abnormal colonoscopy"], "a": 0, "e": "Rome IV requires abdominal pain at least 1 day per week in the last 3 months, plus at least two of: relation to defecation, change in stool frequency, change in stool consistency."}, {"q": "Which of the following is NOT part of the Rome IV criteria for IBS?", "o": ["Change in consistency of stool", "Pain at least 1 day per week in the last 3 months", "Change in frequency of defecation", "Pain related to defecation", "Nocturnal diarrhoea waking the patient from sleep"], "a": 4, "e": "Nocturnal diarrhoea is an alarm feature suggesting organic disease, not part of Rome IV. The three supportive features are relation to defecation, change in frequency and change in consistency."}, {"q": "What proportion of adults and adolescents have symptoms consistent with IBS?", "o": ["10-20%", "40-50%", "More than 60%", "5%", "1-2%"], "a": 0, "e": "About 10-20% of adults and adolescents have symptoms consistent with IBS, with a female predominance."}, {"q": "Which pattern of IBS classification is correct?", "o": ["IBS-1, IBS-2, IBS-3", "IBS-A, IBS-B, IBS-C", "IBS-inflammatory and IBS-functional", "IBS-D, IBS-C, IBS-M", "IBS-acute and IBS-chronic only"], "a": 3, "e": "IBS is classified as diarrhoea predominant (IBS-D), constipation predominant (IBS-C) and mixed (IBS-M)."}, {"q": "A patient with IBS-D returns two years later with constipation. What does this mean?", "o": ["The original diagnosis was wrong", "He must have colorectal cancer", "He has developed a new disease", "Subtype switching is common: 75% change subtype and 29% switch between C and D within a year", "He needs immediate surgery"], "a": 3, "e": "Subtype switching is part of the natural history: 75% of patients change subtype and 29% switch between IBS-C and IBS-D over one year."}, {"q": "Which mechanism is considered central to IBS?", "o": ["Chronic pancreatic insufficiency", "Visceral hypersensitivity with overactive bowel nerves", "Chronic mucosal ulceration", "Bacterial invasion of the colon wall", "Autoimmune destruction of the myenteric plexus"], "a": 1, "e": "Visceral hypersensitivity is the core mechanism: bowel nerves are overactive, so normal gas and movement are perceived as excessive and painful. Drugs that reduce pain perception can help."}, {"q": "A patient developed IBS after a severe episode of Salmonella gastroenteritis. Which theory does this illustrate?", "o": ["Zollinger-Ellison syndrome", "Ischaemic colitis", "Coeliac disease", "Post-infectious IBS", "Autoimmune gastritis"], "a": 3, "e": "Some patients develop IBS after a severe GI infection such as Salmonella, Campylobacter or a virus. The mechanism is unclear and most patients have no such history."}, {"q": "Which foods commonly aggravate IBS symptoms by increasing intestinal gas?", "o": ["Plain toast and crackers", "Grilled chicken and fish", "White rice, bananas and applesauce", "Boiled potatoes and carrots", "Dairy products, legumes and cruciferous vegetables"], "a": 4, "e": "Dairy (lactose), legumes (beans) and cruciferous vegetables (broccoli, cauliflower, Brussels sprouts, cabbage) increase intestinal gas and can cause cramps."}, {"q": "Which of the following is a red flag in a patient with suspected IBS?", "o": ["Alternating bowel habit", "Pain related to stress", "Bloating relieved by defecation", "Mucus in stool", "Unintentional, unexplained weight loss"], "a": 4, "e": "Red flags include unintentional weight loss, rectal bleeding, family history of bowel or ovarian cancer, and a change in bowel habit for more than 6 weeks in a person over 60."}, {"q": "A 65-year-old man reports a change in bowel habit for 8 weeks. How should this be interpreted?", "o": ["A red flag requiring investigation, because a change over 6 weeks in a person over 60 is alarming", "Evidence of lactose intolerance", "Typical IBS, reassure", "Evidence of IBS-C only", "Normal ageing"], "a": 0, "e": "Bowel habit change for more than 6 weeks in a person over 60 is a red flag for colorectal cancer and requires investigation."}, {"q": "Which family history is specifically listed as a red flag in IBS assessment?", "o": ["Family history of diabetes", "Family history of asthma", "Family history of migraine", "Family history of hypothyroidism", "Family history of bowel or ovarian cancer"], "a": 4, "e": "A family history of bowel or ovarian cancer is a red flag, along with weight loss, rectal bleeding and change in bowel habit over 6 weeks in those over 60."}, {"q": "Which set of investigations should be done to exclude other diagnoses when IBS criteria are met?", "o": ["Stool ova and parasites plus faecal occult blood", "Abdominal ultrasound and CT", "FBC, ESR, CRP and coeliac antibodies (EMA or TTG)", "Thyroid function and hydrogen breath test", "Colonoscopy and barium enema"], "a": 2, "e": "FBC, ESR, CRP and coeliac serology (EMA or TTG) are recommended. Colonoscopy, barium enema, TFT, stool studies, occult blood and hydrogen breath test are not necessary when criteria are met."}, {"q": "Why should coeliac serology be checked even in a patient with constipation?", "o": ["It replaces colonoscopy", "It diagnoses lactose intolerance", "Coeliac disease can present with constipation", "Coeliac serology is a screening test for cancer", "Coeliac disease always causes diarrhoea"], "a": 2, "e": "Coeliac disease can present with constipation, not only diarrhoea, so TTG and EMA should be checked."}, {"q": "Which test is NOT necessary to confirm IBS when the diagnostic criteria are met?", "o": ["Colonoscopy", "CRP", "ESR", "Full blood count", "Coeliac antibodies"], "a": 0, "e": "Colonoscopy is not necessary when the Rome criteria are met and there are no red flags. It is reserved for alarm features or screening indications."}, {"q": "What proportion of the population has a colonic adenoma, and when does screening start?", "o": ["35%; at 45 years", "10%; at 70 years", "22%; at 50 years, or 40 with a family history", "50%; at 30 years", "5%; at 60 years"], "a": 2, "e": "About 22% of the population has a colonic adenoma, which is pre-cancerous. Screening starts at 50 years, or 40 with a family history."}, {"q": "Which dietary fibre is effective for global symptoms and abdominal pain in IBS?", "o": ["Only cellulose", "Soluble fibre", "Insoluble fibre", "No fibre at all", "Only wheat bran"], "a": 1, "e": "Soluble fibre is effective for global symptoms and abdominal pain, while insoluble fibre may worsen bloating."}, {"q": "What is the recommendation about IgG-based food elimination diets in IBS?", "o": ["Not recommended", "Equivalent to a gluten-free diet", "Strongly recommended", "Recommended only in IBS-D", "Recommended for all patients with bloating"], "a": 0, "e": "Food elimination diets based on IgG antibodies are not recommended, and gluten-free diets are not recommended routinely."}, {"q": "A trial of a wheat-free diet in IBS may benefit approximately:", "o": ["60%", "90%", "10%", "30%", "5%"], "a": 3, "e": "Up to 30% of patients may benefit from a wheat-free diet; some respond to lactose exclusion, and excess sorbitol should be avoided."}, {"q": "What is the recommendation about probiotics in IBS?", "o": ["A specific strain (Lactobacillus GG) is recommended", "They are contraindicated", "They may be effective, but no specific species or strain can be recommended", "They replace antibiotics", "They cure IBS permanently"], "a": 2, "e": "Probiotics may be effective for global symptoms and abdominal pain, but no specific species or strain can be recommended."}, {"q": "Which drug is first-line for diarrhoea in IBS?", "o": ["Polyethylene glycol", "Rifaximin", "Linaclotide", "Loperamide", "Amitriptyline"], "a": 3, "e": "Loperamide may be effective for diarrhoea. Peppermint oil and antispasmodics help pain, and polyethylene glycol helps constipation."}, {"q": "Which drug is first-line for constipation in IBS?", "o": ["5-HT3 antagonist", "Eluxadoline", "Loperamide", "Rifaximin", "Polyethylene glycol"], "a": 4, "e": "Polyethylene glycol may be effective for constipation, while loperamide is for diarrhoea and antispasmodics for pain."}, {"q": "What is the role of tricyclic antidepressants and SSRIs in IBS?", "o": ["They cure the underlying inflammation", "They act as gut-brain neuromodulators, reducing pain perception even in non-depressed patients", "They are first-line for diarrhoea only", "They are used only in patients with major depression", "They replace dietary therapy"], "a": 1, "e": "TCAs and SSRIs act as gut-brain neuromodulators: they reduce pain perception, often at doses lower than those used for depression."}, {"q": "Which drug is a second-line agent for IBS with constipation?", "o": ["Rifaximin", "Loperamide", "Eluxadoline", "Linaclotide", "Peppermint oil"], "a": 3, "e": "Linaclotide, lubiprostone, plecanatide, tenapanor and tegaserod are second-line agents for IBS-C. Eluxadoline is for diarrhoea."}, {"q": "Which antibiotic is sometimes used in IBS and acts in the gut lumen?", "o": ["Metronidazole", "Amoxicillin", "Rifaximin", "Clarithromycin", "Ciprofloxacin"], "a": 2, "e": "Rifaximin is a non-absorbable antibiotic acting in the gut lumen; its mechanism in IBS remains uncertain."}, {"q": "Which psychological therapies may be effective for global symptoms in IBS?", "o": ["Electroconvulsive therapy", "IBS-specific cognitive behavioural therapy and gut-directed hypnotherapy", "Only relaxation without structure", "Psychoanalysis and group therapy", "Only pharmacotherapy"], "a": 1, "e": "IBS-specific CBT and gut-directed hypnotherapy may be effective for global symptoms; severe or refractory cases need a multidisciplinary approach."}, {"q": "Which finding would argue AGAINST a diagnosis of IBS?", "o": ["Bloating", "Normal colonoscopy", "Pain relieved by defecation", "Anaemia and weight loss", "Alternating bowel habit"], "a": 3, "e": "Anaemia and weight loss suggest organic disease such as IBD or malignancy and argue against IBS, which does not cause anaemia or weight loss."}, {"q": "A 30-year-old man has IBS with bloating and pain. Which statement about dietary advice is correct?", "o": ["IgG antibody testing should guide elimination", "Fasting is recommended", "All patients should follow a strict gluten-free diet", "Dietary advice should be given under the guidance of a dietitian to prevent nutritional deficiencies", "Insoluble fibre should be increased in everyone"], "a": 3, "e": "Dietary advice should be implemented under a dietitian's guidance to prevent deficiencies from restrictive diets; gluten-free is not routine and IgG testing is not recommended."}];
+let i=0, answered=new Array(QS.length).fill(null), score=0;
+const LET='ABCDE';
+const $=id=>document.getElementById(id);
+function renderDots(){
+  $('dots').innerHTML = QS.map((q,k)=>{
+    let c='dot'; if(answered[k]!==null) c+= (answered[k]===QS[k].a?' ok':' bad'); if(k===i) c+=' cur';
+    return '<span class="'+c+'"></span>';
+  }).join('');
+}
+function render(){
+  const q=QS[i];
+  $('qn').textContent=i+1; $('qt').textContent=QS.length;
+  $('qnum').textContent='Question '+(i+1);
+  $('qtext').textContent=q.q;
+  $('sc').textContent=score;
+  const box=$('opts'); box.innerHTML='';
+  q.o.forEach((o,k)=>{
+    const b=document.createElement('button');
+    b.className='opt'; b.innerHTML='<span class="k">'+LET[k]+'</span><span>'+o+'</span>';
+    b.onclick=()=>pick(k);
+    box.appendChild(b);
+  });
+  const a=answered[i];
+  if(a!==null){
+    [...box.children].forEach((b,k)=>{
+      b.disabled=true;
+      if(k===q.a) b.classList.add('ok');
+      if(k===a && a!==q.a) b.classList.add('bad');
+    });
+    const e=$('exp'); e.innerHTML='<b>'+(a===q.a?'Correct.':'Correct answer: '+LET[q.a]+'.')+'</b> '+q.e; e.classList.add('show');
+    $('next').disabled=false;
+    $('next').textContent = (i===QS.length-1)?'See result':'Next';
+  } else {
+    $('exp').classList.remove('show'); $('next').disabled=true; $('next').textContent='Next';
+  }
+  $('prev').disabled = (i===0);
+  renderDots();
+}
+function pick(k){
+  if(answered[i]!==null) return;
+  answered[i]=k; if(k===QS[i].a) score++;
+  render();
+}
+$('next').onclick=()=>{
+  if(i<QS.length-1){ i++; render(); window.scrollTo({top:0,behavior:'smooth'}); }
+  else showResult();
+};
+$('prev').onclick=()=>{ if(i>0){ i--; render(); } };
+$('restart').onclick=()=>{
+  i=0; score=0; answered=new Array(QS.length).fill(null);
+  $('result').classList.remove('show'); $('card').style.display='';
+  render();
+};
+function showResult(){
+  $('card').style.display='none';
+  $('result').classList.add('show');
+  $('scoreBig').textContent=score+' / '+QS.length;
+  const pct=Math.round(score*100/QS.length);
+  let v = pct>=85?'Excellent, you are exam ready.':pct>=70?'Good. Review the ones you missed.':pct>=50?'Fair. Go back to the notes and the Samry sheet.':'Weak. Re-listen to the record, then retry.';
+  $('verdict').textContent=pct+'% · '+v;
+  const missed=QS.map((q,k)=>answered[k]!==q.a?k+1:0).filter(x=>x);
+  $('breakdown').textContent = missed.length? ('Review these questions: '+missed.join(', ')) : 'All answers correct.';
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+render();
+</script></body></html>

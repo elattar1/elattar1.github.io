@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MCQ — Peptic Ulcer Disease and Gastritis</title>
+<style>
+:root{--ink:#14212b;--teal:#0f4c5c;--teal2:#16697a;--bg:#f4f7f8;--ok:#1e7a3c;--okbg:#e8f6ec;--bad:#a3231f;--badbg:#fdecea;--muted:#5b6b75;}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+.wrap{max-width:820px;margin:0 auto;padding:18px 16px 60px}
+header{background:linear-gradient(135deg,#0f4c5c,#16697a);color:#fff;border-radius:14px;padding:18px 20px;margin-bottom:16px}
+header h1{margin:0 0 4px;font-size:19px;letter-spacing:-.2px}
+header p{margin:0;font-size:13px;opacity:.9}
+.bar{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--muted);margin:0 2px 10px}
+.bar b{color:var(--teal)}
+.card{background:#fff;border-radius:14px;padding:18px 18px 16px;box-shadow:0 1px 3px rgba(0,0,0,.07),0 8px 24px rgba(15,76,92,.05)}
+.qnum{font-size:12px;font-weight:700;color:var(--teal2);letter-spacing:.4px;text-transform:uppercase;margin-bottom:6px}
+.qtext{font-size:15.5px;font-weight:600;margin-bottom:14px}
+.opt{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;background:#fff;border:1.5px solid #dbe4e8;border-radius:10px;padding:11px 13px;margin-bottom:9px;font-size:14.2px;cursor:pointer;transition:all .12s;color:var(--ink);font-family:inherit}
+.opt:hover:not(:disabled){border-color:var(--teal2);background:#f7fbfc}
+.opt .k{flex:0 0 22px;height:22px;border-radius:50%;background:#eef3f5;color:var(--teal);font-weight:700;font-size:12px;display:flex;align-items:center;justify-content:center}
+.opt:disabled{cursor:default}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}
+.opt.ok .k{background:var(--ok);color:#fff}
+.opt.bad{border-color:var(--bad);background:var(--badbg)}
+.opt.bad .k{background:var(--bad);color:#fff}
+.exp{display:none;margin-top:12px;padding:12px 14px;border-radius:10px;background:#f3f8f9;border-left:4px solid var(--teal2);font-size:13.8px}
+.exp.show{display:block}
+.exp b{color:var(--teal)}
+.nav{display:flex;justify-content:space-between;align-items:center;margin-top:14px;gap:10px}
+button.primary{background:var(--teal);color:#fff;border:0;border-radius:10px;padding:11px 18px;font-size:14px;font-weight:600;cursor:pointer}
+button.primary:disabled{opacity:.45;cursor:default}
+button.ghost{background:#fff;border:1.5px solid #dbe4e8;color:var(--teal);border-radius:10px;padding:10px 16px;font-size:13.5px;cursor:pointer}
+.dots{display:flex;gap:5px;flex-wrap:wrap}
+.dot{width:9px;height:9px;border-radius:50%;background:#dbe4e8}
+.dot.ok{background:var(--ok)} .dot.bad{background:var(--bad)} .dot.cur{outline:2px solid var(--teal2);outline-offset:1px}
+.result{display:none}
+.result.show{display:block}
+.score{font-size:40px;font-weight:800;color:var(--teal);margin:6px 0}
+.rline{font-size:13.5px;color:var(--muted);margin-bottom:4px}
+</style></head><body>
+<div class="wrap">
+<header><h1>Peptic Ulcer Disease and Gastritis — MCQ</h1><p>30 questions · instant feedback with a line of explanation · works offline</p></header>
+<div class="bar"><span>Question <b id="qn">1</b> of <b id="qt">30</b></span><span>Score <b id="sc">0</b></span></div>
+<div class="dots" id="dots"></div>
+<div class="card" id="card">
+  <div class="qnum" id="qnum">Question 1</div>
+  <div class="qtext" id="qtext"></div>
+  <div id="opts"></div>
+  <div class="exp" id="exp"></div>
+  <div class="nav"><button class="ghost" id="prev">Back</button><button class="primary" id="next" disabled>Next</button></div>
+</div>
+<div class="card result" id="result">
+  <div class="qnum">Result</div>
+  <div class="score" id="scoreBig">0</div>
+  <div class="rline" id="verdict"></div>
+  <div class="rline" id="breakdown"></div>
+  <div class="nav"><button class="primary" id="restart">Restart</button></div>
+</div>
+</div>
+<script>
+const QS = [{"q": "A 35-year-old man has epigastric pain relieved by food, night pain and a black tarry stool. Which statement best defines a peptic ulcer?", "o": ["A polypoid growth of the gastric mucosa", "Superficial inflammation of the gastric mucosa", "A break in the mucosa in an area exposed to acid and pepsin", "Dilatation of the gastric veins", "Ischaemic necrosis of the whole stomach wall"], "a": 2, "e": "A peptic ulcer is a break in the mucosa in a part of the GIT exposed to acid and pepsin: stomach, duodenum or oesophagus. Superficial inflammation is gastritis, not ulcer."}, {"q": "Which organism is the commonest cause of duodenal ulcer?", "o": ["Candida albicans", "Campylobacter jejuni", "Clostridium difficile", "Escherichia coli", "Helicobacter pylori"], "a": 4, "e": "H. pylori accounts for about 92% of duodenal ulcers. NSAIDs account for about 5%, and other causes 1-2%."}, {"q": "A 62-year-old woman on long-term ibuprofen for osteoarthritis has a gastric ulcer. Which is the commonest cause of gastric ulcer?", "o": ["Zollinger-Ellison syndrome", "Smoking", "NSAIDs", "Gastric carcinoma", "H. pylori"], "a": 2, "e": "In gastric ulcer the commonest cause is NSAIDs (about 25%), while H. pylori accounts for about 70% of the remaining cases; the lecture frames GU as primarily an NSAID-related ulcer, and DU as primarily H. pylori-related."}, {"q": "How much more common is duodenal ulcer than gastric ulcer?", "o": ["Ten times as common", "Three times as common", "Four times as common", "Equally common", "Twice as common"], "a": 2, "e": "Duodenal ulcer is four times more common than gastric ulcer, usually affects ages 25-50, and is more common in males (4:1)."}, {"q": "Which age group is typical for gastric ulcer?", "o": ["Only after 80 years", "Children under 10", "25-50 years", "15-25 years", "Beyond the sixth decade"], "a": 4, "e": "Gastric ulcer usually occurs beyond the sixth decade, while duodenal ulcer occurs at 25-50 years."}, {"q": "Where is a duodenal ulcer most commonly located?", "o": ["The first part of the duodenum", "The second part of the duodenum", "The lesser curvature of the stomach", "The gastric antrum", "The jejunum"], "a": 0, "e": "Duodenal ulcer is most common in the first part of the duodenum. Gastric ulcer is most common along the lesser curvature and pyloric antrum."}, {"q": "Which pattern of pain is typical of duodenal ulcer?", "o": ["Pain unrelated to meals", "Pain that starts with eating and improves with fasting", "Pain only after fatty meals", "Pain on swallowing", "Pain relieved by food, with frequent night pain"], "a": 4, "e": "Duodenal ulcer shows a pain-food relief pattern: eating relieves the pain, and night pain is common."}, {"q": "A 66-year-old man has epigastric pain that begins with eating, vomiting and 6 kg weight loss. Which is the most likely diagnosis?", "o": ["Acute pancreatitis", "Duodenal ulcer", "Gastric ulcer", "Gastro-oesophageal reflux disease", "Irritable bowel syndrome"], "a": 2, "e": "A food-pain pattern with vomiting, weight loss and age beyond the sixth decade points to gastric ulcer. Malignancy must be excluded by biopsy."}, {"q": "Which statement about the histological structure of a chronic peptic ulcer is correct?", "o": ["It has two layers: mucosa and muscle", "It never leaves a scar", "It is lined by normal gastric epithelium", "It has four layers: necrotic, exudative, granulation tissue and cicatrisation", "It has a single fibrous layer only"], "a": 3, "e": "A chronic ulcer has four histological layers: necrotic, exudative, granulation tissue and cicatrisation (fibrosis)."}, {"q": "Which complication must be excluded in every gastric ulcer but is not a concern in duodenal ulcer?", "o": ["Perforation", "Anaemia", "Malignant transformation", "Bleeding", "Obstruction"], "a": 2, "e": "Gastric ulcer can undergo malignant transformation in less than 1% of cases, so every gastric ulcer is biopsied and followed up. Duodenal ulcer does not become malignant."}, {"q": "A patient with a known duodenal ulcer develops sudden severe abdominal pain with a board-like abdomen. What is the most likely complication?", "o": ["Fistula to the colon", "Perforation", "Bleeding", "Obstruction", "Malignant change"], "a": 1, "e": "Sudden severe pain with board-like rigidity suggests perforation, the commonest complication of duodenal ulcer. It is a surgical emergency."}, {"q": "Which investigation most rapidly confirms a perforated peptic ulcer in the emergency department?", "o": ["Abdominal ultrasound", "Erect chest X-ray showing air under the diaphragm", "Barium meal", "Urea breath test", "Upper GI endoscopy"], "a": 1, "e": "An erect chest X-ray showing pneumoperitoneum (air under the diaphragm) supports perforation. Endoscopy is avoided because it delays surgery and may worsen contamination."}, {"q": "How does H. pylori increase acid-related mucosal damage?", "o": ["It loosens tight cellular junctions, allowing acid back-diffusion", "It blocks prostaglandin receptors", "It increases gastric mucus production", "It neutralises gastric acid", "It secretes hydrochloric acid directly"], "a": 0, "e": "H. pylori disrupts the mucus barrier, causes direct inflammation and loosens tight junctions, increasing back-diffusion of acid. It does not secrete acid."}, {"q": "Schwarz's dictum 'no acid, no ulcer' was modified after the discovery of H. pylori to which statement?", "o": ["No gastrin, no ulcer", "No NSAIDs, no ulcer", "No H. pylori, no ulcer", "No smoking, no ulcer", "No stress, no ulcer"], "a": 2, "e": "After Marshall's description of H. pylori, the dictum became 'no H. pylori, no ulcer', and PUD came to be regarded as a simple infectious disease."}, {"q": "In which of the following is testing and treating H. pylori clearly established?", "o": ["Gastro-oesophageal reflux disease", "Asymptomatic NSAID users", "Active peptic ulcer", "All patients with bloating", "Non-ulcer dyspepsia"], "a": 2, "e": "Established indications include active peptic ulcer, past ulcer or gastric MALT lymphoma, after endoscopic resection of early gastric cancer, and uninvestigated dyspepsia. Non-ulcer dyspepsia, GERD and NSAID users are controversial."}, {"q": "Which non-invasive test confirms ACTIVE H. pylori infection?", "o": ["Barium meal", "Serum gastrin", "IgG antibodies", "Abdominal ultrasound", "Urea breath test"], "a": 4, "e": "The urea breath test measures active infection. Antibodies remain positive for months and cannot distinguish old from current infection."}, {"q": "A patient completed H. pylori eradication therapy 2 weeks ago. Which test is appropriate NOW to confirm eradication?", "o": ["Urea breath test at least 4 weeks after therapy, with the PPI stopped", "IgG antibodies", "Urea breath test now", "Serum gastrin", "Barium meal"], "a": 0, "e": "Eradication is confirmed at least four weeks after therapy, and the PPI should be stopped about two weeks before the breath test because it can cause a false negative."}, {"q": "Which regimen matches the lecture for H. pylori eradication?", "o": ["A single antibiotic for 5 days", "Two PPIs for 3 days", "A PPI alone for 4 weeks", "Two antimicrobials plus a PPI or P-CAB for 10 days to 2 weeks", "Bismuth alone for 6 weeks"], "a": 3, "e": "Two antimicrobials (clarithromycin, metronidazole, levofloxacin or amoxicillin) plus a PPI or P-CAB, for 10 days to 2 weeks."}, {"q": "By which mechanism do NSAIDs cause peptic ulceration?", "o": ["Increased mucus production", "Blockade of the mucus barrier by bismuth", "Inhibition of cyclo-oxygenase, reducing mucosal prostaglandin synthesis", "Direct acid secretion", "Stimulation of gastrin release"], "a": 2, "e": "NSAIDs inhibit cyclo-oxygenase, decreasing prostaglandin synthesis and impairing mucosal defences. Prostaglandins normally increase mucus and bicarbonate, reduce acid and maintain blood flow."}, {"q": "Daily NSAID use increases the risk of gastric ulcer formation by approximately:", "o": ["5-fold", "8-fold", "40-fold", "20-fold", "2-fold"], "a": 2, "e": "Daily NSAIDs cause a 40-fold increase in gastric ulcer and an 8-fold increase in duodenal ulcer formation; long-term use is associated with a 20% incidence of mucosal ulceration."}, {"q": "A 40-year-old man has multiple recurrent duodenal ulcers, diarrhoea and a high fasting serum gastrin. What is the most likely diagnosis?", "o": ["Autoimmune gastritis", "Crohn's disease", "Irritable bowel syndrome", "Zollinger-Ellison syndrome", "Coeliac disease"], "a": 3, "e": "Zollinger-Ellison syndrome is a gastrin-secreting pancreatic tumour causing acid hypersecretion, multiple or atypical ulcers and diarrhoea."}, {"q": "What is the usual daily dose of a PPI in uncomplicated peptic ulcer disease?", "o": ["20 mg", "40 mg", "10 mg", "160 mg", "80 mg"], "a": 1, "e": "The usual dose is 40 mg per day, taken about 30 minutes before food. In bleeding, a high dose is given intravenously."}, {"q": "Which statement about potassium-competitive acid blockers (P-CABs) is correct?", "o": ["They are contraindicated in all patients with ulcers", "They irreversibly block the proton pump and are activated by acid", "They neutralise acid in the lumen like antacids", "They reversibly inhibit gastric H+/K+-ATPase; vonoprazan was developed after SCH28080 caused hepatic toxicity", "They act only on H2 receptors"], "a": 3, "e": "P-CABs reversibly inhibit gastric H+/K+-ATPase. SCH28080, the first compound, caused hepatic toxicity, so the molecule was modified to reduce toxicity and CYP2C19 dependence, producing vonoprazan."}, {"q": "Which of the following is NOT an indication for surgery in peptic ulcer disease?", "o": ["Loss of 50% or more of blood volume from prolonged bleeding", "Failure of medical and endoscopic haemostasis with recurrent bleeding", "Life-threatening haemorrhage not responding to resuscitation", "Presence of H. pylori infection alone", "A second hospitalisation for ulcer haemorrhage"], "a": 3, "e": "The five surgical indications are: uncontrolled life-threatening haemorrhage, failure of medical plus endoscopic haemostasis, a coexisting surgical reason (perforation, obstruction, malignancy), loss of 50% or more of blood volume, and a second hospitalisation for ulcer bleeding. H. pylori alone is treated medically."}, {"q": "A 60-year-old man has a gastric ulcer reported as benign on biopsy. What is the correct next step?", "o": ["Start steroids", "Arrange barium meal only", "Reassure and discharge", "Repeat endoscopy with biopsy after a course of PPI", "Give antibiotics for 3 days and stop"], "a": 3, "e": "A gastric ulcer requires biopsy and follow-up endoscopy after treatment, because malignancy may be missed on the first biopsy and can mimic a benign ulcer."}, {"q": "Which type of gastritis is associated with vitamin B12 deficiency and pernicious anaemia?", "o": ["Autoimmune gastritis affecting the body of the stomach", "H. pylori antral gastritis", "Stress gastritis", "Bile reflux gastritis", "Eosinophilic gastritis"], "a": 0, "e": "Autoimmune gastritis affects the body of the stomach, destroying parietal cells and intrinsic factor, leading to vitamin B12 deficiency and pernicious anaemia."}, {"q": "Which patient with a gastric ulcer has the highest priority for urgent endoscopy?", "o": ["A 35-year-old with a single episode of vomiting", "A 25-year-old with dyspepsia for 3 days", "A 30-year-old with heartburn after coffee", "A 22-year-old with bloating after meals", "A 68-year-old with weight loss, vomiting and anaemia"], "a": 4, "e": "Age over 45-50 with weight loss, vomiting and anaemia are red flags that require urgent endoscopy to exclude malignancy."}, {"q": "A 30-year-old man with a duodenal ulcer and a positive urea breath test asks how he acquired H. pylori. Which statement is most accurate?", "o": ["It is transmitted by mosquito bites", "It arises from gastric acid itself", "It is caused by NSAID use", "It is transmitted mainly by faecal-oral and oral-oral routes, often in childhood", "It is inherited genetically"], "a": 3, "e": "H. pylori is transmitted mainly by oral-oral and faecal-oral routes, especially in childhood, and is commoner in developing countries and crowded settings."}, {"q": "Which statement about the clinical course of duodenal ulcer is correct?", "o": ["It causes marked weight loss", "There is marked seasonal variation and symptoms are worse under stress", "Vomiting is a cardinal feature", "Symptoms are constant throughout the year", "It occurs mainly in labouring groups"], "a": 1, "e": "Duodenal ulcer shows marked seasonal variation and occurs more in people under stress. Weight loss and vomiting are features of gastric ulcer, which is commoner in labouring groups."}, {"q": "Which combination correctly lists defensive factors of the gastric mucosa?", "o": ["Mucus-bicarbonate barrier, apical membrane barrier, mucosal blood flow, prostaglandins, epithelial restitution", "Parietal cells, chief cells, G cells, D cells", "Acid, pepsin, H. pylori, NSAIDs", "Bile salts, alcohol, smoking, stress", "Gastrin, histamine, acetylcholine, pepsinogen"], "a": 0, "e": "Defensive factors are the mucus-bicarbonate barrier, the apical membrane barrier, mucosal blood flow, prostaglandins and epithelial cell restitution. The other list contains aggressive factors."}];
+let i=0, answered=new Array(QS.length).fill(null), score=0;
+const LET='ABCDE';
+const $=id=>document.getElementById(id);
+function renderDots(){
+  $('dots').innerHTML = QS.map((q,k)=>{
+    let c='dot'; if(answered[k]!==null) c+= (answered[k]===QS[k].a?' ok':' bad'); if(k===i) c+=' cur';
+    return '<span class="'+c+'"></span>';
+  }).join('');
+}
+function render(){
+  const q=QS[i];
+  $('qn').textContent=i+1; $('qt').textContent=QS.length;
+  $('qnum').textContent='Question '+(i+1);
+  $('qtext').textContent=q.q;
+  $('sc').textContent=score;
+  const box=$('opts'); box.innerHTML='';
+  q.o.forEach((o,k)=>{
+    const b=document.createElement('button');
+    b.className='opt'; b.innerHTML='<span class="k">'+LET[k]+'</span><span>'+o+'</span>';
+    b.onclick=()=>pick(k);
+    box.appendChild(b);
+  });
+  const a=answered[i];
+  if(a!==null){
+    [...box.children].forEach((b,k)=>{
+      b.disabled=true;
+      if(k===q.a) b.classList.add('ok');
+      if(k===a && a!==q.a) b.classList.add('bad');
+    });
+    const e=$('exp'); e.innerHTML='<b>'+(a===q.a?'Correct.':'Correct answer: '+LET[q.a]+'.')+'</b> '+q.e; e.classList.add('show');
+    $('next').disabled=false;
+    $('next').textContent = (i===QS.length-1)?'See result':'Next';
+  } else {
+    $('exp').classList.remove('show'); $('next').disabled=true; $('next').textContent='Next';
+  }
+  $('prev').disabled = (i===0);
+  renderDots();
+}
+function pick(k){
+  if(answered[i]!==null) return;
+  answered[i]=k; if(k===QS[i].a) score++;
+  render();
+}
+$('next').onclick=()=>{
+  if(i<QS.length-1){ i++; render(); window.scrollTo({top:0,behavior:'smooth'}); }
+  else showResult();
+};
+$('prev').onclick=()=>{ if(i>0){ i--; render(); } };
+$('restart').onclick=()=>{
+  i=0; score=0; answered=new Array(QS.length).fill(null);
+  $('result').classList.remove('show'); $('card').style.display='';
+  render();
+};
+function showResult(){
+  $('card').style.display='none';
+  $('result').classList.add('show');
+  $('scoreBig').textContent=score+' / '+QS.length;
+  const pct=Math.round(score*100/QS.length);
+  let v = pct>=85?'Excellent, you are exam ready.':pct>=70?'Good. Review the ones you missed.':pct>=50?'Fair. Go back to the notes and the Samry sheet.':'Weak. Re-listen to the record, then retry.';
+  $('verdict').textContent=pct+'% · '+v;
+  const missed=QS.map((q,k)=>answered[k]!==q.a?k+1:0).filter(x=>x);
+  $('breakdown').textContent = missed.length? ('Review these questions: '+missed.join(', ')) : 'All answers correct.';
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+render();
+</script></body></html>

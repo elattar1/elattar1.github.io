@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GERD &amp; Dysphagia — Interactive MCQs (25 questions)</title>
+<style>
+:root{--navy:#0b3d5c;--blue:#1d7fae;--green:#1e7d4f;--red:#b3261e;--bg:#eef4f8;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);font-family:"Segoe UI",system-ui,-apple-system,"Noto Sans",sans-serif;color:#14202b;}
+header{position:sticky;top:0;z-index:5;background:linear-gradient(135deg,#0b3d5c,#14648b);color:#fff;padding:14px 18px;box-shadow:0 3px 14px rgba(0,0,0,.18);}
+h1{margin:0;font-size:19px;letter-spacing:-.2px}
+.sub{font-size:12.5px;opacity:.85;margin-top:3px}
+.bar{display:flex;gap:10px;align-items:center;margin-top:9px;flex-wrap:wrap;font-size:13px}
+.pill{background:rgba(255,255,255,.16);padding:5px 11px;border-radius:20px;font-weight:600}
+.pill b{font-size:15px}
+button.act{background:#fff;color:var(--navy);border:0;padding:6px 12px;border-radius:20px;font-weight:700;font-size:12.5px;cursor:pointer}
+button.act:hover{background:#dcecf5}
+main{max-width:900px;margin:18px auto 60px;padding:0 14px}
+.card{background:#fff;border-radius:12px;padding:16px 18px;margin-bottom:14px;box-shadow:0 1px 6px rgba(11,61,92,.09);border-left:5px solid var(--blue)}
+.card.ok{border-left-color:var(--green)}
+.card.no{border-left-color:var(--red)}
+.qhead{display:flex;align-items:center;gap:9px;margin-bottom:7px}
+.qnum{background:var(--navy);color:#fff;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:700}
+.tag{font-size:11px;color:#5b7385;text-transform:uppercase;letter-spacing:.6px}
+.stem{margin:0 0 11px;font-size:14.6px;line-height:1.5}
+.opts{display:flex;flex-direction:column;gap:7px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;background:#f7fafc;border:1.5px solid #dbe6ee;border-radius:9px;padding:9px 11px;font-size:13.8px;line-height:1.42;cursor:pointer;font-family:inherit;color:inherit;transition:.12s}
+.opt:hover:not(:disabled){background:#eaf3f9;border-color:#9ec6dc}
+.opt .letter{font-weight:800;color:var(--blue);min-width:15px}
+.opt.right{background:#e7f6ee;border-color:var(--green)}
+.opt.right .letter{color:var(--green)}
+.opt.wrong{background:#fdeceb;border-color:var(--red)}
+.opt.wrong .letter{color:var(--red)}
+.opt:disabled{cursor:default;opacity:1}
+.fb{display:none;margin-top:11px;font-size:13.4px;line-height:1.55;padding:10px 12px;border-radius:9px;background:#f3f8fb;border-left:4px solid var(--blue)}
+.fb.show{display:block}
+.fb .verdict{font-weight:800;display:block;margin-bottom:4px}
+.fb.good .verdict{color:var(--green)} .fb.bad .verdict{color:var(--red)}
+footer{text-align:center;font-size:12px;color:#5b7385;padding:0 14px 30px}
+</style></head><body>
+<header>
+  <h1>GERD &amp; Dysphagia — Interactive MCQs</h1>
+  <div class="sub">Internal Medicine · Lecture 10 · 25 questions — click an option to see the answer and why</div>
+  <div class="bar">
+    <span class="pill">Score <b id="score">0</b>/25</span>
+    <span class="pill">Answered <b id="done">0</b></span>
+    <button class="act" id="reset">Reset</button>
+    <button class="act" id="reveal">Show all answers</button>
+  </div>
+</header>
+<main><section class="card" id="q1">
+  <div class="qhead"><span class="qnum">1</span><span class="tag">Definition</span></div>
+  <p class="stem">A 34-year-old woman complains of burning retrosternal discomfort twice most weeks for the past 8 months. It comes after large meals, wakes her at night, and makes her avoid going out for dinner. Endoscopy and physical examination are normal. Which single feature establishes that she has gastro-oesophageal reflux disease rather than physiological reflux?</p>
+  <div class="opts"><button class="opt" data-q="0" data-o="0"><span class="letter">A</span><span class="txt">The burning character of the discomfort</span></button><button class="opt" data-q="0" data-o="1"><span class="letter">B</span><span class="txt">The relation of the symptom to meals</span></button><button class="opt" data-q="0" data-o="2"><span class="letter">C</span><span class="txt">The frequency and the adverse effect on her well-being</span></button><button class="opt" data-q="0" data-o="3"><span class="letter">D</span><span class="txt">The absence of endoscopic findings</span></button><button class="opt" data-q="0" data-o="4"><span class="letter">E</span><span class="txt">The relief she gets from drinking milk</span></button></div>
+  <div class="fb" id="fb0"></div>
+</section><section class="card" id="q2">
+  <div class="qhead"><span class="qnum">2</span><span class="tag">When to investigate</span></div>
+  <p class="stem">A 61-year-old man has a 3-year history of heartburn that responds to omeprazole and returns whenever he stops it. He now reports a persistent dry cough and hoarseness for 4 months. He has never had dysphagia, bleeding or weight loss. What is the most appropriate next step?</p>
+  <div class="opts"><button class="opt" data-q="1" data-o="0"><span class="letter">A</span><span class="txt">Continue the PPI and review him in 6 months</span></button><button class="opt" data-q="1" data-o="1"><span class="letter">B</span><span class="txt">Double the PPI dose and reassess in 8 weeks</span></button><button class="opt" data-q="1" data-o="2"><span class="letter">C</span><span class="txt">Upper endoscopy before starting or changing treatment</span></button><button class="opt" data-q="1" data-o="3"><span class="letter">D</span><span class="txt">Start an H2-receptor antagonist at bedtime</span></button><button class="opt" data-q="1" data-o="4"><span class="letter">E</span><span class="txt">Reassure him that cough is unrelated to reflux</span></button></div>
+  <div class="fb" id="fb1"></div>
+</section><section class="card" id="q3">
+  <div class="qhead"><span class="qnum">3</span><span class="tag">Chest pain</span></div>
+  <p class="stem">A 55-year-old diabetic hypertensive man presents to the emergency room with severe retrosternal chest pain radiating to the left shoulder. He has known GERD and takes pantoprazole daily. ECG shows ST depression and troponin is positive. What is the correct first step?</p>
+  <div class="opts"><button class="opt" data-q="2" data-o="0"><span class="letter">A</span><span class="txt">Give a double dose of PPI and observe</span></button><button class="opt" data-q="2" data-o="1"><span class="letter">B</span><span class="txt">Request oesophageal manometry</span></button><button class="opt" data-q="2" data-o="2"><span class="letter">C</span><span class="txt">Proceed with cardiac evaluation and coronary assessment</span></button><button class="opt" data-q="2" data-o="3"><span class="letter">D</span><span class="txt">Start a prokinetic and reassess in 24 hours</span></button><button class="opt" data-q="2" data-o="4"><span class="letter">E</span><span class="txt">Reassure him that reflux is the cause of the pain</span></button></div>
+  <div class="fb" id="fb2"></div>
+</section><section class="card" id="q4">
+  <div class="qhead"><span class="qnum">4</span><span class="tag">Alarm symptoms</span></div>
+  <p class="stem">Which of the following is NOT an alarm feature that mandates endoscopy in a patient with reflux symptoms?</p>
+  <div class="opts"><button class="opt" data-q="3" data-o="0"><span class="letter">A</span><span class="txt">Dysphagia</span></button><button class="opt" data-q="3" data-o="1"><span class="letter">B</span><span class="txt">Iron-deficiency anaemia</span></button><button class="opt" data-q="3" data-o="2"><span class="letter">C</span><span class="txt">Nocturnal heartburn</span></button><button class="opt" data-q="3" data-o="3"><span class="letter">D</span><span class="txt">Haematemesis</span></button><button class="opt" data-q="3" data-o="4"><span class="letter">E</span><span class="txt">Unintentional loss of 10% of body weight in 6 months</span></button></div>
+  <div class="fb" id="fb3"></div>
+</section><section class="card" id="q5">
+  <div class="qhead"><span class="qnum">5</span><span class="tag">Endoscopy / NERD</span></div>
+  <p class="stem">A 48-year-old woman has typical heartburn. Endoscopy shows no erosions and the Z line is in its normal position. Which statement about this finding is correct?</p>
+  <div class="opts"><button class="opt" data-q="4" data-o="0"><span class="letter">A</span><span class="txt">It excludes GERD and the symptoms must be functional</span></button><button class="opt" data-q="4" data-o="1"><span class="letter">B</span><span class="txt">It is expected, since about 70% of GERD patients have a normal endoscopy (NERD)</span></button><button class="opt" data-q="4" data-o="2"><span class="letter">C</span><span class="txt">It indicates that pH monitoring will also be normal</span></button><button class="opt" data-q="4" data-o="3"><span class="letter">D</span><span class="txt">It proves that the symptoms are due to oesophageal hypersensitivity</span></button><button class="opt" data-q="4" data-o="4"><span class="letter">E</span><span class="txt">It indicates Barrett&#x27;s oesophagus</span></button></div>
+  <div class="fb" id="fb4"></div>
+</section><section class="card" id="q6">
+  <div class="qhead"><span class="qnum">6</span><span class="tag">pH-metry</span></div>
+  <p class="stem">Which investigation is the gold standard for documenting reflux in a patient with a normal endoscopy and typical symptoms that relapse whenever treatment stops?</p>
+  <div class="opts"><button class="opt" data-q="5" data-o="0"><span class="letter">A</span><span class="txt">Oesophageal manometry</span></button><button class="opt" data-q="5" data-o="1"><span class="letter">B</span><span class="txt">Barium swallow</span></button><button class="opt" data-q="5" data-o="2"><span class="letter">C</span><span class="txt">24-hour oesophageal pH monitoring</span></button><button class="opt" data-q="5" data-o="3"><span class="letter">D</span><span class="txt">CT chest</span></button><button class="opt" data-q="5" data-o="4"><span class="letter">E</span><span class="txt">Serum gastrin</span></button></div>
+  <div class="fb" id="fb5"></div>
+</section><section class="card" id="q7">
+  <div class="qhead"><span class="qnum">7</span><span class="tag">Motility disorders</span></div>
+  <p class="stem">A 39-year-old man has chest pain with almost every meal. Endoscopy is normal. Manometry shows simultaneous contraction of the whole oesophageal body with severe chest pain during swallows. Which diagnosis fits best?</p>
+  <div class="opts"><button class="opt" data-q="6" data-o="0"><span class="letter">A</span><span class="txt">Achalasia</span></button><button class="opt" data-q="6" data-o="1"><span class="letter">B</span><span class="txt">Diffuse oesophageal spasm</span></button><button class="opt" data-q="6" data-o="2"><span class="letter">C</span><span class="txt">Nutcracker oesophagus</span></button><button class="opt" data-q="6" data-o="3"><span class="letter">D</span><span class="txt">Eosinophilic oesophagitis</span></button><button class="opt" data-q="6" data-o="4"><span class="letter">E</span><span class="txt">Oesophageal carcinoma</span></button></div>
+  <div class="fb" id="fb6"></div>
+</section><section class="card" id="q8">
+  <div class="qhead"><span class="qnum">8</span><span class="tag">Achalasia</span></div>
+  <p class="stem">A 43-year-old woman has a 5-year history of intermittent dysphagia, worse for liquids than solids, with regurgitation of undigested food at night and no heartburn. Which statement explains the absence of heartburn?</p>
+  <div class="opts"><button class="opt" data-q="7" data-o="0"><span class="letter">A</span><span class="txt">The refluxate is neutralised by saliva</span></button><button class="opt" data-q="7" data-o="1"><span class="letter">B</span><span class="txt">The lower oesophageal sphincter is hypertonic and fails to relax, preventing reflux</span></button><button class="opt" data-q="7" data-o="2"><span class="letter">C</span><span class="txt">The oesophagus is aperistaltic</span></button><button class="opt" data-q="7" data-o="3"><span class="letter">D</span><span class="txt">There is gastric atrophy with achlorhydria</span></button><button class="opt" data-q="7" data-o="4"><span class="letter">E</span><span class="txt">The patient has silent GERD</span></button></div>
+  <div class="fb" id="fb7"></div>
+</section><section class="card" id="q9">
+  <div class="qhead"><span class="qnum">9</span><span class="tag">Achalasia investigations</span></div>
+  <p class="stem">A 45-year-old man has dysphagia for 4 years, more to fluids than solids, with retrosternal pain radiating to both arms. The examiner asks for the single most useful investigation, adding that non-invasive tests are preferred. What is the best answer?</p>
+  <div class="opts"><button class="opt" data-q="8" data-o="0"><span class="letter">A</span><span class="txt">Oesophageal manometry</span></button><button class="opt" data-q="8" data-o="1"><span class="letter">B</span><span class="txt">Barium swallow</span></button><button class="opt" data-q="8" data-o="2"><span class="letter">C</span><span class="txt">Upper endoscopy</span></button><button class="opt" data-q="8" data-o="3"><span class="letter">D</span><span class="txt">24-hour pH monitoring</span></button><button class="opt" data-q="8" data-o="4"><span class="letter">E</span><span class="txt">Endoscopic ultrasound</span></button></div>
+  <div class="fb" id="fb8"></div>
+</section><section class="card" id="q10">
+  <div class="qhead"><span class="qnum">10</span><span class="tag">Order of tests</span></div>
+  <p class="stem">Why must oesophageal manometry and pH-metry be deferred until after endoscopy in a patient with dysphagia?</p>
+  <div class="opts"><button class="opt" data-q="9" data-o="0"><span class="letter">A</span><span class="txt">Because manometry is unreliable in the presence of acid</span></button><button class="opt" data-q="9" data-o="1"><span class="letter">B</span><span class="txt">Because the catheter may perforate a diverticulum or an ulcer</span></button><button class="opt" data-q="9" data-o="2"><span class="letter">C</span><span class="txt">Because endoscopy normalises oesophageal motility</span></button><button class="opt" data-q="9" data-o="3"><span class="letter">D</span><span class="txt">Because pH-metry cannot be performed in a non-fasting patient</span></button><button class="opt" data-q="9" data-o="4"><span class="letter">E</span><span class="txt">Because manometry is contraindicated in achalasia</span></button></div>
+  <div class="fb" id="fb9"></div>
+</section><section class="card" id="q11">
+  <div class="qhead"><span class="qnum">11</span><span class="tag">Carcinoma</span></div>
+  <p class="stem">A 58-year-old man has progressive dysphagia that started with solid food and now occurs with liquids, together with 8 kg weight loss over 3 months. He has a 12-year history of reflux. Which diagnosis is most likely and where would the lesion be?</p>
+  <div class="opts"><button class="opt" data-q="10" data-o="0"><span class="letter">A</span><span class="txt">Squamous carcinoma of the upper oesophagus</span></button><button class="opt" data-q="10" data-o="1"><span class="letter">B</span><span class="txt">Achalasia of the lower oesophagus</span></button><button class="opt" data-q="10" data-o="2"><span class="letter">C</span><span class="txt">Adenocarcinoma of the lower oesophagus arising in Barrett&#x27;s mucosa</span></button><button class="opt" data-q="10" data-o="3"><span class="letter">D</span><span class="txt">Eosinophilic oesophagitis of the mid oesophagus</span></button><button class="opt" data-q="10" data-o="4"><span class="letter">E</span><span class="txt">Diffuse oesophageal spasm</span></button></div>
+  <div class="fb" id="fb10"></div>
+</section><section class="card" id="q12">
+  <div class="qhead"><span class="qnum">12</span><span class="tag">Eosinophilic esophagitis</span></div>
+  <p class="stem">A 29-year-old atopic man has had two episodes of food bolus impaction requiring endoscopic removal, both after eating meat. He has mild intermittent heartburn. Endoscopy shows concentric rings along the oesophagus. Which finding confirms the diagnosis?</p>
+  <div class="opts"><button class="opt" data-q="11" data-o="0"><span class="letter">A</span><span class="txt">Eosinophilic infiltration of more than 15 eosinophils per high-power field</span></button><button class="opt" data-q="11" data-o="1"><span class="letter">B</span><span class="txt">A lower oesophageal sphincter that fails to relax on manometry</span></button><button class="opt" data-q="11" data-o="2"><span class="letter">C</span><span class="txt">A rat-tail narrowing on barium swallow</span></button><button class="opt" data-q="11" data-o="3"><span class="letter">D</span><span class="txt">A positive 24-hour pH study</span></button><button class="opt" data-q="11" data-o="4"><span class="letter">E</span><span class="txt">Columnar metaplasia on biopsy</span></button></div>
+  <div class="fb" id="fb11"></div>
+</section><section class="card" id="q13">
+  <div class="qhead"><span class="qnum">13</span><span class="tag">Pill-induced esophagitis</span></div>
+  <p class="stem">A 24-year-old woman has severe retrosternal pain and dysphagia that began after she swallowed a doxycycline capsule with a sip of water before bed. What is the most likely diagnosis?</p>
+  <div class="opts"><button class="opt" data-q="12" data-o="0"><span class="letter">A</span><span class="txt">Achalasia</span></button><button class="opt" data-q="12" data-o="1"><span class="letter">B</span><span class="txt">Pill-induced oesophagitis</span></button><button class="opt" data-q="12" data-o="2"><span class="letter">C</span><span class="txt">Eosinophilic oesophagitis</span></button><button class="opt" data-q="12" data-o="3"><span class="letter">D</span><span class="txt">Oesophageal carcinoma</span></button><button class="opt" data-q="12" data-o="4"><span class="letter">E</span><span class="txt">Diffuse oesophageal spasm</span></button></div>
+  <div class="fb" id="fb12"></div>
+</section><section class="card" id="q14">
+  <div class="qhead"><span class="qnum">14</span><span class="tag">Treatment / drug history</span></div>
+  <p class="stem">A 52-year-old diabetic woman has heartburn that has not improved despite escalating PPI doses for 6 months. She takes metformin 2 g daily. Endoscopy and pH monitoring confirm true GERD. What is the most appropriate next step?</p>
+  <div class="opts"><button class="opt" data-q="13" data-o="0"><span class="letter">A</span><span class="txt">Refer for laparoscopic fundoplication immediately</span></button><button class="opt" data-q="13" data-o="1"><span class="letter">B</span><span class="txt">Review her drug history and address the drugs that worsen reflux</span></button><button class="opt" data-q="13" data-o="2"><span class="letter">C</span><span class="txt">Add a bedtime H2-receptor antagonist and stop the PPI</span></button><button class="opt" data-q="13" data-o="3"><span class="letter">D</span><span class="txt">Reassure her that PPI failure is expected</span></button><button class="opt" data-q="13" data-o="4"><span class="letter">E</span><span class="txt">Start long-term antibiotics for bacterial overgrowth</span></button></div>
+  <div class="fb" id="fb13"></div>
+</section><section class="card" id="q15">
+  <div class="qhead"><span class="qnum">15</span><span class="tag">PPI strategy</span></div>
+  <p class="stem">A 46-year-old man with GERD has complete symptom relief after 8 weeks of once-daily pantoprazole. What is the most appropriate plan?</p>
+  <div class="opts"><button class="opt" data-q="14" data-o="0"><span class="letter">A</span><span class="txt">Stop the PPI abruptly</span></button><button class="opt" data-q="14" data-o="1"><span class="letter">B</span><span class="txt">Continue the same dose indefinitely without review</span></button><button class="opt" data-q="14" data-o="2"><span class="letter">C</span><span class="txt">Switch to on-demand therapy or the lowest effective dose</span></button><button class="opt" data-q="14" data-o="3"><span class="letter">D</span><span class="txt">Double the dose to prevent relapse</span></button><button class="opt" data-q="14" data-o="4"><span class="letter">E</span><span class="txt">Refer for anti-reflux surgery</span></button></div>
+  <div class="fb" id="fb14"></div>
+</section><section class="card" id="q16">
+  <div class="qhead"><span class="qnum">16</span><span class="tag">PPI strategy</span></div>
+  <p class="stem">A 50-year-old woman has partial relief of heartburn after 8 weeks of a once-daily PPI. What is the correct next step?</p>
+  <div class="opts"><button class="opt" data-q="15" data-o="0"><span class="letter">A</span><span class="txt">Stop the PPI and observe</span></button><button class="opt" data-q="15" data-o="1"><span class="letter">B</span><span class="txt">Double the dose to twice daily (morning and evening)</span></button><button class="opt" data-q="15" data-o="2"><span class="letter">C</span><span class="txt">Add a prokinetic and stop the PPI</span></button><button class="opt" data-q="15" data-o="3"><span class="letter">D</span><span class="txt">Refer for surgery</span></button><button class="opt" data-q="15" data-o="4"><span class="letter">E</span><span class="txt">Repeat endoscopy before any change</span></button></div>
+  <div class="fb" id="fb15"></div>
+</section><section class="card" id="q17">
+  <div class="qhead"><span class="qnum">17</span><span class="tag">H2RA</span></div>
+  <p class="stem">Which statement about H2-receptor antagonists in GERD is correct?</p>
+  <div class="opts"><button class="opt" data-q="16" data-o="0"><span class="letter">A</span><span class="txt">They are the first-line treatment for erosive oesophagitis</span></button><button class="opt" data-q="16" data-o="1"><span class="letter">B</span><span class="txt">A bedtime dose can be added to a daytime PPI when there is objective evidence of night-time reflux, but tachyphylaxis may develop</span></button><button class="opt" data-q="16" data-o="2"><span class="letter">C</span><span class="txt">They are preferred to PPIs in patients with Barrett&#x27;s oesophagus</span></button><button class="opt" data-q="16" data-o="3"><span class="letter">D</span><span class="txt">They should be used for 8 weeks and then stopped abruptly</span></button><button class="opt" data-q="16" data-o="4"><span class="letter">E</span><span class="txt">They have no role once a PPI has been started</span></button></div>
+  <div class="fb" id="fb16"></div>
+</section><section class="card" id="q18">
+  <div class="qhead"><span class="qnum">18</span><span class="tag">Surgery</span></div>
+  <p class="stem">A 40-year-old man with GERD has failed a twice-daily PPI for 12 weeks. pH-impedance shows ongoing non-acid reflux and a hiatal hernia. Which option addresses the mechanism that medical therapy cannot?</p>
+  <div class="opts"><button class="opt" data-q="17" data-o="0"><span class="letter">A</span><span class="txt">A potassium-competitive acid blocker alone</span></button><button class="opt" data-q="17" data-o="1"><span class="letter">B</span><span class="txt">Laparoscopic fundoplication</span></button><button class="opt" data-q="17" data-o="2"><span class="letter">C</span><span class="txt">A prokinetic alone</span></button><button class="opt" data-q="17" data-o="3"><span class="letter">D</span><span class="txt">Long-term antibiotics</span></button><button class="opt" data-q="17" data-o="4"><span class="letter">E</span><span class="txt">Increased PPI dose to three times daily</span></button></div>
+  <div class="fb" id="fb17"></div>
+</section><section class="card" id="q19">
+  <div class="qhead"><span class="qnum">19</span><span class="tag">Surgery</span></div>
+  <p class="stem">Which patient with GERD is LEAST likely to benefit from anti-reflux surgery?</p>
+  <div class="opts"><button class="opt" data-q="18" data-o="0"><span class="letter">A</span><span class="txt">A patient with a large hiatal hernia</span></button><button class="opt" data-q="18" data-o="1"><span class="letter">B</span><span class="txt">A patient with biliary reflux and a widely dilated cardia</span></button><button class="opt" data-q="18" data-o="2"><span class="letter">C</span><span class="txt">A patient whose only problem is excess acid and who failed PPI and P-CAB without any anatomical defect</span></button><button class="opt" data-q="18" data-o="3"><span class="letter">D</span><span class="txt">A patient with a hiatal hernia who also has severe reflux on pH monitoring</span></button><button class="opt" data-q="18" data-o="4"><span class="letter">E</span><span class="txt">A patient whose symptoms persist despite optimal medical therapy with proven anatomical abnormality</span></button></div>
+  <div class="fb" id="fb18"></div>
+</section><section class="card" id="q20">
+  <div class="qhead"><span class="qnum">20</span><span class="tag">Hypersensitivity</span></div>
+  <p class="stem">A 33-year-old woman has heartburn, normal endoscopy and a normal 24-hour pH study. She also has chronic nasal allergy and sinusitis. What is the most likely explanation?</p>
+  <div class="opts"><button class="opt" data-q="19" data-o="0"><span class="letter">A</span><span class="txt">Bile reflux</span></button><button class="opt" data-q="19" data-o="1"><span class="letter">B</span><span class="txt">Oesophageal hypersensitivity</span></button><button class="opt" data-q="19" data-o="2"><span class="letter">C</span><span class="txt">Silent GERD</span></button><button class="opt" data-q="19" data-o="3"><span class="letter">D</span><span class="txt">Achalasia</span></button><button class="opt" data-q="19" data-o="4"><span class="letter">E</span><span class="txt">Eosinophilic oesophagitis</span></button></div>
+  <div class="fb" id="fb19"></div>
+</section><section class="card" id="q21">
+  <div class="qhead"><span class="qnum">21</span><span class="tag">Barrett&#x27;s</span></div>
+  <p class="stem">A 62-year-old man is found to have Barrett&#x27;s oesophagus without dysplasia. What is the recommended follow-up?</p>
+  <div class="opts"><button class="opt" data-q="20" data-o="0"><span class="letter">A</span><span class="txt">No follow-up is required</span></button><button class="opt" data-q="20" data-o="1"><span class="letter">B</span><span class="txt">Endoscopy every 3-5 years</span></button><button class="opt" data-q="20" data-o="2"><span class="letter">C</span><span class="txt">Endoscopy every 6-12 months</span></button><button class="opt" data-q="20" data-o="3"><span class="letter">D</span><span class="txt">Immediate oesophagectomy</span></button><button class="opt" data-q="20" data-o="4"><span class="letter">E</span><span class="txt">Radiofrequency ablation of the whole segment now</span></button></div>
+  <div class="fb" id="fb20"></div>
+</section><section class="card" id="q22">
+  <div class="qhead"><span class="qnum">22</span><span class="tag">Achalasia complications</span></div>
+  <p class="stem">Which statement best explains why a patient with achalasia may develop oesophageal carcinoma?</p>
+  <div class="opts"><button class="opt" data-q="21" data-o="0"><span class="letter">A</span><span class="txt">Chronic acid reflux causes Barrett&#x27;s metaplasia</span></button><button class="opt" data-q="21" data-o="1"><span class="letter">B</span><span class="txt">Retained food causes chronic irritation of the squamous mucosa</span></button><button class="opt" data-q="21" data-o="2"><span class="letter">C</span><span class="txt">The sphincter fails to relax, causing direct malignant transformation of smooth muscle</span></button><button class="opt" data-q="21" data-o="3"><span class="letter">D</span><span class="txt">Repeated pneumatic dilatation is carcinogenic</span></button><button class="opt" data-q="21" data-o="4"><span class="letter">E</span><span class="txt">The associated gastroparesis causes bile reflux</span></button></div>
+  <div class="fb" id="fb21"></div>
+</section><section class="card" id="q23">
+  <div class="qhead"><span class="qnum">23</span><span class="tag">Mimics</span></div>
+  <p class="stem">A 38-year-old man has heartburn relieved by antacids, together with effortless regurgitation of recently eaten food and abdominal pain during the episodes. Endoscopy and pH study are normal. What is the likely diagnosis?</p>
+  <div class="opts"><button class="opt" data-q="22" data-o="0"><span class="letter">A</span><span class="txt">GERD with NERD</span></button><button class="opt" data-q="22" data-o="1"><span class="letter">B</span><span class="txt">Rumination syndrome</span></button><button class="opt" data-q="22" data-o="2"><span class="letter">C</span><span class="txt">Achalasia</span></button><button class="opt" data-q="22" data-o="3"><span class="letter">D</span><span class="txt">Diffuse oesophageal spasm</span></button><button class="opt" data-q="22" data-o="4"><span class="letter">E</span><span class="txt">Eosinophilic oesophagitis</span></button></div>
+  <div class="fb" id="fb22"></div>
+</section><section class="card" id="q24">
+  <div class="qhead"><span class="qnum">24</span><span class="tag">Gastroparesis</span></div>
+  <p class="stem">A 60-year-old obese man with type 2 diabetes has early satiety, bloating and a sensation that food sits in the stomach, together with reflux not controlled by a PPI. Which mechanism best explains his reflux?</p>
+  <div class="opts"><button class="opt" data-q="23" data-o="0"><span class="letter">A</span><span class="txt">Increased salivary bicarbonate</span></button><button class="opt" data-q="23" data-o="1"><span class="letter">B</span><span class="txt">Delayed gastric emptying from diabetic vagal neuropathy</span></button><button class="opt" data-q="23" data-o="2"><span class="letter">C</span><span class="txt">Rapid gastric emptying</span></button><button class="opt" data-q="23" data-o="3"><span class="letter">D</span><span class="txt">A hypertonic lower oesophageal sphincter</span></button><button class="opt" data-q="23" data-o="4"><span class="letter">E</span><span class="txt">Excessive transient LES relaxations only</span></button></div>
+  <div class="fb" id="fb23"></div>
+</section><section class="card" id="q25">
+  <div class="qhead"><span class="qnum">25</span><span class="tag">Complications</span></div>
+  <p class="stem">A 57-year-old man with long-standing reflux develops dysphagia. Endoscopy shows a benign peptic stricture. Which sequence best describes how this developed?</p>
+  <div class="opts"><button class="opt" data-q="24" data-o="0"><span class="letter">A</span><span class="txt">Reflux → Barrett&#x27;s metaplasia → stricture</span></button><button class="opt" data-q="24" data-o="1"><span class="letter">B</span><span class="txt">Reflux → oesophagitis → fibrosis and scarring → stricture</span></button><button class="opt" data-q="24" data-o="2"><span class="letter">C</span><span class="txt">Reflux → achalasia → dilatation → stricture</span></button><button class="opt" data-q="24" data-o="3"><span class="letter">D</span><span class="txt">Reflux → oesophageal spasm → stricture</span></button><button class="opt" data-q="24" data-o="4"><span class="letter">E</span><span class="txt">Reflux → eosinophilic infiltration → stricture</span></button></div>
+  <div class="fb" id="fb24"></div>
+</section></main>
+<footer>Built from Lecture 10 slides, the doctor's recordings and the case discussion.</footer>
+<script>
+const KEY = [{"a": 2, "e": "GERD is defined as reflux causing troublesome symptoms and/or complications; 'troublesome' is quantified in the lecture as more than two heartburn episodes per week or symptoms that adversely affect well-being. Character and meal relation also occur in physiological reflux, and a normal endoscopy (NERD) is found in about 70% of true GERD."}, {"a": 2, "e": "Typical symptoms that respond to PPI need no investigation. Atypical/extra-oesophageal symptoms are the exception: they must be investigated before treatment so that reflux is proven (and other causes such as sinusitis, allergy and cardiac disease are excluded). Endoscopy is the first investigation."}, {"a": 2, "e": "Reflux does not kill, but acute coronary syndrome does. Any chest pain is evaluated for cardiac disease first, even in a known GERD patient on treatment. Reflux can produce ECG changes and a positive troponin through stress, and a hiatal hernia is a classic cause of a normal angiogram afterwards."}, {"a": 2, "e": "The four alarm features are bleeding, dysphagia, significant weight loss (10% in 6 months) and anaemia. Nocturnal heartburn is a marker of pathological reflux and drives a change in treatment (bedtime H2RA) rather than urgent endoscopy."}, {"a": 1, "e": "Most GERD patients (about 70%) have no visible erosions and are labelled non-erosive reflux disease. A normal endoscopy does not exclude GERD; pH-metry is what proves acid exposure. Hypersensitivity requires a normal pH study as well, and Barrett's is visible as columnar-lined mucosa."}, {"a": 2, "e": "Twenty-four-hour pH monitoring is the most accurate test for the pattern, frequency and duration of reflux and it correlates symptoms with episodes; it is the gold standard for reflux disease, especially when endoscopy is normal. Manometry measures motility, not acid."}, {"a": 1, "e": "Diffuse oesophageal spasm produces simultaneous contraction of the entire oesophagus, so the bolus can neither progress nor return, with severe pain. Nutcracker oesophagus keeps contraction-relaxation but the contraction is extremely strong. Achalasia shows a non-relaxing sphincter with a dilated body."}, {"a": 1, "e": "In achalasia the lower oesophageal sphincter is hypertonic and fails to relax with the swallow, so reflux cannot occur and heartburn is characteristically absent. Dysphagia is initially worse for liquids because solids have enough weight to push the sphincter open."}, {"a": 1, "e": "When the stem prefers a non-invasive test, the answer is barium swallow, which shows the dilated aperistaltic oesophagus with a rat-tail narrowing of the lower end. If the stem is open, endoscopy is the single best investigation, because it excludes carcinoma and assesses anatomy. Manometry confirms but is invasive."}, {"a": 1, "e": "Endoscopy comes first to exclude carcinoma and to assess anatomy. Passing a catheter through a diverticulum or an ulcerated segment can perforate the oesophagus, so manometry and pH-metry follow endoscopy."}, {"a": 2, "e": "Dysphagia that is steady and progressive, worse for solids before liquids, with weight loss, indicates carcinoma. Long-standing reflux points to Barrett's, and adenocarcinoma arises in the lower third. Squamous carcinoma is the commonest overall and arises in the upper/mid oesophagus but is not linked to reflux."}, {"a": 0, "e": "Recurrent food impaction in an atopic patient with rings (trachealisation) is typical of eosinophilic oesophagitis, confirmed by more than 15 eosinophils per high-power field on biopsy. Achalasia and carcinoma do not show rings, and Barrett's shows columnar metaplasia."}, {"a": 1, "e": "Tablets and capsules taken with too little water lodge above the oesophageal mucosa and cause ulceration, with pain and dysphagia; the diagnosis is made from the history. Potassium supplements, NSAIDs, doxycycline and bisphosphonates are the classic culprits, and the lesion can progress to stricture or even rupture."}, {"a": 1, "e": "A resistant patient is investigated and then re-assessed; a drug history is essential. Metformin and oral contraceptives can cause or worsen GERD, and calcium channel blockers, nitrates, theophylline, sedatives and NSAIDs aggravate it. Surgery is reserved for anatomical problems or proven failure after correction of these factors."}, {"a": 2, "e": "Complete relief means the patient should not stop abruptly: up to 80% relapse. On-demand or intermittent therapy, or the lowest effective dose, keeps him controlled and reduces total exposure. Doubling the dose is for partial relief only."}, {"a": 1, "e": "Partial relief is managed by doubling the dose to twice daily. Complete relief moves to on-demand or lowest dose, and no relief makes the patient a non-responder who needs full re-assessment."}, {"a": 1, "e": "H2RAs are a maintenance option and a bedtime add-on for documented night-time reflux, because PPI cover is weakest at night. Prolonged use leads to tachyphylaxis after several weeks, so they are not a long-term solution."}, {"a": 1, "e": "A hiatal hernia is an anatomical problem. No drug corrects the anatomy, and such patients benefit from anti-reflux surgery, usually laparoscopic fundoplication, after reflux has been documented. P-CABs and prokinetics help pharmacological failures, not structural defects."}, {"a": 2, "e": "Surgery corrects anatomy. Guidelines state that a patient who fails PPI and P-CAB without an anatomical problem will not benefit from surgery. Hiatal hernia, wide cardia and biliary reflux are anatomical and do benefit."}, {"a": 1, "e": "Heartburn with a normal endoscopy and a normal pH study indicates oesophageal hypersensitivity, which clusters with chronic nasal allergy, sinusitis and sore throat because the mucosa is continuous and hypersensitive. Bile reflux would show up on impedance, and silent GERD would still show abnormal acid exposure."}, {"a": 1, "e": "Barrett's without dysplasia is surveyed with endoscopy every 3-5 years. Low-grade dysplasia is surveyed every 6-12 months, and high-grade dysplasia or intramucosal carcinoma is treated with oesophagectomy and/or radiofrequency ablation of the remaining Barrett's mucosa."}, {"a": 1, "e": "In achalasia food and fluid are retained and cause chronic irritation of the squamous epithelium, predisposing to squamous cell carcinoma. Barrett's and adenocarcinoma are consequences of acid reflux, which achalasia prevents."}, {"a": 1, "e": "Rumination syndrome mimics regurgitation but is neurological, with severe abdominal muscle contraction raising intra-abdominal pressure; it is accompanied by abdominal pain and the patient does not have GERD, so investigations are normal."}, {"a": 1, "e": "Diabetes causes autonomic neuropathy of the vagus, producing gastroparesis with delayed gastric emptying, a full stomach and raised intragastric pressure that promotes reflux; dyspepsia with early fullness is the hallmark. Prokinetics are the logical add-on in such patients."}, {"a": 1, "e": "The lecture's sequence is reflux causing oesophagitis, then chronic inflammation with fibrosis and scarring, producing a stricture and dysphagia. Barrett's metaplasia leads to adenocarcinoma rather than to a benign stricture."}];
+let answered = new Set(), score = 0;
+document.querySelectorAll('.opt').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const qi = +btn.dataset.q, oi = +btn.dataset.o, card = btn.closest('.card');
+    if (answered.has(qi)) return;
+    answered.add(qi);
+    const correct = KEY[qi].a;
+    card.querySelectorAll('.opt').forEach(b => {
+      b.disabled = true;
+      const o = +b.dataset.o;
+      if (o === correct) b.classList.add('right');
+      if (o === oi && oi !== correct) b.classList.add('wrong');
+    });
+    const fb = document.getElementById('fb' + qi);
+    const ok = oi === correct;
+    if (ok) score++;
+    card.classList.add(ok ? 'ok' : 'no');
+    fb.className = 'fb show ' + (ok ? 'good' : 'bad');
+    fb.innerHTML = '<span class="verdict">' + (ok ? 'Correct' : 'Correct answer: ' + 'ABCDE'[correct]) + '</span>' + KEY[qi].e;
+    document.getElementById('score').textContent = score;
+    document.getElementById('done').textContent = answered.size;
+  });
+});
+document.getElementById('reset').addEventListener('click', () => location.reload());
+document.getElementById('reveal').addEventListener('click', () => {
+  document.querySelectorAll('.card').forEach((card, qi) => {
+    card.querySelectorAll('.opt').forEach(b => {
+      b.disabled = true;
+      if (+b.dataset.o === KEY[qi].a) b.classList.add('right');
+    });
+    const fb = document.getElementById('fb' + qi);
+    fb.className = 'fb show';
+    fb.innerHTML = '<span class="verdict">Answer: ' + 'ABCDE'[KEY[qi].a] + '</span>' + KEY[qi].e;
+  });
+});
+</script></body></html>

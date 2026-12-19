@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MCQ — Chronic Diarrhea</title>
+<style>
+:root{--ink:#14212b;--teal:#0f4c5c;--teal2:#16697a;--bg:#f4f7f8;--ok:#1e7a3c;--okbg:#e8f6ec;--bad:#a3231f;--badbg:#fdecea;--muted:#5b6b75;}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+.wrap{max-width:820px;margin:0 auto;padding:18px 16px 60px}
+header{background:linear-gradient(135deg,#0f4c5c,#16697a);color:#fff;border-radius:14px;padding:18px 20px;margin-bottom:16px}
+header h1{margin:0 0 4px;font-size:19px;letter-spacing:-.2px}
+header p{margin:0;font-size:13px;opacity:.9}
+.bar{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--muted);margin:0 2px 10px}
+.bar b{color:var(--teal)}
+.card{background:#fff;border-radius:14px;padding:18px 18px 16px;box-shadow:0 1px 3px rgba(0,0,0,.07),0 8px 24px rgba(15,76,92,.05)}
+.qnum{font-size:12px;font-weight:700;color:var(--teal2);letter-spacing:.4px;text-transform:uppercase;margin-bottom:6px}
+.qtext{font-size:15.5px;font-weight:600;margin-bottom:14px}
+.opt{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;background:#fff;border:1.5px solid #dbe4e8;border-radius:10px;padding:11px 13px;margin-bottom:9px;font-size:14.2px;cursor:pointer;transition:all .12s;color:var(--ink);font-family:inherit}
+.opt:hover:not(:disabled){border-color:var(--teal2);background:#f7fbfc}
+.opt .k{flex:0 0 22px;height:22px;border-radius:50%;background:#eef3f5;color:var(--teal);font-weight:700;font-size:12px;display:flex;align-items:center;justify-content:center}
+.opt:disabled{cursor:default}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}
+.opt.ok .k{background:var(--ok);color:#fff}
+.opt.bad{border-color:var(--bad);background:var(--badbg)}
+.opt.bad .k{background:var(--bad);color:#fff}
+.exp{display:none;margin-top:12px;padding:12px 14px;border-radius:10px;background:#f3f8f9;border-left:4px solid var(--teal2);font-size:13.8px}
+.exp.show{display:block}
+.exp b{color:var(--teal)}
+.nav{display:flex;justify-content:space-between;align-items:center;margin-top:14px;gap:10px}
+button.primary{background:var(--teal);color:#fff;border:0;border-radius:10px;padding:11px 18px;font-size:14px;font-weight:600;cursor:pointer}
+button.primary:disabled{opacity:.45;cursor:default}
+button.ghost{background:#fff;border:1.5px solid #dbe4e8;color:var(--teal);border-radius:10px;padding:10px 16px;font-size:13.5px;cursor:pointer}
+.dots{display:flex;gap:5px;flex-wrap:wrap}
+.dot{width:9px;height:9px;border-radius:50%;background:#dbe4e8}
+.dot.ok{background:var(--ok)} .dot.bad{background:var(--bad)} .dot.cur{outline:2px solid var(--teal2);outline-offset:1px}
+.result{display:none}
+.result.show{display:block}
+.score{font-size:40px;font-weight:800;color:var(--teal);margin:6px 0}
+.rline{font-size:13.5px;color:var(--muted);margin-bottom:4px}
+</style></head><body>
+<div class="wrap">
+<header><h1>Chronic Diarrhea — MCQ</h1><p>27 questions · instant feedback with a line of explanation · works offline</p></header>
+<div class="bar"><span>Question <b id="qn">1</b> of <b id="qt">27</b></span><span>Score <b id="sc">0</b></span></div>
+<div class="dots" id="dots"></div>
+<div class="card" id="card">
+  <div class="qnum" id="qnum">Question 1</div>
+  <div class="qtext" id="qtext"></div>
+  <div id="opts"></div>
+  <div class="exp" id="exp"></div>
+  <div class="nav"><button class="ghost" id="prev">Back</button><button class="primary" id="next" disabled>Next</button></div>
+</div>
+<div class="card result" id="result">
+  <div class="qnum">Result</div>
+  <div class="score" id="scoreBig">0</div>
+  <div class="rline" id="verdict"></div>
+  <div class="rline" id="breakdown"></div>
+  <div class="nav"><button class="primary" id="restart">Restart</button></div>
+</div>
+</div>
+<script>
+const QS = [{"q": "A 35-year-old woman has passed 4 loose stools daily for 8 weeks. Which definition best fits chronic diarrhoea?", "o": ["More than 6 stools per day for 48 hours", "More than 3 loose stools per day for more than 4 weeks", "Loose stools with weight loss of any duration", "More than 3 stools per day for more than 3 days", "Any change in stool frequency lasting 1 week"], "a": 1, "e": "Chronic diarrhoea is more than 4 weeks of increased frequency, fluidity or amount of stool; the acute form lasts less than 7-14 days."}, {"q": "What proportion of chronic diarrhoea is non-infectious?", "o": ["70%", "90%", "50%", "10%", "30%"], "a": 1, "e": "About 90% of chronic diarrhoea is non-infectious and only 10% is infectious, so antibiotics are rarely the answer."}, {"q": "Which feature best describes secretory diarrhoea?", "o": ["Bloody diarrhoea with fever and tenesmus", "Bulky greasy stools that float", "Painful diarrhoea that stops with fasting", "Watery, painless diarrhoea that persists with fasting", "Diarrhoea alternating with constipation"], "a": 3, "e": "Secretory diarrhoea is watery, usually painless and continues during fasting because secretion is independent of oral intake; luminal fluid stays isotonic with plasma."}, {"q": "A patient's diarrhoea stops completely when he fasts and recurs with meals. Which mechanism is most likely?", "o": ["Exudative", "Osmotic", "Secretory", "Dysmotility", "Factitious"], "a": 1, "e": "Osmotic diarrhoea depends on an osmotically active solute in the lumen and stops with fasting or when the offending agent is withdrawn."}, {"q": "Which finding is most typical of exudative diarrhoea?", "o": ["Watery stool with a high osmolal gap", "Blood, pus and mucus in the stool with fever and pain", "Stool that floats and is hard to flush", "Nocturnal watery stool without pain", "Stool fat above 6%"], "a": 1, "e": "Exudative diarrhoea reflects mucosal inflammation, with leukocyte exudate, mucus, fever, pain and blood."}, {"q": "Which of the following causes steatorrhoea?", "o": ["Factitious diarrhoea with magnesium salts", "Microscopic colitis", "Irritable bowel syndrome", "Chronic pancreatitis", "Lactose intolerance"], "a": 3, "e": "Steatorrhoea means stool fat above 6%; any cause of fat malabsorption can produce it, and pancreatic exocrine insufficiency is the classic example."}, {"q": "A 60-year-old with long-standing diabetes has nocturnal diarrhoea. Which mechanism best explains it?", "o": ["Secretory diarrhoea from a gastrinoma", "Exudative diarrhoea from ischaemic colitis", "Steatorrhoea from pancreatic insufficiency", "Autonomic neuropathy with dysmotility and reduced absorption", "Osmotic diarrhoea from metformin"], "a": 3, "e": "Diabetic autonomic neuropathy reduces motility but reduces absorption more, so the net effect is diarrhoea; nocturnal diarrhoea is always organic."}, {"q": "Which statement about nocturnal diarrhoea is correct?", "o": ["It strongly suggests an organic cause", "It is diagnostic of factitious diarrhoea", "It is typical of irritable bowel syndrome", "It excludes malabsorption", "It excludes infection"], "a": 0, "e": "During sleep sympathetic tone falls and visceral hypersensitivity disappears, so IBS does not wake the patient; nocturnal diarrhoea points to organic disease."}, {"q": "Which test is described as a good negative but poor positive test?", "o": ["Faecal calprotectin", "Serum gastrin", "72-hour stool fat", "Anti-tTG antibody", "Hydrogen breath test"], "a": 0, "e": "A normal calprotectin is reassuring, but it can be raised by NSAIDs, age under 10 and antibiotics for more than 10 days, so a positive result is non-specific."}, {"q": "Which set of first-line tests is used to exclude other diagnoses in chronic diarrhoea?", "o": ["Colonoscopy, CT abdomen, MRI pelvis, PET, stool DNA", "Faecal elastase, sweat chloride, alpha-1 antitrypsin, D-xylose, Schilling", "Serum gastrin, calcitonin, VIP, chromogranin, CEA", "Ultrasound, barium enema, stool culture, ANA, lipase", "CBC, CRP, faecal calprotectin, coeliac serology, TSH"], "a": 4, "e": "CBC, CRP, faecal calprotectin, coeliac serology and TSH are the five core tests; ultrasound, colonoscopy and hydrogen breath testing are not required once criteria are met."}, {"q": "Stool pH is alkaline. Which cause is most likely?", "o": ["Magnesium sulfate laxative use", "Small bowel bacterial overgrowth", "Coeliac disease", "Lactose intolerance", "Bile acid malabsorption"], "a": 0, "e": "Stool is acidic when unabsorbed lactose is fermented, and alkaline when the cause is a magnesium salt laxative."}, {"q": "A patient has haemoglobin 8 g/dL, low ferritin, and no response to six months of oral iron. What is the best explanation?", "o": ["Ongoing blood loss from colon cancer only", "Coeliac disease is excluded by the normal ferritin", "Iron requirement exceeds absorption so the dose should be doubled", "Selective malabsorption of iron, needing parenteral iron", "The anaemia is dilutional"], "a": 3, "e": "Selective malabsorption means one nutrient is not absorbed; when oral iron fails, the answer is parenteral iron rather than a higher oral dose."}, {"q": "Which antibody is the first-line serological test for coeliac disease?", "o": ["IgA anti-tissue transglutaminase", "IgG anti-gliadin", "p-ANCA", "Anti-mitochondrial antibody", "Anti-smooth muscle antibody"], "a": 0, "e": "IgA anti-tTG is first line, with IgG anti-tTG used when the patient is IgA deficient; anti-gliadin and anti-endomysial antibodies are also described."}, {"q": "A patient started a gluten-free diet before testing. What is the likely effect on coeliac serology?", "o": ["False negative anti-tTG", "Raised anti-gliadin only", "False positive anti-tTG", "Raised faecal calprotectin", "No effect on serology"], "a": 0, "e": "Antibodies depend on ongoing gluten exposure, so testing after a gluten-free diet can be falsely negative; the patient must be on gluten when tested."}, {"q": "Which treatment is correct for tropical sprue?", "o": ["Systemic corticosteroids", "Rifaximin for 15 days", "Ceftriaxone then co-trimoxazole for 1 year", "Gluten-free diet for life", "Tetracycline with folate for 6 months"], "a": 4, "e": "Tropical sprue responds to tetracycline with folate for 6 months, while coeliac disease needs a lifelong gluten-free diet."}, {"q": "A patient with malabsorption has PAS-positive macrophages in the lamina propria. Which is the diagnosis and treatment?", "o": ["Whipple disease; ceftriaxone then co-trimoxazole for at least a year", "Tropical sprue; tetracycline for 6 months", "Coeliac disease; gluten-free diet", "Intestinal lymphangiectasia; supportive care", "Eosinophilic gastroenteritis; steroids"], "a": 0, "e": "Whipple disease is caused by Tropheryma whipplei, shows PAS-positive macrophages, and is treated with ceftriaxone or penicillin followed by co-trimoxazole for at least 1 year."}, {"q": "Which statement about short bowel syndrome is correct?", "o": ["It is diagnosed by anti-tTG", "It never requires parenteral nutrition", "It always resolves with a gluten-free diet", "It follows resection of more than two thirds of the small bowel and the ileocaecal valve matters", "It is caused by gastric resection alone"], "a": 3, "e": "Short bowel syndrome follows extensive small bowel resection, usually more than two thirds, and an intact ileocaecal valve improves the outcome; treatment includes small feeds, antidiarrhoeals and TPN."}, {"q": "Which disease is caused by malformation of intramucosal lymphatics and diagnosed by small bowel biopsy?", "o": ["SIBO", "Coeliac disease", "Intestinal lymphangiectasia", "Tropical sprue", "Whipple disease"], "a": 2, "e": "Intestinal lymphangiectasia affects children and young adults with growth retardation and protein loss, is diagnosed on biopsy, and treatment is supportive."}, {"q": "Which test is used to diagnose small bowel bacterial overgrowth?", "o": ["72-hour stool fat", "Serum gastrin", "Anti-tTG antibody", "Hydrogen and methane breath test with quantitative culture of aspirate", "Faecal calprotectin"], "a": 3, "e": "SIBO is diagnosed by breath testing or quantitative culture of small bowel aspirate, and treated with oral antibiotics such as rifaximin followed by a probiotic."}, {"q": "A patient has abdominal pain, chronic diarrhoea, then develops ascites and oedema. Which diagnosis should be considered first?", "o": ["Eosinophilic gastroenteritis", "Tropical sprue", "Irritable bowel syndrome", "Lactose intolerance", "Factitious diarrhoea"], "a": 0, "e": "Eosinophilic gastroenteritis can involve the muscle and subserosal layers, producing ascites; diagnosis needs upper and lower endoscopy with biopsies and treatment is systemic corticosteroids."}, {"q": "Which of these is NOT a recognised cause of secretory diarrhoea?", "o": ["Cholera toxin", "Gastrinoma", "Addison disease", "Stimulant laxatives", "Pancreatic exocrine insufficiency"], "a": 4, "e": "Pancreatic insufficiency causes osmotic diarrhoea and steatorrhoea through maldigestion, not secretory diarrhoea."}, {"q": "Which examination finding suggests coeliac disease?", "o": ["Asterixis", "Caput medusae", "Erythema nodosum", "Janeway lesions", "Dermatitis herpetiformis"], "a": 4, "e": "Dermatitis herpetiformis, with vesicles, occurs in about 10% of coeliac disease; erythema nodosum follows inflammatory bowel disease activity."}, {"q": "A patient with ulcerative colitis develops jaundice. Which association explains it?", "o": ["Alpha-1 antitrypsin deficiency", "Haemochromatosis", "Wilson disease", "Gilbert syndrome", "Primary sclerosing cholangitis"], "a": 4, "e": "Ulcerative colitis is associated with primary sclerosing cholangitis, which produces cholestatic jaundice."}, {"q": "Which statement about faecal incontinence is correct in the assessment of diarrhoea?", "o": ["It must be excluded, because patients may report leakage as diarrhoea", "It excludes malabsorption", "It confirms a diagnosis of IBS", "It is diagnostic of factitious diarrhoea", "It requires no assessment"], "a": 0, "e": "Faecal incontinence and OCD should be excluded first, because the patient may be describing leakage rather than true diarrhoea."}, {"q": "Which investigation is required to quantify fat malabsorption?", "o": ["Serum calcitonin", "Hydrogen breath test", "Faecal occult blood", "72-hour stool fat collection", "Stool culture"], "a": 3, "e": "A 72-hour quantitative stool fat collection is the reference method; Sudan staining is only a screening test."}, {"q": "A patient with chronic diarrhoea has a raised CRP. What is the next most appropriate step?", "o": ["Start loperamide and review in 3 months", "Repeat CRP in 6 months", "Trial of a gluten-free diet", "CT or MR enterography", "Reassurance and antispasmodics"], "a": 3, "e": "A raised CRP suggests inflammation and is followed by cross-sectional imaging; a raised calprotectin is followed by endoscopy."}, {"q": "Which of the following is a recognised cause of factitious diarrhoea?", "o": ["Pancreatic insufficiency", "Carcinoid syndrome", "Self-administered osmotic laxatives", "Coeliac disease", "Giardia infection"], "a": 2, "e": "Factitious diarrhoea is self-induced, most often with osmotic laxatives, and is seen in young females, students, prisoners and soldiers."}];
+let i=0, answered=new Array(QS.length).fill(null), score=0;
+const LET='ABCDE';
+const $=id=>document.getElementById(id);
+function renderDots(){
+  $('dots').innerHTML = QS.map((q,k)=>{
+    let c='dot'; if(answered[k]!==null) c+= (answered[k]===QS[k].a?' ok':' bad'); if(k===i) c+=' cur';
+    return '<span class="'+c+'"></span>';
+  }).join('');
+}
+function render(){
+  const q=QS[i];
+  $('qn').textContent=i+1; $('qt').textContent=QS.length;
+  $('qnum').textContent='Question '+(i+1);
+  $('qtext').textContent=q.q;
+  $('sc').textContent=score;
+  const box=$('opts'); box.innerHTML='';
+  q.o.forEach((o,k)=>{
+    const b=document.createElement('button');
+    b.className='opt'; b.innerHTML='<span class="k">'+LET[k]+'</span><span>'+o+'</span>';
+    b.onclick=()=>pick(k);
+    box.appendChild(b);
+  });
+  const a=answered[i];
+  if(a!==null){
+    [...box.children].forEach((b,k)=>{
+      b.disabled=true;
+      if(k===q.a) b.classList.add('ok');
+      if(k===a && a!==q.a) b.classList.add('bad');
+    });
+    const e=$('exp'); e.innerHTML='<b>'+(a===q.a?'Correct.':'Correct answer: '+LET[q.a]+'.')+'</b> '+q.e; e.classList.add('show');
+    $('next').disabled=false;
+    $('next').textContent = (i===QS.length-1)?'See result':'Next';
+  } else {
+    $('exp').classList.remove('show'); $('next').disabled=true; $('next').textContent='Next';
+  }
+  $('prev').disabled = (i===0);
+  renderDots();
+}
+function pick(k){
+  if(answered[i]!==null) return;
+  answered[i]=k; if(k===QS[i].a) score++;
+  render();
+}
+$('next').onclick=()=>{
+  if(i<QS.length-1){ i++; render(); window.scrollTo({top:0,behavior:'smooth'}); }
+  else showResult();
+};
+$('prev').onclick=()=>{ if(i>0){ i--; render(); } };
+$('restart').onclick=()=>{
+  i=0; score=0; answered=new Array(QS.length).fill(null);
+  $('result').classList.remove('show'); $('card').style.display='';
+  render();
+};
+function showResult(){
+  $('card').style.display='none';
+  $('result').classList.add('show');
+  $('scoreBig').textContent=score+' / '+QS.length;
+  const pct=Math.round(score*100/QS.length);
+  let v = pct>=85?'Excellent, you are exam ready.':pct>=70?'Good. Review the ones you missed.':pct>=50?'Fair. Go back to the notes and the Samry sheet.':'Weak. Re-listen to the record, then retry.';
+  $('verdict').textContent=pct+'% · '+v;
+  const missed=QS.map((q,k)=>answered[k]!==q.a?k+1:0).filter(x=>x);
+  $('breakdown').textContent = missed.length? ('Review these questions: '+missed.join(', ')) : 'All answers correct.';
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+render();
+</script></body></html>

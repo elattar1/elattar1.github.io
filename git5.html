@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MCQ — Abdominal Pain</title>
+<style>
+:root{--ink:#14212b;--teal:#0f4c5c;--teal2:#16697a;--bg:#f4f7f8;--ok:#1e7a3c;--okbg:#e8f6ec;--bad:#a3231f;--badbg:#fdecea;--muted:#5b6b75;}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+.wrap{max-width:820px;margin:0 auto;padding:18px 16px 60px}
+header{background:linear-gradient(135deg,#0f4c5c,#16697a);color:#fff;border-radius:14px;padding:18px 20px;margin-bottom:16px}
+header h1{margin:0 0 4px;font-size:19px;letter-spacing:-.2px}
+header p{margin:0;font-size:13px;opacity:.9}
+.bar{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--muted);margin:0 2px 10px}
+.bar b{color:var(--teal)}
+.card{background:#fff;border-radius:14px;padding:18px 18px 16px;box-shadow:0 1px 3px rgba(0,0,0,.07),0 8px 24px rgba(15,76,92,.05)}
+.qnum{font-size:12px;font-weight:700;color:var(--teal2);letter-spacing:.4px;text-transform:uppercase;margin-bottom:6px}
+.qtext{font-size:15.5px;font-weight:600;margin-bottom:14px}
+.opt{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;background:#fff;border:1.5px solid #dbe4e8;border-radius:10px;padding:11px 13px;margin-bottom:9px;font-size:14.2px;cursor:pointer;transition:all .12s;color:var(--ink);font-family:inherit}
+.opt:hover:not(:disabled){border-color:var(--teal2);background:#f7fbfc}
+.opt .k{flex:0 0 22px;height:22px;border-radius:50%;background:#eef3f5;color:var(--teal);font-weight:700;font-size:12px;display:flex;align-items:center;justify-content:center}
+.opt:disabled{cursor:default}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}
+.opt.ok .k{background:var(--ok);color:#fff}
+.opt.bad{border-color:var(--bad);background:var(--badbg)}
+.opt.bad .k{background:var(--bad);color:#fff}
+.exp{display:none;margin-top:12px;padding:12px 14px;border-radius:10px;background:#f3f8f9;border-left:4px solid var(--teal2);font-size:13.8px}
+.exp.show{display:block}
+.exp b{color:var(--teal)}
+.nav{display:flex;justify-content:space-between;align-items:center;margin-top:14px;gap:10px}
+button.primary{background:var(--teal);color:#fff;border:0;border-radius:10px;padding:11px 18px;font-size:14px;font-weight:600;cursor:pointer}
+button.primary:disabled{opacity:.45;cursor:default}
+button.ghost{background:#fff;border:1.5px solid #dbe4e8;color:var(--teal);border-radius:10px;padding:10px 16px;font-size:13.5px;cursor:pointer}
+.dots{display:flex;gap:5px;flex-wrap:wrap}
+.dot{width:9px;height:9px;border-radius:50%;background:#dbe4e8}
+.dot.ok{background:var(--ok)} .dot.bad{background:var(--bad)} .dot.cur{outline:2px solid var(--teal2);outline-offset:1px}
+.result{display:none}
+.result.show{display:block}
+.score{font-size:40px;font-weight:800;color:var(--teal);margin:6px 0}
+.rline{font-size:13.5px;color:var(--muted);margin-bottom:4px}
+</style></head><body>
+<div class="wrap">
+<header><h1>Abdominal Pain — MCQ</h1><p>27 questions · instant feedback with a line of explanation · works offline</p></header>
+<div class="bar"><span>Question <b id="qn">1</b> of <b id="qt">27</b></span><span>Score <b id="sc">0</b></span></div>
+<div class="dots" id="dots"></div>
+<div class="card" id="card">
+  <div class="qnum" id="qnum">Question 1</div>
+  <div class="qtext" id="qtext"></div>
+  <div id="opts"></div>
+  <div class="exp" id="exp"></div>
+  <div class="nav"><button class="ghost" id="prev">Back</button><button class="primary" id="next" disabled>Next</button></div>
+</div>
+<div class="card result" id="result">
+  <div class="qnum">Result</div>
+  <div class="score" id="scoreBig">0</div>
+  <div class="rline" id="verdict"></div>
+  <div class="rline" id="breakdown"></div>
+  <div class="nav"><button class="primary" id="restart">Restart</button></div>
+</div>
+</div>
+<script>
+const QS = [{"q": "A patient describes a dull, poorly localized periumbilical ache. Which type of pain is this?", "o": ["Referred pain", "Parietal pain", "Visceral pain", "Neuropathic pain", "Somatic wall pain"], "a": 2, "e": "Visceral pain arises from organs covered by peritoneum, which have few nerve fibres, so it is dull, poorly localized and mild to moderate."}, {"q": "Which feature best characterizes parietal (somatic) pain?", "o": ["Associated with jaundice", "Poorly localized and colicky", "Felt in a remote area with no tenderness there", "Relieved by antacids", "Severe, sharply localized to the dermatome, worse with movement"], "a": 4, "e": "Parietal pain comes from irritation of the parietal peritoneum, which is richly innervated; it is severe, well localized, constant and worse on movement."}, {"q": "A patient with acute cholecystitis feels pain at the tip of the right shoulder but has no tenderness there. What is this called?", "o": ["Psychogenic pain", "Referred tenderness", "Visceral pain", "Radicular pain", "Referred pain"], "a": 4, "e": "Referred pain is visceral pain felt in a remote area of the same dermatome; it is a symptom with no sign, so there is no tenderness at the referred site."}, {"q": "How long does uncomplicated biliary pain usually last?", "o": ["Exactly 24 hours", "At least 30 minutes, plateauing within an hour", "More than 12 hours", "Several days", "Less than 5 minutes"], "a": 1, "e": "Biliary pain lasts at least 30 minutes and plateaus within an hour, and the abdominal examination is typically unremarkable."}, {"q": "Which finding best distinguishes acute cholecystitis from biliary colic?", "o": ["Absence of gallstones on ultrasound", "Pain lasting more than 4-6 hours with fever and a positive Murphy sign", "Pain radiating to the left shoulder", "Pain lasting 30 minutes without fever", "Normal white cell count"], "a": 1, "e": "Cholecystitis gives prolonged pain (more than 4-6 hours), fever, guarding, a positive Murphy sign and leukocytosis; biliary colic is shorter with a normal examination."}, {"q": "Which is the commonest type of visceral abscess?", "o": ["Liver abscess", "Renal abscess", "Pancreatic abscess", "Splenic abscess", "Psoas abscess"], "a": 0, "e": "Liver abscess is the commonest visceral abscess; risk factors include diabetes, hepatobiliary or pancreatic disease and liver transplantation."}, {"q": "Epigastric pain can be the presenting symptom of which cardiac emergency?", "o": ["Atrial fibrillation", "Acute myocardial infarction", "Aortic stenosis", "Heart failure", "Pericarditis only"], "a": 1, "e": "Acute myocardial infarction can present with epigastric pain, vomiting, sweating or dyspnoea, so an ECG and troponin are needed in at-risk patients."}, {"q": "Which position typically relieves the pain of acute pancreatitis?", "o": ["Standing still", "Lying flat on the back", "Sitting upright and leaning forward", "Lying on the right side", "Prone position"], "a": 2, "e": "Pancreatitis pain is partially relieved by sitting upright or leaning forward, while peritonitis makes patients lie motionless on their backs."}, {"q": "Which sign indicates severe necrotizing pancreatitis?", "o": ["Murphy sign", "Psoas sign", "Rovsing sign", "Cullen sign and Grey Turner sign", "Blumberg sign"], "a": 3, "e": "Periumbilical bruising (Cullen sign) and flank bruising (Grey Turner sign) suggest severe necrotizing pancreatitis."}, {"q": "Serum amylase is most useful when:", "o": ["It is three times the upper limit of normal within 24 hours of onset", "It is normal", "It is mildly raised at any time", "It is measured after 5 days", "It is measured in urine only"], "a": 0, "e": "Amylase is highly sensitive when it reaches three times the upper limit of normal within 24 hours of pain onset, then falls over 3-5 days; lipase stays elevated longer."}, {"q": "Which test best assesses the severity and prognosis of acute pancreatitis?", "o": ["Blood film", "Serum amylase", "CRP", "Serum lipase", "Alkaline phosphatase"], "a": 2, "e": "CRP is used to assess disease severity and prognosis; baseline bloods are repeated at 24 and 48 hours."}, {"q": "Which is NOT part of the initial management of acute pancreatitis?", "o": ["Immediate ERCP in every patient", "Nasogastric suction", "IV resuscitation", "Analgesia and feeding", "Antibiotics if infection is evident"], "a": 0, "e": "ERCP is reserved for selected cases with duct stones; initial management is resuscitation, NG suction, antibiotics only if infected, analgesia, feeding and anticoagulation."}, {"q": "A patient with a gastric ulcer typically has pain that:", "o": ["Improves with meals", "Radiates to the right shoulder", "Is always relieved by vomiting", "Occurs only at night", "Improves with fasting"], "a": 4, "e": "Gastric ulcer pain improves with fasting, while duodenal ulcer pain improves with meals and recurs several hours later."}, {"q": "A 25-year-old has periumbilical pain that migrates to the right lower quadrant with anorexia and vomiting. What is the diagnosis?", "o": ["Mesenteric ischaemia", "Cholecystitis", "Diverticulitis", "Acute appendicitis", "Renal colic"], "a": 3, "e": "Acute appendicitis classically begins periumbilically and localizes to the right lower quadrant when the peritoneum becomes involved."}, {"q": "Which feature is typical of diverticulitis?", "o": ["Right upper quadrant pain with jaundice", "Pain out of proportion to examination", "Periumbilical pain migrating to the right iliac fossa", "Pain relieved by leaning forward", "Left lower quadrant pain with fever and leukocytosis"], "a": 4, "e": "Diverticulitis results from faecal stagnation and pressure necrosis in a diverticulum, giving left lower quadrant pain, fever and leukocytosis."}, {"q": "Renal colic pain typically radiates:", "o": ["To the left scapula", "To the epigastrium only", "To the right shoulder", "Nowhere", "From the loin to the groin"], "a": 4, "e": "Kidney stone pain begins when the stone passes into the ureter and radiates from the loin to the groin."}, {"q": "A patient with pyelonephritis is most likely to have:", "o": ["Rebound tenderness with absent bowel sounds", "Costovertebral angle tenderness with fever and chills", "Murphy sign", "Arcus senilis", "Cullen sign"], "a": 1, "e": "Pyelonephritis gives fever, chills, flank pain and costovertebral angle tenderness, with or without cystitis symptoms."}, {"q": "Which patients with perforation may have little or no pain and tenderness?", "o": ["Athletes", "Children under 5", "Patients with hypertension", "Patients on immunosuppressive or anti-inflammatory agents", "Patients with migraine"], "a": 3, "e": "Immunosuppressive and anti-inflammatory drugs blunt the inflammatory response, so perforation can present with minimal signs and be missed."}, {"q": "Pain out of proportion to examination is characteristic of:", "o": ["Peptic ulcer disease", "Biliary colic", "Acute cholecystitis", "Acute mesenteric ischaemia", "Diverticulitis"], "a": 3, "e": "Acute mesenteric ischaemia classically causes severe diffuse pain with a deceptively soft abdomen, because pain starts as visceral ischaemia before peritoneal signs appear."}, {"q": "Which statement about familial Mediterranean fever is correct?", "o": ["Attacks last 1-3 days and resolve spontaneously with the patient well in between", "It causes chronic daily pain", "It always requires surgery", "It is diagnosed by Murphy sign", "Attacks last weeks and never resolve"], "a": 0, "e": "FMF causes recurrent attacks of serositis with fever lasting one to three days, resolving spontaneously, with the patient entirely well between attacks."}, {"q": "Which pain pattern suggests chronic mesenteric ischaemia?", "o": ["Pain with haematuria", "Pain only at night", "Pain with jaundice", "Pain starting within an hour of eating with weight loss", "Pain relieved by food"], "a": 3, "e": "Chronic mesenteric ischaemia causes postprandial pain (intestinal angina), weight loss, nausea, vomiting and diarrhoea; patients may develop sitophobia."}, {"q": "Sudden severe abdominal pain with syncope should raise concern for:", "o": ["Irritable bowel syndrome", "Lactose intolerance", "Ruptured ectopic pregnancy or abdominal aortic aneurysm", "Gastro-oesophageal reflux", "Chronic constipation"], "a": 2, "e": "Sudden severe onset suggests a catastrophic intra-abdominal event such as ruptured ectopic pregnancy, AAA or perforated viscus; syncope raises concern further."}, {"q": "Which investigation is mandatory in every woman of childbearing age with acute abdominal pain?", "o": ["Liver biopsy", "Pregnancy test", "ERCP", "Colonoscopy", "Barium enema"], "a": 1, "e": "A pregnancy test is mandatory because ectopic pregnancy is a life-threatening cause of acute abdominal pain."}, {"q": "Which finding on auscultation indicates ileus?", "o": ["A bruit over the aorta", "High-pitched bowel sounds", "Absent bowel sounds for at least 3 minutes", "Absent breath sounds", "A succussion splash"], "a": 2, "e": "Absent intestinal sounds for at least 3 minutes indicate ileus, whereas high-pitched sounds suggest obstruction."}, {"q": "Guarding is typically absent in which condition?", "o": ["Peritonitis", "Acute appendicitis with perforation", "Renal colic and pancreatitis", "Perforated peptic ulcer", "Diverticular abscess"], "a": 2, "e": "Deeper sources of pain such as renal colic and pancreatitis typically do not produce guarding, which is an early sign of peritoneal inflammation."}, {"q": "A 48-year-old smoker on regular NSAIDs has 3 hours of severe pain, BP 90/60, pulse 130, fever and rebound tenderness, with air under the right diaphragm on erect chest X-ray. What is the diagnosis?", "o": ["Acute pancreatitis", "Renal colic", "Perforated peptic ulcer", "Acute cholecystitis", "Diverticulitis"], "a": 2, "e": "NSAID use, peritonitic signs, shock and free air under the diaphragm indicate a perforated peptic ulcer; treatment is resuscitation then surgery, not endoscopy."}, {"q": "A 55-year-old smoker with diabetes, previous MI and xanthelasma has postprandial pain radiating to the back, bulky offensive stools and weight loss. Which investigation confirms the diagnosis?", "o": ["Anti-tTG antibody", "CT mesenteric angiography", "Murphy sign", "Hydrogen breath test", "Erect chest X-ray"], "a": 1, "e": "The picture suggests chronic mesenteric ischaemia; CT mesenteric angiography confirms it after other causes such as chronic pancreatitis are excluded."}];
+let i=0, answered=new Array(QS.length).fill(null), score=0;
+const LET='ABCDE';
+const $=id=>document.getElementById(id);
+function renderDots(){
+  $('dots').innerHTML = QS.map((q,k)=>{
+    let c='dot'; if(answered[k]!==null) c+= (answered[k]===QS[k].a?' ok':' bad'); if(k===i) c+=' cur';
+    return '<span class="'+c+'"></span>';
+  }).join('');
+}
+function render(){
+  const q=QS[i];
+  $('qn').textContent=i+1; $('qt').textContent=QS.length;
+  $('qnum').textContent='Question '+(i+1);
+  $('qtext').textContent=q.q;
+  $('sc').textContent=score;
+  const box=$('opts'); box.innerHTML='';
+  q.o.forEach((o,k)=>{
+    const b=document.createElement('button');
+    b.className='opt'; b.innerHTML='<span class="k">'+LET[k]+'</span><span>'+o+'</span>';
+    b.onclick=()=>pick(k);
+    box.appendChild(b);
+  });
+  const a=answered[i];
+  if(a!==null){
+    [...box.children].forEach((b,k)=>{
+      b.disabled=true;
+      if(k===q.a) b.classList.add('ok');
+      if(k===a && a!==q.a) b.classList.add('bad');
+    });
+    const e=$('exp'); e.innerHTML='<b>'+(a===q.a?'Correct.':'Correct answer: '+LET[q.a]+'.')+'</b> '+q.e; e.classList.add('show');
+    $('next').disabled=false;
+    $('next').textContent = (i===QS.length-1)?'See result':'Next';
+  } else {
+    $('exp').classList.remove('show'); $('next').disabled=true; $('next').textContent='Next';
+  }
+  $('prev').disabled = (i===0);
+  renderDots();
+}
+function pick(k){
+  if(answered[i]!==null) return;
+  answered[i]=k; if(k===QS[i].a) score++;
+  render();
+}
+$('next').onclick=()=>{
+  if(i<QS.length-1){ i++; render(); window.scrollTo({top:0,behavior:'smooth'}); }
+  else showResult();
+};
+$('prev').onclick=()=>{ if(i>0){ i--; render(); } };
+$('restart').onclick=()=>{
+  i=0; score=0; answered=new Array(QS.length).fill(null);
+  $('result').classList.remove('show'); $('card').style.display='';
+  render();
+};
+function showResult(){
+  $('card').style.display='none';
+  $('result').classList.add('show');
+  $('scoreBig').textContent=score+' / '+QS.length;
+  const pct=Math.round(score*100/QS.length);
+  let v = pct>=85?'Excellent, you are exam ready.':pct>=70?'Good. Review the ones you missed.':pct>=50?'Fair. Go back to the notes and the Samry sheet.':'Weak. Re-listen to the record, then retry.';
+  $('verdict').textContent=pct+'% · '+v;
+  const missed=QS.map((q,k)=>answered[k]!==q.a?k+1:0).filter(x=>x);
+  $('breakdown').textContent = missed.length? ('Review these questions: '+missed.join(', ')) : 'All answers correct.';
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+render();
+</script></body></html>
