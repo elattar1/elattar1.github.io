@@ -36,9 +36,58 @@ button.ghost{background:#fff;border:1.5px solid #dbe4e8;color:var(--teal);border
 .result.show{display:block}
 .score{font-size:40px;font-weight:800;color:var(--teal);margin:6px 0}
 .rline{font-size:13.5px;color:var(--muted);margin-bottom:4px}
-</style></head><body>
+
+/* ---- dark theme ---- */
+html[data-theme="dark"]{--ink:#e6eef2;--bg:#0e1519;--muted:#9fb0b9;--teal:#7fd1e0;--teal2:#57b8cb;--ok:#4ade80;--okbg:#12301f;--bad:#ff8a80;--badbg:#3a1512;color-scheme:dark}
+html[data-theme="dark"] .card{background:#16242c;border:1px solid #26383f;box-shadow:none}
+html[data-theme="dark"] .opt{background:#1b2b34;border-color:#2d414c;color:var(--ink)}
+html[data-theme="dark"] .opt:hover:not(:disabled){background:#22343f;border-color:var(--teal2)}
+html[data-theme="dark"] .opt .k{background:#22343f;color:var(--teal)}
+html[data-theme="dark"] .opt.ok{background:#12301f;border-color:#2f8f57}
+html[data-theme="dark"] .opt.ok .k{background:#2f8f57;color:#04120a}
+html[data-theme="dark"] .opt.bad{background:#3a1512;border-color:#c0504a}
+html[data-theme="dark"] .opt.bad .k{background:#c0504a;color:#1a0705}
+html[data-theme="dark"] .exp{background:#16242c;border-left-color:var(--teal2)}
+html[data-theme="dark"] .exp b{color:var(--teal)}
+html[data-theme="dark"] button.ghost{background:#1b2b34;border-color:#2d414c;color:var(--teal)}
+html[data-theme="dark"] button.primary{background:#1d7f97;color:#fff}
+html[data-theme="dark"] .dot{background:#2d414c}
+html[data-theme="dark"] header{background:linear-gradient(135deg,#0a2b35,#0f4c5c)}
+html[data-theme="dark"] .bar b{color:var(--teal)}
+/* ---- theme toggle ---- */
+header{position:relative}
+header h1{padding-right:104px}
+.tt{position:absolute;top:14px;right:14px;background:rgba(255,255,255,.18);color:#fff;border:0;border-radius:20px;padding:8px 13px;font-size:13px;font-weight:600;line-height:1;cursor:pointer;font-family:inherit}
+.tt:hover{background:rgba(255,255,255,.3)}
+.tt:active{transform:scale(.97)}
+</style><script>
+(function(){
+  var KEY='mcq-theme', root=document.documentElement;
+  var mq=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)');
+  function stored(){try{return localStorage.getItem(KEY)}catch(e){return null}}
+  function apply(t){
+    root.setAttribute('data-theme', t);
+    var b=document.getElementById('themeBtn');
+    if(b){ b.textContent = (t==='dark' ? '\u2600\uFE0F Light' : '\uD83C\uDF19 Dark'); b.setAttribute('aria-label', t==='dark' ? 'Switch to light mode' : 'Switch to dark mode'); }
+  }
+  apply(stored() || (mq && mq.matches ? 'dark' : 'light'));
+  if(mq && mq.addEventListener){ mq.addEventListener('change', function(e){ if(!stored()) apply(e.matches ? 'dark' : 'light'); }); }
+  document.addEventListener('DOMContentLoaded', function(){
+    var b=document.getElementById('themeBtn');
+    if(!b) return;
+    apply(root.getAttribute('data-theme') || 'light');
+    b.addEventListener('click', function(){
+      var next = root.getAttribute('data-theme')==='dark' ? 'light' : 'dark';
+      apply(next);
+      try{ localStorage.setItem(KEY, next); }catch(e){}
+    });
+  });
+})();
+</script>
+</head><body>
 <div class="wrap">
-<header><h1>Chronic Diarrhea — MCQ</h1><p>27 questions · instant feedback with a line of explanation · works offline</p></header>
+<header><h1>Chronic Diarrhea — MCQ</h1><p>27 questions · instant feedback with a line of explanation · works offline</p><button id="themeBtn" class="tt" type="button">Dark</button>
+</header>
 <div class="bar"><span>Question <b id="qn">1</b> of <b id="qt">27</b></span><span>Score <b id="sc">0</b></span></div>
 <div class="dots" id="dots"></div>
 <div class="card" id="card">

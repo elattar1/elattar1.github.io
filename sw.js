@@ -1,5 +1,5 @@
 /* MCQ GIT service worker — bump VERSION on every release */
-const VERSION = 'mcq-v3';
+const VERSION = 'mcq-v4';
 const CACHE = VERSION;
 
 /* Everything listed here is downloaded once and then served from the cache,

@@ -35,7 +35,48 @@ main{max-width:900px;margin:18px auto 60px;padding:0 14px}
 .fb .verdict{font-weight:800;display:block;margin-bottom:4px}
 .fb.good .verdict{color:var(--green)} .fb.bad .verdict{color:var(--red)}
 footer{text-align:center;font-size:12px;color:#5b7385;padding:0 14px 30px}
-</style></head><body>
+
+/* ---- dark theme ---- */
+html[data-theme="dark"]{--bg:#0d1519;--navy:#0a2f44;--blue:#6fc3e8;--green:#4ade80;--red:#ff8a80;color-scheme:dark}
+html[data-theme="dark"] body{background:var(--bg);color:#e6eef2}
+html[data-theme="dark"] header{background:linear-gradient(135deg,#07283a,#0b3d5c)}
+html[data-theme="dark"] .card{background:#16242c;box-shadow:none}
+html[data-theme="dark"] .qnum{background:#123c52;color:#dff2fa}
+html[data-theme="dark"] .tag{color:#9fb0b9}
+html[data-theme="dark"] .opt{background:#1b2b34;border-color:#2d414c;color:#e6eef2}
+html[data-theme="dark"] .opt:hover:not(:disabled){background:#22343f;border-color:#3f6d84}
+html[data-theme="dark"] .opt.right{background:#12301f;border-color:#2f8f57}
+html[data-theme="dark"] .opt.wrong{background:#3a1512;border-color:#c0504a}
+html[data-theme="dark"] .fb{background:#16242c;border-left-color:var(--blue)}
+html[data-theme="dark"] footer{color:#9fb0b9}
+html[data-theme="dark"] button.act{background:#22343f;color:#dff2fa}
+html[data-theme="dark"] button.act:hover{background:#2c4453}
+html[data-theme="dark"] #themeBtn{background:rgba(255,255,255,.2);color:#fff}
+</style><script>
+(function(){
+  var KEY='mcq-theme', root=document.documentElement;
+  var mq=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)');
+  function stored(){try{return localStorage.getItem(KEY)}catch(e){return null}}
+  function apply(t){
+    root.setAttribute('data-theme', t);
+    var b=document.getElementById('themeBtn');
+    if(b){ b.textContent = (t==='dark' ? '\u2600\uFE0F Light' : '\uD83C\uDF19 Dark'); b.setAttribute('aria-label', t==='dark' ? 'Switch to light mode' : 'Switch to dark mode'); }
+  }
+  apply(stored() || (mq && mq.matches ? 'dark' : 'light'));
+  if(mq && mq.addEventListener){ mq.addEventListener('change', function(e){ if(!stored()) apply(e.matches ? 'dark' : 'light'); }); }
+  document.addEventListener('DOMContentLoaded', function(){
+    var b=document.getElementById('themeBtn');
+    if(!b) return;
+    apply(root.getAttribute('data-theme') || 'light');
+    b.addEventListener('click', function(){
+      var next = root.getAttribute('data-theme')==='dark' ? 'light' : 'dark';
+      apply(next);
+      try{ localStorage.setItem(KEY, next); }catch(e){}
+    });
+  });
+})();
+</script>
+</head><body>
 <header>
   <h1>GERD &amp; Dysphagia — Interactive MCQs</h1>
   <div class="sub">Internal Medicine · Lecture 10 · 25 questions — click an option to see the answer and why</div>
@@ -44,6 +85,7 @@ footer{text-align:center;font-size:12px;color:#5b7385;padding:0 14px 30px}
     <span class="pill">Answered <b id="done">0</b></span>
     <button class="act" id="reset">Reset</button>
     <button class="act" id="reveal">Show all answers</button>
+    <button class="act" id="themeBtn">Dark</button>
   </div>
 </header>
 <main><section class="card" id="q1">
