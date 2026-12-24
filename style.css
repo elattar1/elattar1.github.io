@@ -161,3 +161,16 @@ section.block h2{font-size:12.5px;letter-spacing:.09em;text-transform:uppercase;
 footer.foot{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .missed li b{color:var(--ink);font-weight:600;margin-right:4px}
 .missed li{line-height:1.45}
+
+/* lecture notes rendering */
+.notes strong{font-weight:650}
+.notes code{background:var(--soft);border-radius:5px;padding:1px 5px;font-size:.92em}
+.notes ol,.notes ul{margin:0 0 14px;padding-left:22px}
+.notes ol li,.notes ul li{margin-bottom:7px}
+.notes h3{font-size:15.5px;margin:20px 0 8px;letter-spacing:-.01em}
+.notes h3:first-child{margin-top:0}
+.tbl{overflow-x:auto;margin:0 0 16px;-webkit-overflow-scrolling:touch}
+.tbl table{border-collapse:collapse;width:100%;font-size:13.5px;min-width:420px}
+.tbl th,.tbl td{border:1px solid var(--line);padding:7px 9px;text-align:right;vertical-align:top}
+.tbl th{background:var(--soft);font-weight:650}
+.tbl td{line-height:1.4}
