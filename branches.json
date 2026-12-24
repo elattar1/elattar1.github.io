@@ -12,57 +12,60 @@
      "title": "Acute Hepatitis",
      "notes": [],
      "hot": [],
-     "pdf": null
+     "pdf": "hepatology-oneday-notes.pdf#page=1"
     },
     {
      "n": 2,
      "title": "Chronic Hepatitis",
      "notes": [],
      "hot": [],
-     "pdf": null
+     "pdf": "hepatology-oneday-notes.pdf#page=3"
     },
     {
      "n": 3,
      "title": "Drug-Induced Liver Injury + Non-Alcoholic Fatty Liver Disease",
      "notes": [],
      "hot": [],
-     "pdf": null
+     "pdf": "hepatology-oneday-notes.pdf#page=3"
     },
     {
      "n": 4,
      "title": "Liver Cirrhosis",
      "notes": [],
      "hot": [],
-     "pdf": null
+     "pdf": "hepatology-oneday-notes.pdf#page=4"
     },
     {
      "n": 5,
      "title": "Hypersplenism",
      "notes": [],
      "hot": [],
-     "pdf": null
+     "pdf": "hepatology-oneday-notes.pdf#page=5"
     },
     {
      "n": 6,
      "title": "Hepatic Encephalopathy",
      "notes": [],
      "hot": [],
-     "pdf": null
+     "pdf": "hepatology-oneday-notes.pdf#page=7"
     },
     {
      "n": 7,
      "title": "Budd-Chiari Syndrome + Autoimmune Hepatitis + Primary Biliary Cholangitis & Primary Sclerosing Cholangitis + Approach to High Liver Enzymes",
      "notes": [],
      "hot": [],
-     "pdf": null
+     "pdf": "hepatology-oneday-notes.pdf#page=8"
     },
     {
      "n": 8,
      "title": "Hepatic Focal Lesions",
      "notes": [],
      "hot": [],
-     "pdf": null
+     "pdf": "hepatology-oneday-notes.pdf#page=9"
     }
+   ],
+   "files": [
+    "questions-hep.json"
    ]
   },
   {
@@ -133,6 +136,10 @@
      "hot": [],
      "pdf": null
     }
+   ],
+   "files": [
+    "questions-git.json",
+    "questions-git-2.json"
    ]
   },
   {
@@ -224,6 +231,9 @@
      "hot": [],
      "pdf": null
     }
+   ],
+   "files": [
+    "questions-cardio.json"
    ]
   }
  ]
