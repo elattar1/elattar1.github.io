@@ -1,1 +1,1382 @@
-[]
+[
+ {
+  "lecture": "1 Acute Hepatitis",
+  "q": "A 33-year-old man has 5 days of fatigue, anorexia, RUQ pain and dark urine. WBC 3.2 with relative lymphocytosis, ALT 2780 U/L, AST 2110 U/L, total bilirubin 6.3 mg/dL (direct 5.9), ALP, GGT, albumin and INR normal. US shows mild hepatosplenomegaly. Most likely diagnosis?",
+  "options": [
+   "Haemolytic jaundice",
+   "Obstructive jaundice",
+   "Acute viral hepatitis",
+   "Chronic hepatitis",
+   "Paracetamol overdose"
+  ],
+  "answer": 2,
+  "reason": "Hepatocellular pattern above 10x with direct hyperbilirubinaemia and lymphocytosis means acute viral hepatitis.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "1 Acute Hepatitis",
+  "q": "A patient has jaundice with ALT 3200 U/L, ALP 90 U/L and INR 1.1. Which pattern is this?",
+  "options": [
+   "Cholestatic",
+   "Hepatocellular",
+   "Mixed",
+   "Pre-hepatic",
+   "Isolated hyperbilirubinaemia"
+  ],
+  "answer": 1,
+  "reason": "ALT above 10x normal with normal ALP is a hepatocellular pattern.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "1 Acute Hepatitis",
+  "q": "A 25-year-old returns from a rural trip and develops jaundice 3 weeks later. HAV IgM is positive. When was he most infectious?",
+  "options": [
+   "During convalescence",
+   "In the 2 weeks before jaundice appeared",
+   "Only after jaundice appeared",
+   "Two weeks after recovery",
+   "He is never infectious"
+  ],
+  "answer": 1,
+  "reason": "Peak faecal shedding and maximum infectivity are in the prodromal phase before jaundice.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "1 Acute Hepatitis",
+  "q": "A patient with acute hepatitis B is in the window period. Which marker is positive?",
+  "options": [
+   "HBsAg",
+   "Anti-HBs",
+   "Anti-HBc IgM",
+   "Anti-HBe",
+   "HBeAg"
+  ],
+  "answer": 2,
+  "reason": "HBsAg has cleared and anti-HBs has not appeared; anti-HBc IgM is the only positive marker.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "1 Acute Hepatitis",
+  "q": "A nurse is exposed to blood from an HBsAg-positive patient and is not vaccinated. Best post-exposure management?",
+  "options": [
+   "Observation only",
+   "Interferon alfa for 6 months",
+   "HBIG only after 3 months",
+   "HBIG within 48 hours plus vaccination as soon as possible",
+   "Entecavir immediately"
+  ],
+  "answer": 3,
+  "reason": "Unvaccinated exposure needs HBIG ideally within 24-48 hours plus active vaccination.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "1 Acute Hepatitis",
+  "q": "Four weeks after a needlestick from an HCV-positive patient, which test diagnoses acute infection?",
+  "options": [
+   "Anti-HCV antibody",
+   "HCV RNA by PCR",
+   "ALT alone",
+   "Anti-HBc IgM",
+   "Abdominal ultrasound"
+  ],
+  "answer": 1,
+  "reason": "Anti-HCV appears only after 7-8 weeks while HCV RNA is detectable at 2-4 weeks.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "1 Acute Hepatitis",
+  "q": "A 28-year-old has HBsAg positive, HBeAg positive, high HBV DNA and ALT 60 U/L. Which statement about risk to his partner is correct?",
+  "options": [
+   "HBeAg positivity indicates high infectivity",
+   "HBsAg alone indicates low infectivity",
+   "Anti-HBe indicates high infectivity",
+   "HBV DNA does not correlate with infectivity",
+   "HBeAg positive patients are not infectious"
+  ],
+  "answer": 0,
+  "reason": "HBeAg reflects active replication and high infectivity; the partner needs vaccination.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "1 Acute Hepatitis",
+  "q": "A pregnant woman in the third trimester develops acute hepatitis with high mortality risk. Which virus is most likely?",
+  "options": [
+   "Hepatitis A",
+   "Hepatitis B",
+   "Hepatitis C",
+   "Hepatitis D",
+   "Hepatitis E"
+  ],
+  "answer": 4,
+  "reason": "HEV carries high mortality in pregnancy; admit and monitor.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "1 Acute Hepatitis",
+  "q": "A patient with HBV cirrhosis becomes jaundiced with bilirubin rising from 3 to 9 mg/dL while ALT falls from 800 to 120 U/L. What does this indicate?",
+  "options": [
+   "Improving hepatitis",
+   "Resolving cholestasis",
+   "Poor prognosis with loss of hepatocyte mass",
+   "Drug-induced cholestasis",
+   "Gilbert syndrome"
+  ],
+  "answer": 2,
+  "reason": "Rising bilirubin with falling transaminases means hepatocytes are lost, not recovery.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "1 Acute Hepatitis",
+  "q": "A 30-year-old presents with jaundice, INR 2.6 and confusion. Bilirubin 12 mg/dL, ALT 900 U/L. What is the diagnosis?",
+  "options": [
+   "Acute liver injury without failure",
+   "Acute liver failure",
+   "Chronic hepatitis flare without failure",
+   "Cholestatic jaundice",
+   "Haemolytic anaemia"
+  ],
+  "answer": 1,
+  "reason": "Jaundice plus coagulopathy plus encephalopathy is acute liver failure; ICU and transplant assessment.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "2 Chronic Hepatitis",
+  "q": "A 40-year-old man has ALT 95 U/L on three occasions over 7 months, HBsAg positive, HBeAg negative, HBV DNA 2000 IU/mL. What is the diagnosis?",
+  "options": [
+   "Acute hepatitis B",
+   "Inactive carrier state",
+   "Chronic hepatitis B with reactivation",
+   "Resolved hepatitis B",
+   "Autoimmune hepatitis"
+  ],
+  "answer": 2,
+  "reason": "Persistent ALT beyond 6 months with detectable DNA and HBeAg-negative pattern (pre-core mutant) means reactivation needing treatment.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "2 Chronic Hepatitis",
+  "q": "Which finding best distinguishes chronic from acute hepatitis?",
+  "options": [
+   "ALT above 1000 U/L",
+   "Presence of jaundice",
+   "Duration of inflammation of at least 6 months",
+   "Splenomegaly",
+   "Positive viral markers"
+  ],
+  "answer": 2,
+  "reason": "Six months is the dividing line; severity is unrelated to chronicity.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "2 Chronic Hepatitis",
+  "q": "A patient with chronic HCV has a normal ALT. What can you conclude about his liver?",
+  "options": [
+   "No fibrosis is possible",
+   "Enzymes correlate well with fibrosis stage",
+   "Normal ALT does not exclude significant fibrosis",
+   "He does not need fibrosis assessment",
+   "He has cleared the virus"
+  ],
+  "answer": 2,
+  "reason": "In HCV the enzyme level does not reflect inflammation or fibrosis; assess fibrosis with FIB-4 or elastography.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "2 Chronic Hepatitis",
+  "q": "A patient with chronic HBV has cirrhosis (APRI 2.4) but normal ALT, HBeAg negative and undetectable DNA. Management?",
+  "options": [
+   "No treatment, follow up yearly",
+   "Entecavir or tenofovir regardless of ALT and DNA",
+   "Start interferon alfa",
+   "Repeat ALT in 1 year",
+   "Immediate transplant assessment"
+  ],
+  "answer": 1,
+  "reason": "Cirrhosis or APRI above 2 is an indication for antiviral therapy irrespective of ALT, DNA or HBeAg.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "2 Chronic Hepatitis",
+  "q": "A patient with chronic HBV develops jaundice with ALP 550 U/L, AST 258, normal albumin and undetectable HBV DNA. What should you suspect first?",
+  "options": [
+   "Acute flare of hepatitis B",
+   "Biliary obstruction or pancreatic head tumour",
+   "Hepatitis D superinfection",
+   "Drug-induced hepatitis",
+   "Ruptured hepatocellular carcinoma"
+  ],
+  "answer": 1,
+  "reason": "Cholestatic pattern with preserved synthetic function and inactive HBV points to obstruction; image the biliary tree.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "2 Chronic Hepatitis",
+  "q": "Which marker combination indicates past HBV infection with immunity rather than vaccination?",
+  "options": [
+   "Anti-HBs alone",
+   "HBsAg positive",
+   "Anti-HBc IgG plus anti-HBs",
+   "Anti-HBc IgM",
+   "HBeAg"
+  ],
+  "answer": 2,
+  "reason": "Vaccination produces anti-HBs only; natural infection also leaves anti-HBc IgG.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "2 Chronic Hepatitis",
+  "q": "A patient with chronic HBV deteriorates rapidly and anti-HDV is positive. Which statement is correct?",
+  "options": [
+   "Co-infection with a good prognosis",
+   "Superinfection accelerates fibrosis and liver failure",
+   "HDV cannot occur with HBV",
+   "HDV requires HCV for entry",
+   "HDV vaccination is routine"
+  ],
+  "answer": 1,
+  "reason": "HDV superinfection on chronic HBV is the most aggressive form; HBV vaccine prevents it.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "2 Chronic Hepatitis",
+  "q": "Which regimen is first-line therapy for chronic hepatitis B?",
+  "options": [
+   "Sofosbuvir plus ribavirin",
+   "Entecavir or tenofovir",
+   "Lamivudine plus adefovir",
+   "Peg-interferon plus ribavirin",
+   "Boceprevir plus ribavirin"
+  ],
+  "answer": 1,
+  "reason": "Entecavir and tenofovir have a high genetic barrier and are first line.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "2 Chronic Hepatitis",
+  "q": "A genotype 4 HCV patient without cirrhosis is treated with sofosbuvir and ledipasvir. How is cure defined?",
+  "options": [
+   "Normal ALT at end of treatment",
+   "Negative PCR at 12 and 24 weeks after treatment end",
+   "Negative anti-HCV at 6 months",
+   "Undetectable HBsAg",
+   "Normal liver ultrasound"
+  ],
+  "answer": 1,
+  "reason": "SVR means negative HCV RNA 12 and 24 weeks after therapy; anti-HCV can stay positive for life.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "2 Chronic Hepatitis",
+  "q": "Which patient with HCV should NOT receive elbasvir and grazoprevir?",
+  "options": [
+   "No cirrhosis",
+   "Compensated cirrhosis",
+   "Decompensated cirrhosis (Child B or C)",
+   "Prior interferon failure",
+   "Genotype 4 infection"
+  ],
+  "answer": 2,
+  "reason": "Zepatier is contraindicated in decompensated cirrhosis; use Harvoni or Epclusa in specialist care.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "3 DILI and NAFLD",
+  "q": "A 32-year-old woman has ALT 145, AST 128, normal ALP and GGT, bilirubin 1.9 and negative viral markers. She took antibiotics and analgesia for bronchitis a month ago. Most likely diagnosis?",
+  "options": [
+   "Acute viral hepatitis",
+   "Drug-induced liver injury",
+   "Primary biliary cholangitis",
+   "Haemochromatosis",
+   "Budd-Chiari syndrome"
+  ],
+  "answer": 1,
+  "reason": "Hepatocellular pattern after recent drug exposure with negative viral serology; take a detailed drug history.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "3 DILI and NAFLD",
+  "q": "A patient develops abnormal LFTs 6 weeks after finishing co-amoxiclav. Which statement is correct?",
+  "options": [
+   "Co-amoxiclav never causes liver injury",
+   "Onset 10-42 days after stopping the drug is typical",
+   "Injury always occurs during treatment",
+   "It causes pure hepatocellular injury",
+   "It requires steroid therapy"
+  ],
+  "answer": 1,
+  "reason": "Co-amoxiclav is the commonest antibiotic causing abnormal LFTs and may present 10-42 days after stopping.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "3 DILI and NAFLD",
+  "q": "Which drug causes pure cholestasis without hepatocellular damage?",
+  "options": [
+   "Paracetamol",
+   "Methotrexate",
+   "Oestrogen at high dose",
+   "Nitrofurantoin",
+   "Valproate"
+  ],
+  "answer": 2,
+  "reason": "Oestrogens selectively impair bile flow (pure cholestasis) in a dose-related way.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "3 DILI and NAFLD",
+  "q": "A patient on nitrofurantoin develops ALT 400, high IgG and positive ANA. Best management?",
+  "options": [
+   "Start prednisolone 40 mg",
+   "Stop nitrofurantoin",
+   "Start azathioprine",
+   "Continue the drug and monitor",
+   "Refer for transplant"
+  ],
+  "answer": 1,
+  "reason": "Autoimmune-like DILI is treated by withdrawing the drug, not with corticosteroids.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "3 DILI and NAFLD",
+  "q": "A patient presents 6 hours after ingesting 15 g of paracetamol. He feels well and LFTs are normal. Management?",
+  "options": [
+   "Reassure and discharge",
+   "Give N-acetylcysteine now",
+   "Wait for ALT to rise before treatment",
+   "Give steroids",
+   "Give vitamin K"
+  ],
+  "answer": 1,
+  "reason": "Treat as an emergency; NAC works best early and clinical or biochemical features are delayed.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "3 DILI and NAFLD",
+  "q": "Which single criterion indicates transplant assessment in paracetamol-induced liver failure?",
+  "options": [
+   "ALT above 5000 U/L",
+   "Arterial pH below 7.30 after fluid resuscitation",
+   "Bilirubin above 3 mg/dL",
+   "Positive HBsAg",
+   "AST/ALT ratio above 1"
+  ],
+  "answer": 1,
+  "reason": "King College criteria: pH under 7.30 after resuscitation, or INR over 100, or INR over 6.5 with creatinine or lactate rise.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "3 DILI and NAFLD",
+  "q": "A 45-year-old obese man with type 2 diabetes has ALT 65, fatty liver on US, negative viral markers and no alcohol. FIB-4 is 1.1. Next step?",
+  "options": [
+   "Liver biopsy now",
+   "Lifestyle advice, treat metabolic risk factors and reassess in 2-5 years",
+   "Start interferon",
+   "MRCP",
+   "Discharge without follow up"
+  ],
+  "answer": 1,
+  "reason": "Low-risk FIB-4 below 1.3 under age 65 is managed in primary care with lifestyle and cardiovascular risk control.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "3 DILI and NAFLD",
+  "q": "Which degree of steatosis is needed before ultrasound becomes visibly abnormal?",
+  "options": [
+   "Above 5 percent",
+   "Above 25-30 percent",
+   "Any degree",
+   "Only with cirrhosis",
+   "Ultrasound cannot detect fat"
+  ],
+  "answer": 1,
+  "reason": "Ultrasound brightens only when fat exceeds about 25-30 percent, so a normal scan does not exclude steatosis.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "3 DILI and NAFLD",
+  "q": "A 70-year-old with fatty liver has FIB-4 of 1.8. How should this be interpreted?",
+  "options": [
+   "High risk, refer immediately",
+   "Low risk because the threshold above age 65 is under 2.0",
+   "Indeterminate, needs biopsy",
+   "Normal, no action",
+   "High risk because above 1.3"
+  ],
+  "answer": 1,
+  "reason": "Above age 65 the low-risk cut-off is under 2.0 because age is part of the score.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "3 DILI and NAFLD",
+  "q": "Which histological feature marks progression from simple steatosis to steatohepatitis?",
+  "options": [
+   "Fat alone",
+   "Fat with ballooning degeneration and inflammation",
+   "Fibrosis alone",
+   "Mallory bodies only",
+   "Glycogen nuclei"
+  ],
+  "answer": 1,
+  "reason": "Ballooning plus inflammation defines MASH and fibrosis stage determines prognosis.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "4 Liver Cirrhosis",
+  "q": "A 57-year-old with chronic HCV has ascites, spider naevi, albumin 2.8 g/dL, INR 2 and AFP 2000 IU/L. Which single finding most suggests a second diagnosis?",
+  "options": [
+   "Ascites",
+   "Spider naevi",
+   "AFP 2000 IU/L",
+   "Low albumin",
+   "Prolonged INR"
+  ],
+  "answer": 2,
+  "reason": "Marked AFP elevation in cirrhosis raises suspicion of HCC; do triphasic CT or MRI.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "4 Liver Cirrhosis",
+  "q": "Which is the most important single investigation in assessing a patient with cirrhosis?",
+  "options": [
+   "Serum creatinine",
+   "Alpha-fetoprotein",
+   "Alkaline phosphatase",
+   "Serum albumin",
+   "ALT"
+  ],
+  "answer": 3,
+  "reason": "Serum albumin reflects synthetic function and prognosis, alongside INR and bilirubin.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "4 Liver Cirrhosis",
+  "q": "Ascitic fluid shows PMN 600 per mm3, SAAG 1.6 g/dL and protein 1.0 g/dL. What is the diagnosis?",
+  "options": [
+   "Transudate from portal hypertension only",
+   "Spontaneous bacterial peritonitis",
+   "Pancreatic ascites",
+   "Peritoneal carcinomatosis",
+   "Nephrotic syndrome"
+  ],
+  "answer": 1,
+  "reason": "PMN above 250 with a high SAAG indicates SBP on top of portal hypertensive ascites; treat with IV cefotaxime.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "4 Liver Cirrhosis",
+  "q": "A patient with cirrhosis and ascites develops oliguria, creatinine rising from 1.0 to 3.2 mg/dL, urine sodium 6 mmol/L and no proteinuria. Most likely diagnosis?",
+  "options": [
+   "Acute tubular necrosis",
+   "Hepatorenal syndrome type 1",
+   "Pre-renal failure from diuretics",
+   "Glomerulonephritis",
+   "Contrast nephropathy"
+  ],
+  "answer": 1,
+  "reason": "Low urine sodium, absent proteinuria and rapid creatinine rise in advanced cirrhosis indicate HRS; treat with albumin and terlipressin.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "4 Liver Cirrhosis",
+  "q": "Which of the following is NOT a complication of cirrhosis?",
+  "options": [
+   "Spontaneous bacterial peritonitis",
+   "Hepatocellular carcinoma",
+   "Thrombocytosis",
+   "Portal hypertension",
+   "Portal vein thrombosis"
+  ],
+  "answer": 2,
+  "reason": "Cirrhosis causes thrombocytopenia through hypersplenism, not thrombocytosis.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "4 Liver Cirrhosis",
+  "q": "A patient with cirrhosis and ascites needs analgesia for back pain. Which drug should be avoided?",
+  "options": [
+   "Paracetamol 500 mg",
+   "Furosemide",
+   "Spironolactone",
+   "Diclofenac",
+   "Vitamin K"
+  ],
+  "answer": 3,
+  "reason": "NSAIDs cause sodium retention, renal impairment and increase variceal bleeding risk.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "4 Liver Cirrhosis",
+  "q": "A patient with cirrhosis presents with hematemesis, pulse 110 and BP 100/60 after initial resuscitation. Next best step?",
+  "options": [
+   "Barium swallow",
+   "Balloon tamponade",
+   "Upper GI endoscopy",
+   "Exploratory laparotomy",
+   "Selective angiography"
+  ],
+  "answer": 2,
+  "reason": "Endoscopy within 24 hours is diagnostic and therapeutic with band ligation, after resuscitation and antibiotics.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "4 Liver Cirrhosis",
+  "q": "Which medication prevents SBP recurrence in a patient with cirrhosis and persistent ascites after one episode?",
+  "options": [
+   "Amoxicillin 500 mg tds",
+   "Norfloxacin 400 mg daily",
+   "Rifaximin 550 mg bd",
+   "Lactulose 30 mL bd",
+   "Omeprazole 20 mg daily"
+  ],
+  "answer": 1,
+  "reason": "Norfloxacin prophylaxis reduces recurrence after an episode of SBP.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "4 Liver Cirrhosis",
+  "q": "A 60-year-old with cirrhosis has a 2 cm right lobe lesion. Which surveillance test is recommended every 6 months?",
+  "options": [
+   "CT abdomen",
+   "AFP plus ultrasound",
+   "MRI plus CA 19-9",
+   "Liver biopsy",
+   "Endoscopy"
+  ],
+  "answer": 1,
+  "reason": "Six-monthly ultrasound with or without AFP is the recommended HCC surveillance in high-risk cirrhosis.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "4 Liver Cirrhosis",
+  "q": "Which statement about cirrhosis histology is correct?",
+  "options": [
+   "Micronodular pattern is typical of chronic viral hepatitis",
+   "Macronodular pattern is typical of alcohol",
+   "Cirrhosis means diffuse fibrosis with nodule formation",
+   "Focal scarring after trauma is cirrhosis",
+   "Cirrhosis always follows a predictable 5-year course"
+  ],
+  "answer": 2,
+  "reason": "Cirrhosis is diffuse fibrosis plus nodules; micronodular is alcohol related and macronodular viral.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "5 Hypersplenism",
+  "q": "A 52-year-old with HCV cirrhosis has Hb 11.5, WBC 3.2, platelets 65 and splenomegaly with portal collaterals on ultrasound. Which criteria confirm hypersplenism?",
+  "options": [
+   "Splenomegaly alone",
+   "Splenomegaly with cytopenia and normal or hypercellular marrow",
+   "Isolated thrombocytopenia",
+   "Bone marrow failure",
+   "Positive Coombs test"
+  ],
+  "answer": 1,
+  "reason": "Hypersplenism needs splenomegaly plus cytopenia with a normal or hypercellular marrow, and correction after treating the cause.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "5 Hypersplenism",
+  "q": "Which cell line is most commonly and earliest reduced in hypersplenism?",
+  "options": [
+   "Red cells",
+   "Platelets",
+   "Neutrophils",
+   "Lymphocytes",
+   "Eosinophils"
+  ],
+  "answer": 1,
+  "reason": "Platelets pool in the spleen most readily, so thrombocytopenia is usually the first and commonest cytopenia.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "5 Hypersplenism",
+  "q": "A patient has splenomegaly and pancytopenia with blasts on the peripheral film. What is the correct next step?",
+  "options": [
+   "Diagnose hypersplenism and observe",
+   "Urgent haematology referral and bone marrow examination",
+   "Splenectomy",
+   "Start lactulose",
+   "Repeat CBC in 6 months"
+  ],
+  "answer": 1,
+  "reason": "Blasts mean marrow disease, not hypersplenism; urgent haematology assessment is needed.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "5 Hypersplenism",
+  "q": "A young patient has massive splenomegaly with WBC 180,000 and platelets 600,000. Which diagnosis is most likely?",
+  "options": [
+   "Cirrhosis with portal hypertension",
+   "Chronic myeloid leukaemia",
+   "Infectious mononucleosis",
+   "Felty syndrome",
+   "Gaucher disease"
+  ],
+  "answer": 1,
+  "reason": "Massive splenomegaly with marked leucocytosis suggests a myeloproliferative disorder such as CML.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "5 Hypersplenism",
+  "q": "A patient with rheumatoid arthritis has splenomegaly and neutropenia. Which syndrome is this?",
+  "options": [
+   "Felty syndrome",
+   "Sjogren syndrome",
+   "Budd-Chiari syndrome",
+   "Gilbert syndrome",
+   "Wernicke encephalopathy"
+  ],
+  "answer": 0,
+  "reason": "Felty syndrome is the triad of rheumatoid arthritis, splenomegaly and neutropenia.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "5 Hypersplenism",
+  "q": "Which test best distinguishes haemolysis from hypersplenism as the cause of anaemia?",
+  "options": [
+   "Splenic size on ultrasound",
+   "Reticulocyte count with LDH and haptoglobin",
+   "Platelet count",
+   "Bone marrow biopsy in all cases",
+   "Portal vein diameter"
+  ],
+  "answer": 1,
+  "reason": "High reticulocytes with high LDH and low haptoglobin indicate haemolysis; the spleen is the problem, not the red cell.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "5 Hypersplenism",
+  "q": "A patient with cirrhosis has platelets 45,000 and no bleeding or planned procedure. What is the best management?",
+  "options": [
+   "Transfuse platelets to reach 100,000",
+   "Do not correct blindly; assess liver severity and bleeding risk",
+   "Splenectomy",
+   "Start steroids",
+   "Give fresh frozen plasma"
+  ],
+  "answer": 1,
+  "reason": "Platelet count reflects portal hypertension; avoid unnecessary correction and assess severity and procedure needs.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "5 Hypersplenism",
+  "q": "Which is a required preparation before elective splenectomy?",
+  "options": [
+   "No preparation needed",
+   "Vaccination against pneumococcus, meningococcus and Haemophilus influenzae",
+   "Routine steroids",
+   "Prophylactic platelet transfusion to 300,000",
+   "Anticoagulation for 6 months"
+  ],
+  "answer": 1,
+  "reason": "Vaccination prevents overwhelming post-splenectomy infection; patients must treat fever as an emergency.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "5 Hypersplenism",
+  "q": "A patient with cirrhosis has INR 1.9 before a minor procedure but no bleeding. What is the most appropriate action?",
+  "options": [
+   "Give fresh frozen plasma routinely",
+   "Assess severity and avoid unnecessary plasma",
+   "Give platelet transfusion",
+   "Give vitamin K antagonist",
+   "Cancel all procedures permanently"
+  ],
+  "answer": 1,
+  "reason": "Plasma expands volume, raises portal pressure and may worsen bleeding; avoid non-indicated plasma.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "5 Hypersplenism",
+  "q": "Which finding in a patient with splenomegaly indicates a red flag requiring same-day action?",
+  "options": [
+   "Platelets 90,000 and stable",
+   "Fever with neutropenia",
+   "Mild splenomegaly found incidentally",
+   "Hb 11 g/dL",
+   "Positive antinuclear antibody"
+  ],
+  "answer": 1,
+  "reason": "Fever with neutropenia, severe left upper quadrant pain, rapidly falling counts or blasts require urgent assessment.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "6 Hepatic Encephalopathy",
+  "q": "A man with cirrhosis is brought by his family because he sleeps during the day, is awake at night and has disorientation to time with asterixis. He knows where he is and who they are. What grade is this?",
+  "options": [
+   "Minimal",
+   "Grade 1",
+   "Grade 2",
+   "Grade 3",
+   "Grade 4"
+  ],
+  "answer": 2,
+  "reason": "Asterixis plus disorientation to time with preserved orientation to place and person is grade 2.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "6 Hepatic Encephalopathy",
+  "q": "A patient with cirrhosis has asterixis and a normal ammonia level. Which statement is correct?",
+  "options": [
+   "HE is excluded by a normal ammonia",
+   "Normal ammonia makes HE unlikely, so look for mimics",
+   "Ammonia level grades severity",
+   "Asterixis is diagnostic of HE",
+   "Ammonia should be measured hourly"
+  ],
+  "answer": 1,
+  "reason": "Normal ammonia makes HE unlikely but does not diagnose or exclude; the diagnosis is clinical and mimics must be excluded.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "6 Hepatic Encephalopathy",
+  "q": "Which is the first-line treatment for overt hepatic encephalopathy?",
+  "options": [
+   "Rifaximin alone",
+   "Lactulose titrated to 2-3 soft stools per day",
+   "Neomycin enemas routinely",
+   "Protein restriction",
+   "Benzodiazepines"
+  ],
+  "answer": 1,
+  "reason": "Lactulose is first line; rifaximin is added for recurrent or persistent disease, not used alone initially.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "6 Hepatic Encephalopathy",
+  "q": "A patient with HE develops diarrhoea and worsening confusion after lactulose is increased. What is the likely explanation?",
+  "options": [
+   "Worsening liver failure only",
+   "Dehydration and hypokalaemia from over-treatment",
+   "Rifaximin toxicity",
+   "Lactulose resistance",
+   "New infection unrelated to treatment"
+  ],
+  "answer": 1,
+  "reason": "Excess lactulose causes diarrhoea, dehydration and hypokalaemia, which worsen HE.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "6 Hepatic Encephalopathy",
+  "q": "Which is the most common precipitant of an acute HE episode in a patient with cirrhosis?",
+  "options": [
+   "New antiviral drug",
+   "GI bleeding and infection",
+   "Coffee intake",
+   "Moderate exercise",
+   "Vitamin D deficiency"
+  ],
+  "answer": 1,
+  "reason": "GI bleeding, infection, constipation, dehydration, electrolyte disturbance, sedatives and TIPS are the main precipitants.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "6 Hepatic Encephalopathy",
+  "q": "A patient with cirrhosis and HE has a temperature of 38.5 C and ascites. Which investigation is mandatory?",
+  "options": [
+   "Chest X-ray only",
+   "Diagnostic paracentesis",
+   "EEG",
+   "Brain biopsy",
+   "Liver biopsy"
+  ],
+  "answer": 1,
+  "reason": "Fever with ascites in cirrhosis means SBP until proven otherwise; do an ascitic tap.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "6 Hepatic Encephalopathy",
+  "q": "A patient with alcohol use presents with ataxia, ophthalmoplegia and confusion. Glucose is 2.4 mmol/L. What must be given before or with glucose?",
+  "options": [
+   "Naloxone",
+   "Thiamine",
+   "Flumazenil",
+   "Lactulose",
+   "Rifaximin"
+  ],
+  "answer": 1,
+  "reason": "Give thiamine before glucose to avoid precipitating Wernicke encephalopathy.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "6 Hepatic Encephalopathy",
+  "q": "Which patient with HE requires ICU admission?",
+  "options": [
+   "Grade 1 with a caregiver at home",
+   "Grade 2 with mild symptoms",
+   "Grade 3 with aspiration risk",
+   "Minimal HE detected by testing",
+   "Grade 1 with normal ammonia"
+  ],
+  "answer": 2,
+  "reason": "Grade 3-4, aspiration risk, sepsis, shock, GI bleeding, severe hyponatraemia or AKI require ICU care.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "6 Hepatic Encephalopathy",
+  "q": "A malnourished patient with cirrhosis and HE asks about protein. What advice is correct?",
+  "options": [
+   "Avoid all animal protein permanently",
+   "Keep adequate calories and protein; avoid routine restriction",
+   "Protein restriction reduces recurrence",
+   "Only vegetable protein is allowed",
+   "Protein should be given by nasogastric tube only"
+  ],
+  "answer": 1,
+  "reason": "Routine protein restriction worsens sarcopenia and raises ammonia; give adequate protein with small frequent meals.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "6 Hepatic Encephalopathy",
+  "q": "Which finding best supports HE rather than a structural brain lesion?",
+  "options": [
+   "Unilateral weakness",
+   "Asterixis with disorientation and known cirrhosis",
+   "Aphasia",
+   "Fixed dilated pupil",
+   "Neck stiffness"
+  ],
+  "answer": 1,
+  "reason": "Focal neurology, aphasia or meningism point away from HE and require CT or lumbar puncture.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "7 Budd-Chiari AIH PBC PSC",
+  "q": "A 29-year-old man has 6 months of RUQ pain, ascites, jaundice and a history of DVT. Doppler shows absent flow in two hepatic veins with an enlarged caudate lobe. What is the diagnosis?",
+  "options": [
+   "Cirrhosis from hepatitis B",
+   "Budd-Chiari syndrome",
+   "Right heart failure",
+   "Veno-occlusive disease",
+   "Hepatocellular carcinoma"
+  ],
+  "answer": 1,
+  "reason": "Hepatic venous outflow obstruction with absent hepatic vein flow and caudate hypertrophy is Budd-Chiari syndrome.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "7 Budd-Chiari AIH PBC PSC",
+  "q": "Which is the most common underlying cause of Budd-Chiari syndrome?",
+  "options": [
+   "Congenital webs",
+   "Myeloproliferative disorders and thrombophilia",
+   "Abdominal trauma",
+   "Amoebic abscess",
+   "Oral contraceptive use alone"
+  ],
+  "answer": 1,
+  "reason": "Thrombotic causes account for 80-85 percent, especially myeloproliferative disorders and inherited or acquired thrombophilia.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "7 Budd-Chiari AIH PBC PSC",
+  "q": "A 35-year-old woman has fatigue, jaundice, arthralgia, ALT above 10 times normal, high IgG and positive ANA and ASMA. Biopsy shows interface hepatitis with plasma cells. Diagnosis?",
+  "options": [
+   "Chronic hepatitis C",
+   "Autoimmune hepatitis type 1",
+   "Primary biliary cholangitis",
+   "Wilson disease",
+   "Drug-induced liver injury"
+  ],
+  "answer": 1,
+  "reason": "Young woman, high IgG, ANA and ASMA positive with interface hepatitis and plasma cells is AIH type 1.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "7 Budd-Chiari AIH PBC PSC",
+  "q": "What is the first-line treatment for autoimmune hepatitis?",
+  "options": [
+   "Azathioprine alone",
+   "Corticosteroids, with azathioprine as maintenance",
+   "Ursodeoxycholic acid",
+   "Rifaximin",
+   "Antiviral therapy"
+  ],
+  "answer": 1,
+  "reason": "Corticosteroids are life-saving induction; azathioprine is added for maintenance once LFTs and IgG normalise.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "7 Budd-Chiari AIH PBC PSC",
+  "q": "A 52-year-old woman has fatigue, pruritus, ALP 620 U/L, GGT high, positive AMA and high IgM with a normal ultrasound. Diagnosis?",
+  "options": [
+   "Primary sclerosing cholangitis",
+   "Primary biliary cholangitis",
+   "Autoimmune hepatitis",
+   "Choledocholithiasis",
+   "Hepatitis C"
+  ],
+  "answer": 1,
+  "reason": "Cholestatic pattern with AMA positivity in 90-95 percent and raised IgM is PBC.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "7 Budd-Chiari AIH PBC PSC",
+  "q": "Which treatment is first line for primary biliary cholangitis?",
+  "options": [
+   "Ursodeoxycholic acid",
+   "Obeticholic acid",
+   "Prednisolone",
+   "Azathioprine",
+   "Cholestyramine alone"
+  ],
+  "answer": 0,
+  "reason": "UDCA improves biochemistry and slows progression; obeticholic acid is second line for non-responders.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "7 Budd-Chiari AIH PBC PSC",
+  "q": "A 40-year-old man with ulcerative colitis has pruritus, jaundice and MRCP showing multifocal strictures with segmental dilatations. Diagnosis?",
+  "options": [
+   "Primary biliary cholangitis",
+   "Primary sclerosing cholangitis",
+   "Autoimmune hepatitis",
+   "Budd-Chiari syndrome",
+   "Cholangiocarcinoma"
+  ],
+  "answer": 1,
+  "reason": "PSC shows a beading pattern on MRCP and is strongly associated with ulcerative colitis in 70-90 percent.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "7 Budd-Chiari AIH PBC PSC",
+  "q": "A patient with PSC develops worsening jaundice and Ca 19-9 of 250 without cholangitis. What should you suspect?",
+  "options": [
+   "Recurrent cholangitis",
+   "Cholangiocarcinoma",
+   "Drug-induced cholestasis",
+   "Gilbert syndrome",
+   "Haemolysis"
+  ],
+  "answer": 1,
+  "reason": "Annual cholangiocarcinoma risk is 2 percent in PSC; Ca 19-9 above 100 without cholangitis is a red flag.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "7 Budd-Chiari AIH PBC PSC",
+  "q": "A patient has ALT 900 U/L, negative viral markers, no alcohol and a normal ultrasound. Which next step is most useful?",
+  "options": [
+   "Reassurance",
+   "Autoimmune markers and immunoglobulins",
+   "ERCP immediately",
+   "Barium meal",
+   "Colonoscopy"
+  ],
+  "answer": 1,
+  "reason": "After excluding viral and alcohol causes, test for autoimmune hepatitis with ANA, ASMA and IgG.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "7 Budd-Chiari AIH PBC PSC",
+  "q": "Which statement about elevated transaminases is correct?",
+  "options": [
+   "Levels below 100 U/L exclude serious disease",
+   "Levels above 300 U/L suggest drugs, acute viral hepatitis or autoimmune hepatitis",
+   "ALP is specific to bone disease",
+   "AST above ALT always means viral hepatitis",
+   "ALT normal excludes cirrhosis"
+  ],
+  "answer": 1,
+  "reason": "Marked elevation above 300 U/L suggests drugs, acute viral hepatitis, autoimmune hepatitis or ischaemia.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "8 Hepatic Focal Lesions",
+  "q": "A 35-year-old woman has an incidental 4 cm liver lesion. CT shows peripheral nodular enhancement filling towards the centre on venous phases. What is the diagnosis?",
+  "options": [
+   "Hepatocellular carcinoma",
+   "Haemangioma",
+   "Focal nodular hyperplasia",
+   "Hepatic adenoma",
+   "Hydatid cyst"
+  ],
+  "answer": 1,
+  "reason": "Haemangioma is the commonest benign liver tumour and fills from the periphery towards the centre.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "8 Hepatic Focal Lesions",
+  "q": "A 28-year-old woman on oral contraceptives has a 6 cm heterogeneous liver lesion with a capsule and risk of rupture. What is the diagnosis and plan?",
+  "options": [
+   "Haemangioma, observe",
+   "Hepatic adenoma, surgical resection",
+   "Focal nodular hyperplasia, observe",
+   "Hepatocellular carcinoma, TACE",
+   "Hydatid cyst, albendazole"
+  ],
+  "answer": 1,
+  "reason": "Adenoma is linked to oral contraceptives and carries rupture and malignant transformation risk, so resection is advised.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "8 Hepatic Focal Lesions",
+  "q": "Which CT feature is characteristic of focal nodular hyperplasia?",
+  "options": [
+   "Peripheral washout with capsule",
+   "Central stellate scar with brisk homogeneous enhancement",
+   "Peripheral nodular enhancement",
+   "Multiple ring-enhancing lesions",
+   "Calcified cyst wall"
+  ],
+  "answer": 1,
+  "reason": "FNH shows a central scar, brisk enhancement and no capsule; it needs no intervention.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "8 Hepatic Focal Lesions",
+  "q": "A patient returns from an endemic area with fever, RUQ pain and a right lobe lesion. Aspiration yields chocolate-brown pus. Which organism?",
+  "options": [
+   "Staphylococcus aureus",
+   "Entamoeba histolytica",
+   "Echinococcus granulosus",
+   "Klebsiella pneumoniae",
+   "Candida albicans"
+  ],
+  "answer": 1,
+  "reason": "Anchovy sauce pus is typical of amoebic liver abscess; treat with metronidazole then a luminal agent.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "8 Hepatic Focal Lesions",
+  "q": "After treating an amoebic liver abscess with metronidazole, which drug eliminates luminal cysts?",
+  "options": [
+   "Albendazole",
+   "Diloxanide furoate or paromomycin",
+   "Praziquantel",
+   "Ceftriaxone",
+   "Rifaximin"
+  ],
+  "answer": 1,
+  "reason": "A luminal agent for 10 days eradicates intraluminal cysts after tissue amoebicide therapy.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "8 Hepatic Focal Lesions",
+  "q": "A patient with fever, rigors and RUQ pain has a 7 cm liver abscess on CT. Blood cultures are pending. Best initial management?",
+  "options": [
+   "Metronidazole alone as outpatient",
+   "Ampicillin, gentamicin and metronidazole plus percutaneous drainage",
+   "Immediate surgery",
+   "Antituberculous therapy",
+   "Observation with repeat CT"
+  ],
+  "answer": 1,
+  "reason": "Pyogenic abscess needs broad-spectrum antibiotics plus drainage if large or unresponsive.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "8 Hepatic Focal Lesions",
+  "q": "A shepherd has a cystic liver lesion with a calcified wall and positive ELISA for Echinococcus. What is the appropriate treatment?",
+  "options": [
+   "Simple aspiration",
+   "Albendazole with surgical excision or PAIR",
+   "Metronidazole",
+   "Antituberculous drugs",
+   "Radiotherapy"
+  ],
+  "answer": 1,
+  "reason": "Hydatid cysts are treated with albendazole plus excision or PAIR; simple aspiration risks anaphylaxis and spillage.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "8 Hepatic Focal Lesions",
+  "q": "Which statement about hepatocellular carcinoma is correct?",
+  "options": [
+   "It usually arises in a normal liver",
+   "Cirrhosis is present in 75-90 percent of cases",
+   "AFP is always normal",
+   "It is the commonest benign liver tumour",
+   "Screening is not recommended"
+  ],
+  "answer": 1,
+  "reason": "HCC usually arises in cirrhosis; screening with ultrasound and AFP every 6 months is recommended in high-risk patients.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "8 Hepatic Focal Lesions",
+  "q": "A 22-year-old woman has a large liver mass, normal AFP and no cirrhosis. CT shows a central scar with radiating septa and calcification. Which tumour?",
+  "options": [
+   "Classic hepatocellular carcinoma",
+   "Fibrolamellar carcinoma",
+   "Hepatic adenoma",
+   "Haemangioma",
+   "Cholangiocarcinoma"
+  ],
+  "answer": 1,
+  "reason": "Fibrolamellar carcinoma affects young patients without cirrhosis and has a normal AFP with a stellate scar.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "8 Hepatic Focal Lesions",
+  "q": "A patient with cirrhosis has a new 3 cm lesion with arterial enhancement and portal venous washout. What is the diagnosis?",
+  "options": [
+   "Haemangioma",
+   "Hepatocellular carcinoma",
+   "Focal nodular hyperplasia",
+   "Simple cyst",
+   "Amoebic abscess"
+  ],
+  "answer": 1,
+  "reason": "Arterial hyperenhancement with washout in a cirrhotic liver is diagnostic of HCC.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "7 Budd-Chiari AIH PBC PSC",
+  "q": "A 62-year-old woman has 8 months of pruritus, fatigue, jaundice, clubbing, xanthelasma, hepatosplenomegaly and shifting dullness. ALP 640 U/L, GGT 230, bilirubin 3.8 (direct 3.0), albumin 2. Most likely diagnosis?",
+  "options": [
+   "Primary sclerosing cholangitis",
+   "Primary biliary cholangitis",
+   "Autoimmune hepatitis",
+   "Choledocholithiasis",
+   "Hepatitis C cirrhosis"
+  ],
+  "answer": 1,
+  "reason": "Middle-aged woman with chronic pruritus, cholestatic pattern, xanthelasma and splenomegaly: PBC (confirm with AMA).",
+  "source": "doctor",
+  "file": "6-Hepatology Cases.pdf"
+ },
+ {
+  "lecture": "7 Budd-Chiari AIH PBC PSC",
+  "q": "In the same patient with suspected PBC, which test best confirms the diagnosis?",
+  "options": [
+   "Anti-mitochondrial antibody",
+   "Anti-smooth muscle antibody",
+   "HCV RNA",
+   "Serum ceruloplasmin",
+   "Alpha-fetoprotein"
+  ],
+  "answer": 0,
+  "reason": "AMA is positive in 90-95 percent of PBC and is highly specific.",
+  "source": "doctor",
+  "file": "6-Hepatology Cases.pdf"
+ },
+ {
+  "lecture": "4 Liver Cirrhosis",
+  "q": "A 54-year-old woman presents with hematemesis and melena, pruritus for 4 months, xanthelasmas, platelets 540, ALP 570, GGT 195, INR 1.1, Hb 7.1. What is the most likely underlying diagnosis?",
+  "options": [
+   "Alcohol-related cirrhosis",
+   "Primary biliary cholangitis with portal hypertension",
+   "Acute viral hepatitis",
+   "Hepatocellular carcinoma",
+   "Budd-Chiari syndrome"
+  ],
+  "answer": 1,
+  "reason": "Chronic cholestasis with xanthelasma and high ALP/GGT progressing to portal hypertension and variceal bleeding suggests PBC with cirrhosis.",
+  "source": "doctor",
+  "file": "6-Hepatology Cases.pdf"
+ },
+ {
+  "lecture": "7 Budd-Chiari AIH PBC PSC",
+  "q": "A 40-year-old woman on contraceptive pills with a previous DVT presents with acute abdominal pain, tender hepatomegaly and ascites; viral and autoimmune markers are negative. Most likely diagnosis?",
+  "options": [
+   "Acute viral hepatitis",
+   "Budd-Chiari syndrome",
+   "Alcoholic hepatitis",
+   "Hepatocellular carcinoma",
+   "Amoebic abscess"
+  ],
+  "answer": 1,
+  "reason": "Hypercoagulable state (OCP plus previous DVT) with tender hepatomegaly and ascites points to hepatic venous outflow obstruction.",
+  "source": "doctor",
+  "file": "6-Hepatology Cases.pdf"
+ },
+ {
+  "lecture": "7 Budd-Chiari AIH PBC PSC",
+  "q": "Which investigation confirms the diagnosis of Budd-Chiari syndrome?",
+  "options": [
+   "Serum AFP",
+   "Doppler ultrasound and hepatic venography",
+   "ERCP",
+   "Bone marrow biopsy",
+   "Colonoscopy"
+  ],
+  "answer": 1,
+  "reason": "Doppler shows absent or reversed hepatic vein flow; hepatic venography is the gold standard.",
+  "source": "doctor",
+  "file": "6-Hepatology Cases.pdf"
+ },
+ {
+  "lecture": "1 Acute Hepatitis",
+  "q": "A 14-year-old boy has jaundice, ascites, bilateral leg oedema, abnormal limb movements, bilirubin 3.5 (direct 2.8), AST 556, ALT 678 and INR 2.5, with a sister who died of a similar illness. Most likely diagnosis?",
+  "options": [
+   "Acute hepatitis A",
+   "Wilson disease with acute liver failure",
+   "Gilbert syndrome",
+   "Autoimmune hepatitis",
+   "Budd-Chiari syndrome"
+  ],
+  "answer": 1,
+  "reason": "Adolescent with neuropsychiatric movement disorder, family history and acute liver failure: Wilson disease; check ceruloplasmin, copper and Kayser-Fleischer rings.",
+  "source": "doctor",
+  "file": "6-Hepatology Cases.pdf"
+ },
+ {
+  "lecture": "4 Liver Cirrhosis",
+  "q": "A 60-year-old man with stigmata of chronic liver disease presents with acute dyspnoea, irregular pulse 120, JVP raised and bilateral crackles. What is the most likely precipitant of his decompensation?",
+  "options": [
+   "Spontaneous bacterial peritonitis",
+   "Congestive heart failure",
+   "Variceal bleeding",
+   "Hepatorenal syndrome",
+   "Hepatocellular carcinoma"
+  ],
+  "answer": 1,
+  "reason": "Raised JVP with bibasal crackles indicates cardiac decompensation, a non-hepatic cause of ascites and deterioration.",
+  "source": "doctor",
+  "file": "6-Hepatology Cases.pdf"
+ },
+ {
+  "lecture": "1 Acute Hepatitis",
+  "q": "A 22-year-old student returns from a rural trip with fever, jaundice, tender hepatomegaly, ALT 1350, AST 1120 and total bilirubin 5 mg/dL with no blood transfusion history. Most likely diagnosis?",
+  "options": [
+   "Acute hepatitis A",
+   "Acute hepatitis B",
+   "Chronic hepatitis C",
+   "Malaria",
+   "Choledocholithiasis"
+  ],
+  "answer": 0,
+  "reason": "Faecal-oral exposure with an acute hepatocellular pattern and no parenteral risk suggests hepatitis A.",
+  "source": "doctor",
+  "file": "10-Quiz 1 - Group A.pdf"
+ },
+ {
+  "lecture": "1 Acute Hepatitis",
+  "q": "In that student with suspected acute hepatitis A, which investigation confirms the diagnosis?",
+  "options": [
+   "HBsAg",
+   "Anti-HAV IgM",
+   "Anti-HAV IgG",
+   "HCV RNA",
+   "Anti-HBc IgG"
+  ],
+  "answer": 1,
+  "reason": "IgM anti-HAV indicates current acute infection; IgG indicates past infection or vaccination.",
+  "source": "doctor",
+  "file": "10-Quiz 1 - Group A.pdf"
+ },
+ {
+  "lecture": "4 Liver Cirrhosis",
+  "q": "A 58-year-old man with known HCV cirrhosis (Child-Pugh A) presents with jaundice, ascites, disorientation, bilirubin 12.8, albumin 2.4, INR 2.1 and platelets 72, three weeks after taking herbal remedies with high-dose diclofenac. What is the most likely diagnosis?",
+  "options": [
+   "Acute viral hepatitis flare",
+   "Drug-induced liver injury on top of cirrhosis with decompensation",
+   "Hepatocellular carcinoma",
+   "Budd-Chiari syndrome",
+   "Acute pancreatitis"
+  ],
+  "answer": 1,
+  "reason": "Hepatotoxic herbal and NSAID exposure with hepatocellular injury and decompensation (HE, ascites, high INR) fits DILI on cirrhosis.",
+  "source": "doctor",
+  "file": "10-Quiz 1 - Group A.pdf"
+ },
+ {
+  "lecture": "4 Liver Cirrhosis",
+  "q": "In that decompensated cirrhotic patient, which single step is most likely to change the outcome immediately?",
+  "options": [
+   "Start diuretics at high dose",
+   "Stop the herbal preparation and diclofenac, treat precipitants and support the liver",
+   "Start interferon",
+   "Give fresh frozen plasma routinely",
+   "Perform liver biopsy first"
+  ],
+  "answer": 1,
+  "reason": "Withdrawing the hepatotoxic drugs and treating precipitants is the first and most important step in DILI with decompensation.",
+  "source": "doctor",
+  "file": "10-Quiz 1 - Group A.pdf"
+ },
+ {
+  "lecture": "2 Chronic Hepatitis",
+  "q": "A patient has HBsAg positive, anti-HBc IgG positive, HBeAg negative, anti-HBe positive, undetectable HBV DNA and normal ALT for 12 months. What is the diagnosis?",
+  "options": [
+   "Acute hepatitis B",
+   "Inactive HBsAg carrier",
+   "Chronic hepatitis B with active replication",
+   "Resolved hepatitis B",
+   "Hepatitis D superinfection"
+  ],
+  "answer": 1,
+  "reason": "HBsAg positive with anti-HBe, undetectable DNA and normal ALT is the inactive carrier state requiring follow up, not treatment.",
+  "source": "doctor",
+  "file": "6-Hepatology Cases.pdf"
+ }
+]
