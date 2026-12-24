@@ -1,0 +1,2582 @@
+[
+ {
+  "lecture": "10 GERD + Dysphagia",
+  "q": "A 34-year-old woman complains of burning retrosternal discomfort twice most weeks for the past 8 months. It comes after large meals, wakes her at night, and makes her avoid going out for dinner. Endoscopy and physical examination are normal. Which single feature establishes that she has gastro-oesophageal reflux disease rather than physiological reflux?",
+  "options": [
+   "The burning character of the discomfort",
+   "The relation of the symptom to meals",
+   "The frequency and the adverse effect on her well-being",
+   "The absence of endoscopic findings",
+   "The relief she gets from drinking milk"
+  ],
+  "answer": 2,
+  "reason": "GERD is defined as reflux causing troublesome symptoms and/or complications; 'troublesome' is quantified in the lecture as more than two heartburn episodes per week or symptoms that adversely affect well-being. Character and meal relation also occur in physiological reflux, and a normal endoscopy (NERD) is found in about 70% of true GERD.",
+  "source": "generated",
+  "file": "gerd.html"
+ },
+ {
+  "lecture": "10 GERD + Dysphagia",
+  "q": "A 61-year-old man has a 3-year history of heartburn that responds to omeprazole and returns whenever he stops it. He now reports a persistent dry cough and hoarseness for 4 months. He has never had dysphagia, bleeding or weight loss. What is the most appropriate next step?",
+  "options": [
+   "Continue the PPI and review him in 6 months",
+   "Double the PPI dose and reassess in 8 weeks",
+   "Upper endoscopy before starting or changing treatment",
+   "Start an H2-receptor antagonist at bedtime",
+   "Reassure him that cough is unrelated to reflux"
+  ],
+  "answer": 2,
+  "reason": "Typical symptoms that respond to PPI need no investigation. Atypical/extra-oesophageal symptoms are the exception: they must be investigated before treatment so that reflux is proven (and other causes such as sinusitis, allergy and cardiac disease are excluded). Endoscopy is the first investigation.",
+  "source": "generated",
+  "file": "gerd.html"
+ },
+ {
+  "lecture": "10 GERD + Dysphagia",
+  "q": "A 55-year-old diabetic hypertensive man presents to the emergency room with severe retrosternal chest pain radiating to the left shoulder. He has known GERD and takes pantoprazole daily. ECG shows ST depression and troponin is positive. What is the correct first step?",
+  "options": [
+   "Give a double dose of PPI and observe",
+   "Request oesophageal manometry",
+   "Proceed with cardiac evaluation and coronary assessment",
+   "Start a prokinetic and reassess in 24 hours",
+   "Reassure him that reflux is the cause of the pain"
+  ],
+  "answer": 2,
+  "reason": "Reflux does not kill, but acute coronary syndrome does. Any chest pain is evaluated for cardiac disease first, even in a known GERD patient on treatment. Reflux can produce ECG changes and a positive troponin through stress, and a hiatal hernia is a classic cause of a normal angiogram afterwards.",
+  "source": "generated",
+  "file": "gerd.html"
+ },
+ {
+  "lecture": "10 GERD + Dysphagia",
+  "q": "Which of the following is NOT an alarm feature that mandates endoscopy in a patient with reflux symptoms?",
+  "options": [
+   "Dysphagia",
+   "Iron-deficiency anaemia",
+   "Nocturnal heartburn",
+   "Haematemesis",
+   "Unintentional loss of 10% of body weight in 6 months"
+  ],
+  "answer": 2,
+  "reason": "The four alarm features are bleeding, dysphagia, significant weight loss (10% in 6 months) and anaemia. Nocturnal heartburn is a marker of pathological reflux and drives a change in treatment (bedtime H2RA) rather than urgent endoscopy.",
+  "source": "generated",
+  "file": "gerd.html"
+ },
+ {
+  "lecture": "10 GERD + Dysphagia",
+  "q": "A 48-year-old woman has typical heartburn. Endoscopy shows no erosions and the Z line is in its normal position. Which statement about this finding is correct?",
+  "options": [
+   "It excludes GERD and the symptoms must be functional",
+   "It is expected, since about 70% of GERD patients have a normal endoscopy (NERD)",
+   "It indicates that pH monitoring will also be normal",
+   "It proves that the symptoms are due to oesophageal hypersensitivity",
+   "It indicates Barrett's oesophagus"
+  ],
+  "answer": 1,
+  "reason": "Most GERD patients (about 70%) have no visible erosions and are labelled non-erosive reflux disease. A normal endoscopy does not exclude GERD; pH-metry is what proves acid exposure. Hypersensitivity requires a normal pH study as well, and Barrett's is visible as columnar-lined mucosa.",
+  "source": "generated",
+  "file": "gerd.html"
+ },
+ {
+  "lecture": "10 GERD + Dysphagia",
+  "q": "Which investigation is the gold standard for documenting reflux in a patient with a normal endoscopy and typical symptoms that relapse whenever treatment stops?",
+  "options": [
+   "Oesophageal manometry",
+   "Barium swallow",
+   "24-hour oesophageal pH monitoring",
+   "CT chest",
+   "Serum gastrin"
+  ],
+  "answer": 2,
+  "reason": "Twenty-four-hour pH monitoring is the most accurate test for the pattern, frequency and duration of reflux and it correlates symptoms with episodes; it is the gold standard for reflux disease, especially when endoscopy is normal. Manometry measures motility, not acid.",
+  "source": "generated",
+  "file": "gerd.html"
+ },
+ {
+  "lecture": "10 GERD + Dysphagia",
+  "q": "A 39-year-old man has chest pain with almost every meal. Endoscopy is normal. Manometry shows simultaneous contraction of the whole oesophageal body with severe chest pain during swallows. Which diagnosis fits best?",
+  "options": [
+   "Achalasia",
+   "Diffuse oesophageal spasm",
+   "Nutcracker oesophagus",
+   "Eosinophilic oesophagitis",
+   "Oesophageal carcinoma"
+  ],
+  "answer": 1,
+  "reason": "Diffuse oesophageal spasm produces simultaneous contraction of the entire oesophagus, so the bolus can neither progress nor return, with severe pain. Nutcracker oesophagus keeps contraction-relaxation but the contraction is extremely strong. Achalasia shows a non-relaxing sphincter with a dilated body.",
+  "source": "generated",
+  "file": "gerd.html"
+ },
+ {
+  "lecture": "10 GERD + Dysphagia",
+  "q": "A 43-year-old woman has a 5-year history of intermittent dysphagia, worse for liquids than solids, with regurgitation of undigested food at night and no heartburn. Which statement explains the absence of heartburn?",
+  "options": [
+   "The refluxate is neutralised by saliva",
+   "The lower oesophageal sphincter is hypertonic and fails to relax, preventing reflux",
+   "The oesophagus is aperistaltic",
+   "There is gastric atrophy with achlorhydria",
+   "The patient has silent GERD"
+  ],
+  "answer": 1,
+  "reason": "In achalasia the lower oesophageal sphincter is hypertonic and fails to relax with the swallow, so reflux cannot occur and heartburn is characteristically absent. Dysphagia is initially worse for liquids because solids have enough weight to push the sphincter open.",
+  "source": "generated",
+  "file": "gerd.html"
+ },
+ {
+  "lecture": "10 GERD + Dysphagia",
+  "q": "A 45-year-old man has dysphagia for 4 years, more to fluids than solids, with retrosternal pain radiating to both arms. The examiner asks for the single most useful investigation, adding that non-invasive tests are preferred. What is the best answer?",
+  "options": [
+   "Oesophageal manometry",
+   "Barium swallow",
+   "Upper endoscopy",
+   "24-hour pH monitoring",
+   "Endoscopic ultrasound"
+  ],
+  "answer": 1,
+  "reason": "When the stem prefers a non-invasive test, the answer is barium swallow, which shows the dilated aperistaltic oesophagus with a rat-tail narrowing of the lower end. If the stem is open, endoscopy is the single best investigation, because it excludes carcinoma and assesses anatomy. Manometry confirms but is invasive.",
+  "source": "generated",
+  "file": "gerd.html"
+ },
+ {
+  "lecture": "10 GERD + Dysphagia",
+  "q": "Why must oesophageal manometry and pH-metry be deferred until after endoscopy in a patient with dysphagia?",
+  "options": [
+   "Because manometry is unreliable in the presence of acid",
+   "Because the catheter may perforate a diverticulum or an ulcer",
+   "Because endoscopy normalises oesophageal motility",
+   "Because pH-metry cannot be performed in a non-fasting patient",
+   "Because manometry is contraindicated in achalasia"
+  ],
+  "answer": 1,
+  "reason": "Endoscopy comes first to exclude carcinoma and to assess anatomy. Passing a catheter through a diverticulum or an ulcerated segment can perforate the oesophagus, so manometry and pH-metry follow endoscopy.",
+  "source": "generated",
+  "file": "gerd.html"
+ },
+ {
+  "lecture": "10 GERD + Dysphagia",
+  "q": "A 58-year-old man has progressive dysphagia that started with solid food and now occurs with liquids, together with 8 kg weight loss over 3 months. He has a 12-year history of reflux. Which diagnosis is most likely and where would the lesion be?",
+  "options": [
+   "Squamous carcinoma of the upper oesophagus",
+   "Achalasia of the lower oesophagus",
+   "Adenocarcinoma of the lower oesophagus arising in Barrett's mucosa",
+   "Eosinophilic oesophagitis of the mid oesophagus",
+   "Diffuse oesophageal spasm"
+  ],
+  "answer": 2,
+  "reason": "Dysphagia that is steady and progressive, worse for solids before liquids, with weight loss, indicates carcinoma. Long-standing reflux points to Barrett's, and adenocarcinoma arises in the lower third. Squamous carcinoma is the commonest overall and arises in the upper/mid oesophagus but is not linked to reflux.",
+  "source": "generated",
+  "file": "gerd.html"
+ },
+ {
+  "lecture": "10 GERD + Dysphagia",
+  "q": "A 29-year-old atopic man has had two episodes of food bolus impaction requiring endoscopic removal, both after eating meat. He has mild intermittent heartburn. Endoscopy shows concentric rings along the oesophagus. Which finding confirms the diagnosis?",
+  "options": [
+   "Eosinophilic infiltration of more than 15 eosinophils per high-power field",
+   "A lower oesophageal sphincter that fails to relax on manometry",
+   "A rat-tail narrowing on barium swallow",
+   "A positive 24-hour pH study",
+   "Columnar metaplasia on biopsy"
+  ],
+  "answer": 0,
+  "reason": "Recurrent food impaction in an atopic patient with rings (trachealisation) is typical of eosinophilic oesophagitis, confirmed by more than 15 eosinophils per high-power field on biopsy. Achalasia and carcinoma do not show rings, and Barrett's shows columnar metaplasia.",
+  "source": "generated",
+  "file": "gerd.html"
+ },
+ {
+  "lecture": "10 GERD + Dysphagia",
+  "q": "A 24-year-old woman has severe retrosternal pain and dysphagia that began after she swallowed a doxycycline capsule with a sip of water before bed. What is the most likely diagnosis?",
+  "options": [
+   "Achalasia",
+   "Pill-induced oesophagitis",
+   "Eosinophilic oesophagitis",
+   "Oesophageal carcinoma",
+   "Diffuse oesophageal spasm"
+  ],
+  "answer": 1,
+  "reason": "Tablets and capsules taken with too little water lodge above the oesophageal mucosa and cause ulceration, with pain and dysphagia; the diagnosis is made from the history. Potassium supplements, NSAIDs, doxycycline and bisphosphonates are the classic culprits, and the lesion can progress to stricture or even rupture.",
+  "source": "generated",
+  "file": "gerd.html"
+ },
+ {
+  "lecture": "10 GERD + Dysphagia",
+  "q": "A 52-year-old diabetic woman has heartburn that has not improved despite escalating PPI doses for 6 months. She takes metformin 2 g daily. Endoscopy and pH monitoring confirm true GERD. What is the most appropriate next step?",
+  "options": [
+   "Refer for laparoscopic fundoplication immediately",
+   "Review her drug history and address the drugs that worsen reflux",
+   "Add a bedtime H2-receptor antagonist and stop the PPI",
+   "Reassure her that PPI failure is expected",
+   "Start long-term antibiotics for bacterial overgrowth"
+  ],
+  "answer": 1,
+  "reason": "A resistant patient is investigated and then re-assessed; a drug history is essential. Metformin and oral contraceptives can cause or worsen GERD, and calcium channel blockers, nitrates, theophylline, sedatives and NSAIDs aggravate it. Surgery is reserved for anatomical problems or proven failure after correction of these factors.",
+  "source": "generated",
+  "file": "gerd.html"
+ },
+ {
+  "lecture": "10 GERD + Dysphagia",
+  "q": "A 46-year-old man with GERD has complete symptom relief after 8 weeks of once-daily pantoprazole. What is the most appropriate plan?",
+  "options": [
+   "Stop the PPI abruptly",
+   "Continue the same dose indefinitely without review",
+   "Switch to on-demand therapy or the lowest effective dose",
+   "Double the dose to prevent relapse",
+   "Refer for anti-reflux surgery"
+  ],
+  "answer": 2,
+  "reason": "Complete relief means the patient should not stop abruptly: up to 80% relapse. On-demand or intermittent therapy, or the lowest effective dose, keeps him controlled and reduces total exposure. Doubling the dose is for partial relief only.",
+  "source": "generated",
+  "file": "gerd.html"
+ },
+ {
+  "lecture": "10 GERD + Dysphagia",
+  "q": "A 50-year-old woman has partial relief of heartburn after 8 weeks of a once-daily PPI. What is the correct next step?",
+  "options": [
+   "Stop the PPI and observe",
+   "Double the dose to twice daily (morning and evening)",
+   "Add a prokinetic and stop the PPI",
+   "Refer for surgery",
+   "Repeat endoscopy before any change"
+  ],
+  "answer": 1,
+  "reason": "Partial relief is managed by doubling the dose to twice daily. Complete relief moves to on-demand or lowest dose, and no relief makes the patient a non-responder who needs full re-assessment.",
+  "source": "generated",
+  "file": "gerd.html"
+ },
+ {
+  "lecture": "10 GERD + Dysphagia",
+  "q": "Which statement about H2-receptor antagonists in GERD is correct?",
+  "options": [
+   "They are the first-line treatment for erosive oesophagitis",
+   "A bedtime dose can be added to a daytime PPI when there is objective evidence of night-time reflux, but tachyphylaxis may develop",
+   "They are preferred to PPIs in patients with Barrett's oesophagus",
+   "They should be used for 8 weeks and then stopped abruptly",
+   "They have no role once a PPI has been started"
+  ],
+  "answer": 1,
+  "reason": "H2RAs are a maintenance option and a bedtime add-on for documented night-time reflux, because PPI cover is weakest at night. Prolonged use leads to tachyphylaxis after several weeks, so they are not a long-term solution.",
+  "source": "generated",
+  "file": "gerd.html"
+ },
+ {
+  "lecture": "10 GERD + Dysphagia",
+  "q": "A 40-year-old man with GERD has failed a twice-daily PPI for 12 weeks. pH-impedance shows ongoing non-acid reflux and a hiatal hernia. Which option addresses the mechanism that medical therapy cannot?",
+  "options": [
+   "A potassium-competitive acid blocker alone",
+   "Laparoscopic fundoplication",
+   "A prokinetic alone",
+   "Long-term antibiotics",
+   "Increased PPI dose to three times daily"
+  ],
+  "answer": 1,
+  "reason": "A hiatal hernia is an anatomical problem. No drug corrects the anatomy, and such patients benefit from anti-reflux surgery, usually laparoscopic fundoplication, after reflux has been documented. P-CABs and prokinetics help pharmacological failures, not structural defects.",
+  "source": "generated",
+  "file": "gerd.html"
+ },
+ {
+  "lecture": "10 GERD + Dysphagia",
+  "q": "Which patient with GERD is LEAST likely to benefit from anti-reflux surgery?",
+  "options": [
+   "A patient with a large hiatal hernia",
+   "A patient with biliary reflux and a widely dilated cardia",
+   "A patient whose only problem is excess acid and who failed PPI and P-CAB without any anatomical defect",
+   "A patient with a hiatal hernia who also has severe reflux on pH monitoring",
+   "A patient whose symptoms persist despite optimal medical therapy with proven anatomical abnormality"
+  ],
+  "answer": 2,
+  "reason": "Surgery corrects anatomy. Guidelines state that a patient who fails PPI and P-CAB without an anatomical problem will not benefit from surgery. Hiatal hernia, wide cardia and biliary reflux are anatomical and do benefit.",
+  "source": "generated",
+  "file": "gerd.html"
+ },
+ {
+  "lecture": "10 GERD + Dysphagia",
+  "q": "A 33-year-old woman has heartburn, normal endoscopy and a normal 24-hour pH study. She also has chronic nasal allergy and sinusitis. What is the most likely explanation?",
+  "options": [
+   "Bile reflux",
+   "Oesophageal hypersensitivity",
+   "Silent GERD",
+   "Achalasia",
+   "Eosinophilic oesophagitis"
+  ],
+  "answer": 1,
+  "reason": "Heartburn with a normal endoscopy and a normal pH study indicates oesophageal hypersensitivity, which clusters with chronic nasal allergy, sinusitis and sore throat because the mucosa is continuous and hypersensitive. Bile reflux would show up on impedance, and silent GERD would still show abnormal acid exposure.",
+  "source": "generated",
+  "file": "gerd.html"
+ },
+ {
+  "lecture": "10 GERD + Dysphagia",
+  "q": "A 62-year-old man is found to have Barrett's oesophagus without dysplasia. What is the recommended follow-up?",
+  "options": [
+   "No follow-up is required",
+   "Endoscopy every 3-5 years",
+   "Endoscopy every 6-12 months",
+   "Immediate oesophagectomy",
+   "Radiofrequency ablation of the whole segment now"
+  ],
+  "answer": 1,
+  "reason": "Barrett's without dysplasia is surveyed with endoscopy every 3-5 years. Low-grade dysplasia is surveyed every 6-12 months, and high-grade dysplasia or intramucosal carcinoma is treated with oesophagectomy and/or radiofrequency ablation of the remaining Barrett's mucosa.",
+  "source": "generated",
+  "file": "gerd.html"
+ },
+ {
+  "lecture": "10 GERD + Dysphagia",
+  "q": "Which statement best explains why a patient with achalasia may develop oesophageal carcinoma?",
+  "options": [
+   "Chronic acid reflux causes Barrett's metaplasia",
+   "Retained food causes chronic irritation of the squamous mucosa",
+   "The sphincter fails to relax, causing direct malignant transformation of smooth muscle",
+   "Repeated pneumatic dilatation is carcinogenic",
+   "The associated gastroparesis causes bile reflux"
+  ],
+  "answer": 1,
+  "reason": "In achalasia food and fluid are retained and cause chronic irritation of the squamous epithelium, predisposing to squamous cell carcinoma. Barrett's and adenocarcinoma are consequences of acid reflux, which achalasia prevents.",
+  "source": "generated",
+  "file": "gerd.html"
+ },
+ {
+  "lecture": "10 GERD + Dysphagia",
+  "q": "A 38-year-old man has heartburn relieved by antacids, together with effortless regurgitation of recently eaten food and abdominal pain during the episodes. Endoscopy and pH study are normal. What is the likely diagnosis?",
+  "options": [
+   "GERD with NERD",
+   "Rumination syndrome",
+   "Achalasia",
+   "Diffuse oesophageal spasm",
+   "Eosinophilic oesophagitis"
+  ],
+  "answer": 1,
+  "reason": "Rumination syndrome mimics regurgitation but is neurological, with severe abdominal muscle contraction raising intra-abdominal pressure; it is accompanied by abdominal pain and the patient does not have GERD, so investigations are normal.",
+  "source": "generated",
+  "file": "gerd.html"
+ },
+ {
+  "lecture": "10 GERD + Dysphagia",
+  "q": "A 60-year-old obese man with type 2 diabetes has early satiety, bloating and a sensation that food sits in the stomach, together with reflux not controlled by a PPI. Which mechanism best explains his reflux?",
+  "options": [
+   "Increased salivary bicarbonate",
+   "Delayed gastric emptying from diabetic vagal neuropathy",
+   "Rapid gastric emptying",
+   "A hypertonic lower oesophageal sphincter",
+   "Excessive transient LES relaxations only"
+  ],
+  "answer": 1,
+  "reason": "Diabetes causes autonomic neuropathy of the vagus, producing gastroparesis with delayed gastric emptying, a full stomach and raised intragastric pressure that promotes reflux; dyspepsia with early fullness is the hallmark. Prokinetics are the logical add-on in such patients.",
+  "source": "generated",
+  "file": "gerd.html"
+ },
+ {
+  "lecture": "10 GERD + Dysphagia",
+  "q": "A 57-year-old man with long-standing reflux develops dysphagia. Endoscopy shows a benign peptic stricture. Which sequence best describes how this developed?",
+  "options": [
+   "Reflux → Barrett's metaplasia → stricture",
+   "Reflux → oesophagitis → fibrosis and scarring → stricture",
+   "Reflux → achalasia → dilatation → stricture",
+   "Reflux → oesophageal spasm → stricture",
+   "Reflux → eosinophilic infiltration → stricture"
+  ],
+  "answer": 1,
+  "reason": "The lecture's sequence is reflux causing oesophagitis, then chronic inflammation with fibrosis and scarring, producing a stricture and dysphagia. Barrett's metaplasia leads to adenocarcinoma rather than to a benign stricture.",
+  "source": "generated",
+  "file": "gerd.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "A 58-year-old man with known liver cirrhosis presents with massive haematemesis. Endoscopy shows bleeding oesophageal varices. Which anatomical landmark defines this bleed as an UPPER gastrointestinal bleed?",
+  "options": [
+   "The gastro-oesophageal junction",
+   "The ileocaecal valve",
+   "The mid-transverse colon",
+   "The ligament of Treitz (duodenojejunal junction)",
+   "The pylorus"
+  ],
+  "answer": 3,
+  "reason": "Upper GI bleeding is defined as a source proximal to the duodenojejunal junction, suspended by the ligament of Treitz. The pylorus is too proximal a landmark, and the mid-transverse colon is the lower limit for melena, not the upper/lower boundary.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "A 24-year-old man reports passing black, tarry, offensive stools for two days. He has no vomiting. Approximately how much blood loss is needed to produce melena?",
+  "options": [
+   "250–500 mL",
+   "Up to 1000 mL",
+   "50–100 mL",
+   "More than 1500 mL",
+   "5–10 mL"
+  ],
+  "answer": 2,
+  "reason": "Melena appears after only 50–100 mL of blood loss, because blood is oxidised and altered as it passes through the bowel. Haematemesis, by contrast, needs up to 1000 mL.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "A 61-year-old woman presents with vomiting of dark brown 'coffee-ground' material. What volume of blood loss is typically required for haematemesis to become manifest?",
+  "options": [
+   "Up to 1000 mL",
+   "250 mL",
+   "50 mL",
+   "100 mL",
+   "2000 mL"
+  ],
+  "answer": 0,
+  "reason": "Up to 1000 mL of blood loss is needed for haematemesis to appear. The coffee-ground appearance reflects blood altered by gastric acid.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "A 45-year-old man presents with fresh red blood per rectum and is haemodynamically unstable. Upper endoscopy reveals a bleeding duodenal ulcer. Which statement best explains this presentation?",
+  "options": [
+   "About 10% of upper GI bleeds present with hematochezia, usually when bleeding is severe",
+   "Hematochezia in upper GI bleeding occurs only in cirrhotic patients",
+   "Hematochezia always indicates a lower GI source",
+   "It excludes an upper GI source by definition",
+   "It indicates bleeding distal to the mid-transverse colon"
+  ],
+  "answer": 0,
+  "reason": "Hematochezia is mostly a lower GI sign, but in 10% of cases it reflects an upper GI bleed, typically a severe one with rapid transit so the blood does not have time to be altered.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "A patient has a bleeding lesion in the ascending colon. Which of the following presentations is still compatible with this site?",
+  "options": [
+   "Coffee-ground vomit",
+   "Melena",
+   "None of the above",
+   "Bright red blood coating the stool only",
+   "Haematemesis"
+  ],
+  "answer": 1,
+  "reason": "Melena can arise from any GI source proximal to the mid-transverse colon, so a right-sided colonic bleed can present as melena.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "Among patients with liver cirrhosis, what proportion develop oesophageal varices, and what proportion of those will bleed?",
+  "options": [
+   "2/3 and 1/2",
+   "1/4 and 3/4",
+   "1/2 and 1/4",
+   "1/10 and 1/10",
+   "1/3 and 1/3"
+  ],
+  "answer": 4,
+  "reason": "About one third of cirrhotic patients have varices, and about one third of patients with varices will bleed. Mortality may reach 80% within four years of diagnosis.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "A 55-year-old man with cirrhosis and previous variceal bleeding asks about prognosis. What is the reported mortality in cirrhotic patients with varices within four years of diagnosis?",
+  "options": [
+   "About 60%",
+   "About 40%",
+   "Up to 80%",
+   "About 25%",
+   "About 10%"
+  ],
+  "answer": 2,
+  "reason": "Mortality may reach 80% within four years of diagnosis, related to bleeding and to other complications of chronic liver disease.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "A 38-year-old woman has oesophageal varices on endoscopy but no evidence of cirrhosis; liver enzymes and imaging of the liver are normal. Which cause should be considered FIRST?",
+  "options": [
+   "Chronic hepatitis C",
+   "Budd-Chiari syndrome is the only possible cause",
+   "Portal vein thrombosis",
+   "Haemochromatosis",
+   "Non-alcoholic fatty liver disease"
+  ],
+  "answer": 2,
+  "reason": "Portal hypertension can be pre-hepatic. Portal vein thrombosis is a classic pre-hepatic cause of varices with a normal liver; splenic vein thrombosis, congenital portal vein stenosis and extrinsic compression are alternatives. Budd-Chiari is post-hepatic and is not the only possibility.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "Which of the following is a POST-hepatic cause of portal hypertension?",
+  "options": [
+   "Congenital atresia of the portal vein",
+   "Splenic vein thrombosis",
+   "Portal vein thrombosis",
+   "Constrictive pericarditis",
+   "Extrinsic compression by tumour"
+  ],
+  "answer": 3,
+  "reason": "Constrictive pericarditis is post-hepatic, along with IVC thrombosis, right heart failure, severe tricuspid regurgitation and Budd-Chiari syndrome. The others are pre-hepatic.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "A 52-year-old man on regular ibuprofen presents with haematemesis. Endoscopy shows a bleeding gastric ulcer. What proportion of upper GI bleeding is attributable to peptic ulcer disease in Western countries, and what is the overall mortality?",
+  "options": [
+   "Half and 6%",
+   "1% and 30%",
+   "Two thirds and 15%",
+   "25% and 2%",
+   "10% and 1%"
+  ],
+  "answer": 0,
+  "reason": "Peptic ulcers account for about half of all upper GI bleeding in Western countries, with an overall mortality of 6%. The incidence is declining with H. pylori eradication and PPI prophylaxis in high-risk NSAID users.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "A 32-year-old man vomited repeatedly after a party and then brought up bright red blood. Endoscopy shows a linear mucosal tear at the gastro-oesophageal junction. Which statement about this condition is correct?",
+  "options": [
+   "It is the commonest cause of upper GI bleeding",
+   "It is caused by portal hypertension",
+   "It always requires surgical repair",
+   "It accounts for 5–10% of upper GI bleeding and is usually not severe or recurrent",
+   "It is best diagnosed by barium swallow"
+  ],
+  "answer": 3,
+  "reason": "Mallory-Weiss tear accounts for 5–10% of upper GI bleeding, occurs with retching or in alcoholics, and is usually not severe or recurrent. Upper GI endoscopy is the best diagnostic procedure.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "A 68-year-old woman with chronic kidney disease and ischaemic heart disease has recurrent GI bleeding. Endoscopy shows bright red, stellate vascular lesions. What is the most likely diagnosis?",
+  "options": [
+   "Gastric varices",
+   "GAVE",
+   "Dieulafoy lesion",
+   "Vascular ectasia (angiodysplasia)",
+   "Mallory-Weiss tear"
+  ],
+  "answer": 3,
+  "reason": "Vascular ectasias are bright red stellate lesions, accounting for about 7% of upper GI bleeding, and are more frequent in chronic kidney disease and ischaemic heart disease. They may be part of hereditary haemorrhagic telangiectasia or CREST syndrome.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "A 40-year-old man has recurrent, intermittent GI bleeding. Two previous endoscopies were reported as normal. A tiny bleeding point from a large sub-mucosal artery in the proximal stomach is finally found. What is this lesion?",
+  "options": [
+   "GAVE",
+   "Mallory-Weiss tear",
+   "Gastric neoplasm",
+   "Peptic ulcer",
+   "Dieulafoy lesion"
+  ],
+  "answer": 4,
+  "reason": "The Dieulafoy lesion is an aberrant large sub-mucosal artery, mostly in the proximal stomach, causing recurrent intermittent bleeding; it is easily missed at endoscopy because the vessel is small.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "A 60-year-old man with chronic renal failure and anaemia has endoscopy showing long red streaks in the gastric antrum. He has no abdominal pain. Which statement is correct?",
+  "options": [
+   "This is a gastric carcinoma until proven otherwise",
+   "This is a Mallory-Weiss tear",
+   "This is GAVE, associated with chronic renal failure and scleroderma, and 30% of patients have cirrhosis",
+   "This is erosive gastritis caused by H. pylori",
+   "This is portal hypertensive gastropathy and requires band ligation"
+  ],
+  "answer": 2,
+  "reason": "GAVE (gastric antral vascular ectasia, 'watermelon stomach') causes chronic bleeding or iron-deficiency anaemia, is associated with portal hypertension, chronic renal failure and collagen vascular disease, and 30% of patients have cirrhosis. Histology shows dilated capillaries with fibrin thrombi.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "Which cause accounts for approximately 1% of upper GI bleeding?",
+  "options": [
+   "Mallory-Weiss tear",
+   "Vascular anomalies",
+   "Gastric neoplasms",
+   "Peptic ulcer disease",
+   "Oesophageal varices"
+  ],
+  "answer": 2,
+  "reason": "Gastric neoplasms account for 1% of upper GI bleeding. For comparison: peptic ulcer about half, varices a major share in cirrhotics, Mallory-Weiss 5–10%, vascular anomalies about 7%.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "A 70-year-old man in the intensive care unit after major surgery, ventilated and on high-dose analgesia, develops coffee-ground aspirate. What is the most likely cause?",
+  "options": [
+   "Mallory-Weiss tear",
+   "GAVE",
+   "Stress-related erosive gastritis",
+   "Dieulafoy lesion",
+   "Gastric varices"
+  ],
+  "answer": 2,
+  "reason": "Erosive gastritis, including stress ulcers and stress-related mucosal disease, occurs with severe medical or surgical illness, NSAIDs and alcohol. It is usually superficial and causes less severe acute bleeding or chronic blood loss with anaemia.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "A 65-year-old man had aortic surgery two years ago. He now presents with a small 'herald' bleed followed by massive haematemesis. Which cause must be considered?",
+  "options": [
+   "Gastric varices",
+   "GAVE",
+   "Erosive oesophagitis",
+   "Aorto-enteric fistula",
+   "Mallory-Weiss tear"
+  ],
+  "answer": 3,
+  "reason": "Aorto-enteric fistula complicates abdominal aortic operations and can present with a small sentinel bleed followed by catastrophic haemorrhage. It is a surgical emergency. Haemobilia and haemosuccus pancreaticus are the other rare causes.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "A 54-year-old man with known cirrhosis has haematemesis. Which statement about the cause of his bleeding is correct?",
+  "options": [
+   "Endoscopy is unnecessary because varices are assumed",
+   "Only varices cause bleeding in cirrhosis",
+   "It is certainly from varices",
+   "Varices can be excluded if he has no ascites",
+   "Signs of chronic liver disease implicate varices, but another cause is found in 25% of patients"
+  ],
+  "answer": 4,
+  "reason": "Signs of chronic liver disease implicate portal hypertension and varices, but another cause can be found in 25% of patients. Endoscopy is therefore always required.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "A patient with haematemesis has a pulse of 112/min and a systolic BP of 92 mmHg. How should this be classified?",
+  "options": [
+   "Moderate risk, ward admission",
+   "Low risk if haemoglobin is normal",
+   "High-risk severe acute upper GI bleeding",
+   "Minor bleeding, discharge home",
+   "Normal physiological response, observe"
+  ],
+  "answer": 2,
+  "reason": "Tachycardia with systolic BP below 100 mmHg defines a high-risk patient with severe acute upper GI bleeding. Tachycardia with systolic BP above 100 mmHg indicates moderate risk.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "A 48-year-old man presents 3 hours after an episode of haematemesis. His haematocrit is 41% (normal). What is the correct interpretation?",
+  "options": [
+   "Significant bleeding is excluded",
+   "It confirms a lower GI source",
+   "The haematocrit takes 24–72 hours to equilibrate, so a normal value does not exclude significant blood loss",
+   "It indicates bleeding has stopped permanently",
+   "It means transfusion is unnecessary"
+  ],
+  "answer": 2,
+  "reason": "Haematocrit may take 24–72 hours to equilibrate with blood loss and fluid replacement, so it is less useful for assessing the severity of acute bleeding.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "Which score is used to assess the severity of upper GI bleeding and can be calculated before endoscopy?",
+  "options": [
+   "Child-Pugh score",
+   "MELD score",
+   "Blatchford score",
+   "Forrest score",
+   "Rockall score"
+  ],
+  "answer": 2,
+  "reason": "The Blatchford score combines clinical parameters and laboratory values and can be calculated before endoscopy. The Forrest classification describes endoscopic stigmata of ulcer bleeding; Rockall is applied after endoscopy.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "A patient with a suspected upper GI bleed has a nasogastric tube inserted and the aspirate is clear, with no blood. What does this mean?",
+  "options": [
+   "The patient can be discharged",
+   "A duodenal lesion may still be actively bleeding",
+   "Bleeding is excluded only if the haemoglobin is normal",
+   "Endoscopy is not required",
+   "Bleeding is excluded"
+  ],
+  "answer": 1,
+  "reason": "A non-bloody aspirate suggests lower risk, but active bleeding from duodenal lesions may not reflux into the stomach. A non-bloody aspirate therefore does not exclude bleeding.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "A 50-year-old man arrives with active haematemesis and signs of shock. Which initial step is MOST appropriate?",
+  "options": [
+   "Arrange elective endoscopy in 48 hours",
+   "Insert two large-bore IV cannulae (18 gauge or larger) and take blood for grouping and cross-match",
+   "Give oral PPIs and observe",
+   "Insert a nasogastric tube and wait for the aspirate result",
+   "Send for urgent CT angiography before any access"
+  ],
+  "answer": 1,
+  "reason": "Two large-bore IV lines (18 gauge or larger) must be secured before further diagnostic testing, with urgent blood grouping, cross-match and preparation for transfusion according to the haemodynamic assessment.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "A high-risk patient with active upper GI bleeding and persistent instability is admitted to ICU. When should endoscopy be performed?",
+  "options": [
+   "Immediately in the emergency department without resuscitation",
+   "Within 24–48 hours",
+   "Within 2–24 hours, after continued resuscitation",
+   "After 72 hours",
+   "Only if bleeding recurs"
+  ],
+  "answer": 2,
+  "reason": "High-risk patients are managed in ICU with continued resuscitation (mechanical and pharmacological), then GI endoscopy within 2–24 hours. Low-to-moderate risk patients have elective endoscopy within 24–48 hours.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "A 63-year-old man with ischaemic heart disease has active upper GI bleeding and a haemoglobin of 9.5 g/dL. What is the correct transfusion approach?",
+  "options": [
+   "Transfuse FFP alone",
+   "Wait for the haemoglobin to fall below 6 g/dL",
+   "Transfuse packed RBCs because bleeding is active, regardless of the haemoglobin level, targeting 6–10 g/dL according to comorbidity",
+   "Withhold transfusion because haemoglobin is above 6 g/dL",
+   "Transfuse only platelets"
+  ],
+  "answer": 2,
+  "reason": "Packed RBCs are given to maintain haemoglobin of 6–10 g/dL according to haemodynamic status, comorbidity and continued bleeding. Active bleeding is an indication regardless of the haemoglobin level.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "A patient with upper GI bleeding has a platelet count of 42,000/µL and a history of aspirin use. Which blood product is indicated?",
+  "options": [
+   "Fresh frozen plasma",
+   "Cryoprecipitate",
+   "No blood products",
+   "Packed RBCs only",
+   "Platelet transfusion"
+  ],
+  "answer": 4,
+  "reason": "Platelets are transfused if the count is below 50,000 or if there is a history of aspirin or clopidogrel use.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "Before endoscopy in a patient with coagulopathy, which target must be achieved?",
+  "options": [
+   "Fibrinogen above 4 g/L",
+   "Platelets above 150,000",
+   "INR below 1.0",
+   "INR below 4.0",
+   "INR below 2.5"
+  ],
+  "answer": 4,
+  "reason": "Fresh frozen plasma is transfused if there is coagulopathy, and INR should be below 2.5 before endoscopy. In severe bleeding, one unit of FFP is given for every five units of blood.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "Which patient should NOT receive vasopressin for variceal bleeding?",
+  "options": [
+   "A patient with splenic vein thrombosis",
+   "A patient with severe atherosclerosis of the coronary arteries",
+   "A patient with cirrhosis and ascites",
+   "A patient with hepatic encephalopathy",
+   "A patient with a previous variceal bleed"
+  ],
+  "answer": 1,
+  "reason": "Vasopressin causes severe splanchnic vasoconstriction and is contraindicated in severe coronary artery disease and peripheral artery disease because of the risk of ischaemia. Its results are also less satisfactory in severe atherosclerosis and coagulopathy.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "What is the correct initial dosing of octreotide for variceal bleeding?",
+  "options": [
+   "100 µg bolus, then 50–100 µg/hour by continuous infusion",
+   "10 µg bolus, then 10 µg/hour",
+   "20 units IV bolus, then 20 units/hour",
+   "500 µg bolus, then 500 µg/hour",
+   "1 mg bolus, then 1 mg/hour"
+  ],
+  "answer": 0,
+  "reason": "Octreotide is given as a 100 µg bolus followed by a continuous infusion of 50–100 µg/hour, reducing splanchnic and portal blood flow. Terlipressin IV bolus is an alternative.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "A patient with oesophageal varices has active bleeding at endoscopy. Which endoscopic treatment is preferred?",
+  "options": [
+   "Band ligation",
+   "Bipolar electrocoagulation",
+   "Argon plasma coagulation",
+   "Heater probe coagulation",
+   "Sclerotherapy injection"
+  ],
+  "answer": 0,
+  "reason": "Band ligation is the preferred endoscopic treatment for oesophageal varices; sclerotherapy injection is used mainly for gastric varices.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "A cirrhotic patient has recurrent variceal bleeding despite pharmacological and endoscopic therapy. Which procedure lowers portal pressure by creating a shunt between the hepatic vein and the portal vein?",
+  "options": [
+   "Sengstaken-Blakemore tube",
+   "TIPS (transjugular intrahepatic portosystemic shunt)",
+   "Endoscopic clipping",
+   "Partial gastrectomy",
+   "Balloon tamponade of the oesophagus"
+  ],
+  "answer": 1,
+  "reason": "TIPS places a stent from the hepatic vein through the liver into the portal vein, lowering portal pressure and stopping variceal bleeding. The Sengstaken tube is only temporary mechanical compression.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "A 32-year-old man with a Mallory-Weiss tear has active bleeding at endoscopy. Which endoscopic treatment is appropriate?",
+  "options": [
+   "Sclerotherapy of the gastric fundus",
+   "Band ligation of gastric varices",
+   "Oesophageal clips at the site of bleeding",
+   "No endoscopic treatment is ever needed",
+   "Argon plasma coagulation of the antrum"
+  ],
+  "answer": 2,
+  "reason": "Oesophageal clips are applied at the site of active bleeding; endoscopic band ligation is also effective and safe in severe bleeding, and angiographic embolization or epinephrine injection are further options.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "A 70-year-old woman with GAVE and chronic iron-deficiency anaemia is referred for treatment. What is the most appropriate endoscopic therapy?",
+  "options": [
+   "Clipping of the antrum",
+   "Band ligation",
+   "Sclerotherapy",
+   "Balloon tamponade",
+   "Argon plasma coagulation"
+  ],
+  "answer": 4,
+  "reason": "GAVE is treated endoscopically with argon plasma coagulation or electrocautery. Oestrogen and progesterone have been tried medically but are less effective.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "A 58-year-old man with cirrhosis presents with haematemesis, BP 88/55 mmHg and pulse 120/min. Which sequence of management is MOST appropriate?",
+  "options": [
+   "Resuscitation with two large-bore IV lines and blood products, start a vasoactive drug, then urgent endoscopy within 2–24 hours",
+   "Nasogastric tube and observation for 24 hours",
+   "Discharge with oral PPIs and outpatient endoscopy",
+   "CT abdomen before any intravenous access",
+   "Endoscopy first, then resuscitation"
+  ],
+  "answer": 0,
+  "reason": "Resuscitation precedes diagnosis. Secure two large-bore lines, take blood for grouping and cross-match, transfuse as indicated, start a vasoactive drug (octreotide or terlipressin) when variceal bleeding is suspected, then perform endoscopy within 2–24 hours in this high-risk patient.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "Which statement about the value of endoscopy in upper GI bleeding is INCORRECT?",
+  "options": [
+   "It can treat the cause by band ligation, clipping or sclerotherapy",
+   "It replaces the need for resuscitation",
+   "It establishes the diagnosis",
+   "It allows argon laser photocoagulation and cautery",
+   "It helps determine the risk of re-bleeding"
+  ],
+  "answer": 1,
+  "reason": "Endoscopy establishes the diagnosis, treats the cause and determines re-bleeding risk, but it never replaces resuscitation, which comes first.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "9 Upper GIT Bleeding",
+  "q": "A 45-year-old man has melena and a history of NSAID use for back pain, without dyspepsia. Which diagnosis is most likely?",
+  "options": [
+   "Mallory-Weiss tear",
+   "Peptic ulcer disease",
+   "Oesophageal varices",
+   "GAVE",
+   "Dieulafoy lesion"
+  ],
+  "answer": 1,
+  "reason": "A history of NSAID use, with or without dyspepsia, suggests peptic ulcer disease. Heavy alcohol intake before bleeding suggests Mallory-Weiss tear instead.",
+  "source": "generated",
+  "file": "git1.html"
+ },
+ {
+  "lecture": "11 Peptic Ulcer Disease",
+  "q": "A 35-year-old man has epigastric pain relieved by food, night pain and a black tarry stool. Which statement best defines a peptic ulcer?",
+  "options": [
+   "A polypoid growth of the gastric mucosa",
+   "Superficial inflammation of the gastric mucosa",
+   "A break in the mucosa in an area exposed to acid and pepsin",
+   "Dilatation of the gastric veins",
+   "Ischaemic necrosis of the whole stomach wall"
+  ],
+  "answer": 2,
+  "reason": "A peptic ulcer is a break in the mucosa in a part of the GIT exposed to acid and pepsin: stomach, duodenum or oesophagus. Superficial inflammation is gastritis, not ulcer.",
+  "source": "generated",
+  "file": "git2.html"
+ },
+ {
+  "lecture": "11 Peptic Ulcer Disease",
+  "q": "Which organism is the commonest cause of duodenal ulcer?",
+  "options": [
+   "Candida albicans",
+   "Campylobacter jejuni",
+   "Clostridium difficile",
+   "Escherichia coli",
+   "Helicobacter pylori"
+  ],
+  "answer": 4,
+  "reason": "H. pylori accounts for about 92% of duodenal ulcers. NSAIDs account for about 5%, and other causes 1-2%.",
+  "source": "generated",
+  "file": "git2.html"
+ },
+ {
+  "lecture": "11 Peptic Ulcer Disease",
+  "q": "A 62-year-old woman on long-term ibuprofen for osteoarthritis has a gastric ulcer. Which is the commonest cause of gastric ulcer?",
+  "options": [
+   "Zollinger-Ellison syndrome",
+   "Smoking",
+   "NSAIDs",
+   "Gastric carcinoma",
+   "H. pylori"
+  ],
+  "answer": 2,
+  "reason": "In gastric ulcer the commonest cause is NSAIDs (about 25%), while H. pylori accounts for about 70% of the remaining cases; the lecture frames GU as primarily an NSAID-related ulcer, and DU as primarily H. pylori-related.",
+  "source": "generated",
+  "file": "git2.html"
+ },
+ {
+  "lecture": "11 Peptic Ulcer Disease",
+  "q": "How much more common is duodenal ulcer than gastric ulcer?",
+  "options": [
+   "Ten times as common",
+   "Three times as common",
+   "Four times as common",
+   "Equally common",
+   "Twice as common"
+  ],
+  "answer": 2,
+  "reason": "Duodenal ulcer is four times more common than gastric ulcer, usually affects ages 25-50, and is more common in males (4:1).",
+  "source": "generated",
+  "file": "git2.html"
+ },
+ {
+  "lecture": "11 Peptic Ulcer Disease",
+  "q": "Which age group is typical for gastric ulcer?",
+  "options": [
+   "Only after 80 years",
+   "Children under 10",
+   "25-50 years",
+   "15-25 years",
+   "Beyond the sixth decade"
+  ],
+  "answer": 4,
+  "reason": "Gastric ulcer usually occurs beyond the sixth decade, while duodenal ulcer occurs at 25-50 years.",
+  "source": "generated",
+  "file": "git2.html"
+ },
+ {
+  "lecture": "11 Peptic Ulcer Disease",
+  "q": "Where is a duodenal ulcer most commonly located?",
+  "options": [
+   "The first part of the duodenum",
+   "The second part of the duodenum",
+   "The lesser curvature of the stomach",
+   "The gastric antrum",
+   "The jejunum"
+  ],
+  "answer": 0,
+  "reason": "Duodenal ulcer is most common in the first part of the duodenum. Gastric ulcer is most common along the lesser curvature and pyloric antrum.",
+  "source": "generated",
+  "file": "git2.html"
+ },
+ {
+  "lecture": "11 Peptic Ulcer Disease",
+  "q": "Which pattern of pain is typical of duodenal ulcer?",
+  "options": [
+   "Pain unrelated to meals",
+   "Pain that starts with eating and improves with fasting",
+   "Pain only after fatty meals",
+   "Pain on swallowing",
+   "Pain relieved by food, with frequent night pain"
+  ],
+  "answer": 4,
+  "reason": "Duodenal ulcer shows a pain-food relief pattern: eating relieves the pain, and night pain is common.",
+  "source": "generated",
+  "file": "git2.html"
+ },
+ {
+  "lecture": "11 Peptic Ulcer Disease",
+  "q": "A 66-year-old man has epigastric pain that begins with eating, vomiting and 6 kg weight loss. Which is the most likely diagnosis?",
+  "options": [
+   "Acute pancreatitis",
+   "Duodenal ulcer",
+   "Gastric ulcer",
+   "Gastro-oesophageal reflux disease",
+   "Irritable bowel syndrome"
+  ],
+  "answer": 2,
+  "reason": "A food-pain pattern with vomiting, weight loss and age beyond the sixth decade points to gastric ulcer. Malignancy must be excluded by biopsy.",
+  "source": "generated",
+  "file": "git2.html"
+ },
+ {
+  "lecture": "11 Peptic Ulcer Disease",
+  "q": "Which statement about the histological structure of a chronic peptic ulcer is correct?",
+  "options": [
+   "It has two layers: mucosa and muscle",
+   "It never leaves a scar",
+   "It is lined by normal gastric epithelium",
+   "It has four layers: necrotic, exudative, granulation tissue and cicatrisation",
+   "It has a single fibrous layer only"
+  ],
+  "answer": 3,
+  "reason": "A chronic ulcer has four histological layers: necrotic, exudative, granulation tissue and cicatrisation (fibrosis).",
+  "source": "generated",
+  "file": "git2.html"
+ },
+ {
+  "lecture": "11 Peptic Ulcer Disease",
+  "q": "Which complication must be excluded in every gastric ulcer but is not a concern in duodenal ulcer?",
+  "options": [
+   "Perforation",
+   "Anaemia",
+   "Malignant transformation",
+   "Bleeding",
+   "Obstruction"
+  ],
+  "answer": 2,
+  "reason": "Gastric ulcer can undergo malignant transformation in less than 1% of cases, so every gastric ulcer is biopsied and followed up. Duodenal ulcer does not become malignant.",
+  "source": "generated",
+  "file": "git2.html"
+ },
+ {
+  "lecture": "11 Peptic Ulcer Disease",
+  "q": "A patient with a known duodenal ulcer develops sudden severe abdominal pain with a board-like abdomen. What is the most likely complication?",
+  "options": [
+   "Fistula to the colon",
+   "Perforation",
+   "Bleeding",
+   "Obstruction",
+   "Malignant change"
+  ],
+  "answer": 1,
+  "reason": "Sudden severe pain with board-like rigidity suggests perforation, the commonest complication of duodenal ulcer. It is a surgical emergency.",
+  "source": "generated",
+  "file": "git2.html"
+ },
+ {
+  "lecture": "11 Peptic Ulcer Disease",
+  "q": "Which investigation most rapidly confirms a perforated peptic ulcer in the emergency department?",
+  "options": [
+   "Abdominal ultrasound",
+   "Erect chest X-ray showing air under the diaphragm",
+   "Barium meal",
+   "Urea breath test",
+   "Upper GI endoscopy"
+  ],
+  "answer": 1,
+  "reason": "An erect chest X-ray showing pneumoperitoneum (air under the diaphragm) supports perforation. Endoscopy is avoided because it delays surgery and may worsen contamination.",
+  "source": "generated",
+  "file": "git2.html"
+ },
+ {
+  "lecture": "11 Peptic Ulcer Disease",
+  "q": "How does H. pylori increase acid-related mucosal damage?",
+  "options": [
+   "It loosens tight cellular junctions, allowing acid back-diffusion",
+   "It blocks prostaglandin receptors",
+   "It increases gastric mucus production",
+   "It neutralises gastric acid",
+   "It secretes hydrochloric acid directly"
+  ],
+  "answer": 0,
+  "reason": "H. pylori disrupts the mucus barrier, causes direct inflammation and loosens tight junctions, increasing back-diffusion of acid. It does not secrete acid.",
+  "source": "generated",
+  "file": "git2.html"
+ },
+ {
+  "lecture": "11 Peptic Ulcer Disease",
+  "q": "Schwarz's dictum 'no acid, no ulcer' was modified after the discovery of H. pylori to which statement?",
+  "options": [
+   "No gastrin, no ulcer",
+   "No NSAIDs, no ulcer",
+   "No H. pylori, no ulcer",
+   "No smoking, no ulcer",
+   "No stress, no ulcer"
+  ],
+  "answer": 2,
+  "reason": "After Marshall's description of H. pylori, the dictum became 'no H. pylori, no ulcer', and PUD came to be regarded as a simple infectious disease.",
+  "source": "generated",
+  "file": "git2.html"
+ },
+ {
+  "lecture": "11 Peptic Ulcer Disease",
+  "q": "In which of the following is testing and treating H. pylori clearly established?",
+  "options": [
+   "Gastro-oesophageal reflux disease",
+   "Asymptomatic NSAID users",
+   "Active peptic ulcer",
+   "All patients with bloating",
+   "Non-ulcer dyspepsia"
+  ],
+  "answer": 2,
+  "reason": "Established indications include active peptic ulcer, past ulcer or gastric MALT lymphoma, after endoscopic resection of early gastric cancer, and uninvestigated dyspepsia. Non-ulcer dyspepsia, GERD and NSAID users are controversial.",
+  "source": "generated",
+  "file": "git2.html"
+ },
+ {
+  "lecture": "11 Peptic Ulcer Disease",
+  "q": "Which non-invasive test confirms ACTIVE H. pylori infection?",
+  "options": [
+   "Barium meal",
+   "Serum gastrin",
+   "IgG antibodies",
+   "Abdominal ultrasound",
+   "Urea breath test"
+  ],
+  "answer": 4,
+  "reason": "The urea breath test measures active infection. Antibodies remain positive for months and cannot distinguish old from current infection.",
+  "source": "generated",
+  "file": "git2.html"
+ },
+ {
+  "lecture": "11 Peptic Ulcer Disease",
+  "q": "A patient completed H. pylori eradication therapy 2 weeks ago. Which test is appropriate NOW to confirm eradication?",
+  "options": [
+   "Urea breath test at least 4 weeks after therapy, with the PPI stopped",
+   "IgG antibodies",
+   "Urea breath test now",
+   "Serum gastrin",
+   "Barium meal"
+  ],
+  "answer": 0,
+  "reason": "Eradication is confirmed at least four weeks after therapy, and the PPI should be stopped about two weeks before the breath test because it can cause a false negative.",
+  "source": "generated",
+  "file": "git2.html"
+ },
+ {
+  "lecture": "11 Peptic Ulcer Disease",
+  "q": "Which regimen matches the lecture for H. pylori eradication?",
+  "options": [
+   "A single antibiotic for 5 days",
+   "Two PPIs for 3 days",
+   "A PPI alone for 4 weeks",
+   "Two antimicrobials plus a PPI or P-CAB for 10 days to 2 weeks",
+   "Bismuth alone for 6 weeks"
+  ],
+  "answer": 3,
+  "reason": "Two antimicrobials (clarithromycin, metronidazole, levofloxacin or amoxicillin) plus a PPI or P-CAB, for 10 days to 2 weeks.",
+  "source": "generated",
+  "file": "git2.html"
+ },
+ {
+  "lecture": "11 Peptic Ulcer Disease",
+  "q": "By which mechanism do NSAIDs cause peptic ulceration?",
+  "options": [
+   "Increased mucus production",
+   "Blockade of the mucus barrier by bismuth",
+   "Inhibition of cyclo-oxygenase, reducing mucosal prostaglandin synthesis",
+   "Direct acid secretion",
+   "Stimulation of gastrin release"
+  ],
+  "answer": 2,
+  "reason": "NSAIDs inhibit cyclo-oxygenase, decreasing prostaglandin synthesis and impairing mucosal defences. Prostaglandins normally increase mucus and bicarbonate, reduce acid and maintain blood flow.",
+  "source": "generated",
+  "file": "git2.html"
+ },
+ {
+  "lecture": "11 Peptic Ulcer Disease",
+  "q": "Daily NSAID use increases the risk of gastric ulcer formation by approximately:",
+  "options": [
+   "5-fold",
+   "8-fold",
+   "40-fold",
+   "20-fold",
+   "2-fold"
+  ],
+  "answer": 2,
+  "reason": "Daily NSAIDs cause a 40-fold increase in gastric ulcer and an 8-fold increase in duodenal ulcer formation; long-term use is associated with a 20% incidence of mucosal ulceration.",
+  "source": "generated",
+  "file": "git2.html"
+ },
+ {
+  "lecture": "11 Peptic Ulcer Disease",
+  "q": "A 40-year-old man has multiple recurrent duodenal ulcers, diarrhoea and a high fasting serum gastrin. What is the most likely diagnosis?",
+  "options": [
+   "Autoimmune gastritis",
+   "Crohn's disease",
+   "Irritable bowel syndrome",
+   "Zollinger-Ellison syndrome",
+   "Coeliac disease"
+  ],
+  "answer": 3,
+  "reason": "Zollinger-Ellison syndrome is a gastrin-secreting pancreatic tumour causing acid hypersecretion, multiple or atypical ulcers and diarrhoea.",
+  "source": "generated",
+  "file": "git2.html"
+ },
+ {
+  "lecture": "11 Peptic Ulcer Disease",
+  "q": "What is the usual daily dose of a PPI in uncomplicated peptic ulcer disease?",
+  "options": [
+   "20 mg",
+   "40 mg",
+   "10 mg",
+   "160 mg",
+   "80 mg"
+  ],
+  "answer": 1,
+  "reason": "The usual dose is 40 mg per day, taken about 30 minutes before food. In bleeding, a high dose is given intravenously.",
+  "source": "generated",
+  "file": "git2.html"
+ },
+ {
+  "lecture": "11 Peptic Ulcer Disease",
+  "q": "Which statement about potassium-competitive acid blockers (P-CABs) is correct?",
+  "options": [
+   "They are contraindicated in all patients with ulcers",
+   "They irreversibly block the proton pump and are activated by acid",
+   "They neutralise acid in the lumen like antacids",
+   "They reversibly inhibit gastric H+/K+-ATPase; vonoprazan was developed after SCH28080 caused hepatic toxicity",
+   "They act only on H2 receptors"
+  ],
+  "answer": 3,
+  "reason": "P-CABs reversibly inhibit gastric H+/K+-ATPase. SCH28080, the first compound, caused hepatic toxicity, so the molecule was modified to reduce toxicity and CYP2C19 dependence, producing vonoprazan.",
+  "source": "generated",
+  "file": "git2.html"
+ },
+ {
+  "lecture": "11 Peptic Ulcer Disease",
+  "q": "Which of the following is NOT an indication for surgery in peptic ulcer disease?",
+  "options": [
+   "Loss of 50% or more of blood volume from prolonged bleeding",
+   "Failure of medical and endoscopic haemostasis with recurrent bleeding",
+   "Life-threatening haemorrhage not responding to resuscitation",
+   "Presence of H. pylori infection alone",
+   "A second hospitalisation for ulcer haemorrhage"
+  ],
+  "answer": 3,
+  "reason": "The five surgical indications are: uncontrolled life-threatening haemorrhage, failure of medical plus endoscopic haemostasis, a coexisting surgical reason (perforation, obstruction, malignancy), loss of 50% or more of blood volume, and a second hospitalisation for ulcer bleeding. H. pylori alone is treated medically.",
+  "source": "generated",
+  "file": "git2.html"
+ },
+ {
+  "lecture": "11 Peptic Ulcer Disease",
+  "q": "A 60-year-old man has a gastric ulcer reported as benign on biopsy. What is the correct next step?",
+  "options": [
+   "Start steroids",
+   "Arrange barium meal only",
+   "Reassure and discharge",
+   "Repeat endoscopy with biopsy after a course of PPI",
+   "Give antibiotics for 3 days and stop"
+  ],
+  "answer": 3,
+  "reason": "A gastric ulcer requires biopsy and follow-up endoscopy after treatment, because malignancy may be missed on the first biopsy and can mimic a benign ulcer.",
+  "source": "generated",
+  "file": "git2.html"
+ },
+ {
+  "lecture": "11 Peptic Ulcer Disease",
+  "q": "Which type of gastritis is associated with vitamin B12 deficiency and pernicious anaemia?",
+  "options": [
+   "Autoimmune gastritis affecting the body of the stomach",
+   "H. pylori antral gastritis",
+   "Stress gastritis",
+   "Bile reflux gastritis",
+   "Eosinophilic gastritis"
+  ],
+  "answer": 0,
+  "reason": "Autoimmune gastritis affects the body of the stomach, destroying parietal cells and intrinsic factor, leading to vitamin B12 deficiency and pernicious anaemia.",
+  "source": "generated",
+  "file": "git2.html"
+ },
+ {
+  "lecture": "11 Peptic Ulcer Disease",
+  "q": "Which patient with a gastric ulcer has the highest priority for urgent endoscopy?",
+  "options": [
+   "A 35-year-old with a single episode of vomiting",
+   "A 25-year-old with dyspepsia for 3 days",
+   "A 30-year-old with heartburn after coffee",
+   "A 22-year-old with bloating after meals",
+   "A 68-year-old with weight loss, vomiting and anaemia"
+  ],
+  "answer": 4,
+  "reason": "Age over 45-50 with weight loss, vomiting and anaemia are red flags that require urgent endoscopy to exclude malignancy.",
+  "source": "generated",
+  "file": "git2.html"
+ },
+ {
+  "lecture": "11 Peptic Ulcer Disease",
+  "q": "A 30-year-old man with a duodenal ulcer and a positive urea breath test asks how he acquired H. pylori. Which statement is most accurate?",
+  "options": [
+   "It is transmitted by mosquito bites",
+   "It arises from gastric acid itself",
+   "It is caused by NSAID use",
+   "It is transmitted mainly by faecal-oral and oral-oral routes, often in childhood",
+   "It is inherited genetically"
+  ],
+  "answer": 3,
+  "reason": "H. pylori is transmitted mainly by oral-oral and faecal-oral routes, especially in childhood, and is commoner in developing countries and crowded settings.",
+  "source": "generated",
+  "file": "git2.html"
+ },
+ {
+  "lecture": "11 Peptic Ulcer Disease",
+  "q": "Which statement about the clinical course of duodenal ulcer is correct?",
+  "options": [
+   "It causes marked weight loss",
+   "There is marked seasonal variation and symptoms are worse under stress",
+   "Vomiting is a cardinal feature",
+   "Symptoms are constant throughout the year",
+   "It occurs mainly in labouring groups"
+  ],
+  "answer": 1,
+  "reason": "Duodenal ulcer shows marked seasonal variation and occurs more in people under stress. Weight loss and vomiting are features of gastric ulcer, which is commoner in labouring groups.",
+  "source": "generated",
+  "file": "git2.html"
+ },
+ {
+  "lecture": "11 Peptic Ulcer Disease",
+  "q": "Which combination correctly lists defensive factors of the gastric mucosa?",
+  "options": [
+   "Mucus-bicarbonate barrier, apical membrane barrier, mucosal blood flow, prostaglandins, epithelial restitution",
+   "Parietal cells, chief cells, G cells, D cells",
+   "Acid, pepsin, H. pylori, NSAIDs",
+   "Bile salts, alcohol, smoking, stress",
+   "Gastrin, histamine, acetylcholine, pepsinogen"
+  ],
+  "answer": 0,
+  "reason": "Defensive factors are the mucus-bicarbonate barrier, the apical membrane barrier, mucosal blood flow, prostaglandins and epithelial cell restitution. The other list contains aggressive factors.",
+  "source": "generated",
+  "file": "git2.html"
+ },
+ {
+  "lecture": "12 Inflammatory Bowel Syndrome",
+  "q": "A 28-year-old woman has recurrent periumbilical pain for one year, related to defecation, with alternating stool frequency and consistency. Which set of criteria establishes the diagnosis of IBS?",
+  "options": [
+   "Pain at least 1 day per week for 3 months plus 2 of: relation to defecation, change in frequency, change in consistency",
+   "Pain every day for 6 months plus weight loss",
+   "Pain plus rectal bleeding plus anaemia",
+   "Diarrhoea for 4 weeks plus fever",
+   "Pain plus abnormal colonoscopy"
+  ],
+  "answer": 0,
+  "reason": "Rome IV requires abdominal pain at least 1 day per week in the last 3 months, plus at least two of: relation to defecation, change in stool frequency, change in stool consistency.",
+  "source": "generated",
+  "file": "git3.html"
+ },
+ {
+  "lecture": "12 Inflammatory Bowel Syndrome",
+  "q": "Which of the following is NOT part of the Rome IV criteria for IBS?",
+  "options": [
+   "Change in consistency of stool",
+   "Pain at least 1 day per week in the last 3 months",
+   "Change in frequency of defecation",
+   "Pain related to defecation",
+   "Nocturnal diarrhoea waking the patient from sleep"
+  ],
+  "answer": 4,
+  "reason": "Nocturnal diarrhoea is an alarm feature suggesting organic disease, not part of Rome IV. The three supportive features are relation to defecation, change in frequency and change in consistency.",
+  "source": "generated",
+  "file": "git3.html"
+ },
+ {
+  "lecture": "12 Inflammatory Bowel Syndrome",
+  "q": "What proportion of adults and adolescents have symptoms consistent with IBS?",
+  "options": [
+   "10-20%",
+   "40-50%",
+   "More than 60%",
+   "5%",
+   "1-2%"
+  ],
+  "answer": 0,
+  "reason": "About 10-20% of adults and adolescents have symptoms consistent with IBS, with a female predominance.",
+  "source": "generated",
+  "file": "git3.html"
+ },
+ {
+  "lecture": "12 Inflammatory Bowel Syndrome",
+  "q": "Which pattern of IBS classification is correct?",
+  "options": [
+   "IBS-1, IBS-2, IBS-3",
+   "IBS-A, IBS-B, IBS-C",
+   "IBS-inflammatory and IBS-functional",
+   "IBS-D, IBS-C, IBS-M",
+   "IBS-acute and IBS-chronic only"
+  ],
+  "answer": 3,
+  "reason": "IBS is classified as diarrhoea predominant (IBS-D), constipation predominant (IBS-C) and mixed (IBS-M).",
+  "source": "generated",
+  "file": "git3.html"
+ },
+ {
+  "lecture": "12 Inflammatory Bowel Syndrome",
+  "q": "A patient with IBS-D returns two years later with constipation. What does this mean?",
+  "options": [
+   "The original diagnosis was wrong",
+   "He must have colorectal cancer",
+   "He has developed a new disease",
+   "Subtype switching is common: 75% change subtype and 29% switch between C and D within a year",
+   "He needs immediate surgery"
+  ],
+  "answer": 3,
+  "reason": "Subtype switching is part of the natural history: 75% of patients change subtype and 29% switch between IBS-C and IBS-D over one year.",
+  "source": "generated",
+  "file": "git3.html"
+ },
+ {
+  "lecture": "12 Inflammatory Bowel Syndrome",
+  "q": "Which mechanism is considered central to IBS?",
+  "options": [
+   "Chronic pancreatic insufficiency",
+   "Visceral hypersensitivity with overactive bowel nerves",
+   "Chronic mucosal ulceration",
+   "Bacterial invasion of the colon wall",
+   "Autoimmune destruction of the myenteric plexus"
+  ],
+  "answer": 1,
+  "reason": "Visceral hypersensitivity is the core mechanism: bowel nerves are overactive, so normal gas and movement are perceived as excessive and painful. Drugs that reduce pain perception can help.",
+  "source": "generated",
+  "file": "git3.html"
+ },
+ {
+  "lecture": "12 Inflammatory Bowel Syndrome",
+  "q": "A patient developed IBS after a severe episode of Salmonella gastroenteritis. Which theory does this illustrate?",
+  "options": [
+   "Zollinger-Ellison syndrome",
+   "Ischaemic colitis",
+   "Coeliac disease",
+   "Post-infectious IBS",
+   "Autoimmune gastritis"
+  ],
+  "answer": 3,
+  "reason": "Some patients develop IBS after a severe GI infection such as Salmonella, Campylobacter or a virus. The mechanism is unclear and most patients have no such history.",
+  "source": "generated",
+  "file": "git3.html"
+ },
+ {
+  "lecture": "12 Inflammatory Bowel Syndrome",
+  "q": "Which foods commonly aggravate IBS symptoms by increasing intestinal gas?",
+  "options": [
+   "Plain toast and crackers",
+   "Grilled chicken and fish",
+   "White rice, bananas and applesauce",
+   "Boiled potatoes and carrots",
+   "Dairy products, legumes and cruciferous vegetables"
+  ],
+  "answer": 4,
+  "reason": "Dairy (lactose), legumes (beans) and cruciferous vegetables (broccoli, cauliflower, Brussels sprouts, cabbage) increase intestinal gas and can cause cramps.",
+  "source": "generated",
+  "file": "git3.html"
+ },
+ {
+  "lecture": "12 Inflammatory Bowel Syndrome",
+  "q": "Which of the following is a red flag in a patient with suspected IBS?",
+  "options": [
+   "Alternating bowel habit",
+   "Pain related to stress",
+   "Bloating relieved by defecation",
+   "Mucus in stool",
+   "Unintentional, unexplained weight loss"
+  ],
+  "answer": 4,
+  "reason": "Red flags include unintentional weight loss, rectal bleeding, family history of bowel or ovarian cancer, and a change in bowel habit for more than 6 weeks in a person over 60.",
+  "source": "generated",
+  "file": "git3.html"
+ },
+ {
+  "lecture": "12 Inflammatory Bowel Syndrome",
+  "q": "A 65-year-old man reports a change in bowel habit for 8 weeks. How should this be interpreted?",
+  "options": [
+   "A red flag requiring investigation, because a change over 6 weeks in a person over 60 is alarming",
+   "Evidence of lactose intolerance",
+   "Typical IBS, reassure",
+   "Evidence of IBS-C only",
+   "Normal ageing"
+  ],
+  "answer": 0,
+  "reason": "Bowel habit change for more than 6 weeks in a person over 60 is a red flag for colorectal cancer and requires investigation.",
+  "source": "generated",
+  "file": "git3.html"
+ },
+ {
+  "lecture": "12 Inflammatory Bowel Syndrome",
+  "q": "Which family history is specifically listed as a red flag in IBS assessment?",
+  "options": [
+   "Family history of diabetes",
+   "Family history of asthma",
+   "Family history of migraine",
+   "Family history of hypothyroidism",
+   "Family history of bowel or ovarian cancer"
+  ],
+  "answer": 4,
+  "reason": "A family history of bowel or ovarian cancer is a red flag, along with weight loss, rectal bleeding and change in bowel habit over 6 weeks in those over 60.",
+  "source": "generated",
+  "file": "git3.html"
+ },
+ {
+  "lecture": "12 Inflammatory Bowel Syndrome",
+  "q": "Which set of investigations should be done to exclude other diagnoses when IBS criteria are met?",
+  "options": [
+   "Stool ova and parasites plus faecal occult blood",
+   "Abdominal ultrasound and CT",
+   "FBC, ESR, CRP and coeliac antibodies (EMA or TTG)",
+   "Thyroid function and hydrogen breath test",
+   "Colonoscopy and barium enema"
+  ],
+  "answer": 2,
+  "reason": "FBC, ESR, CRP and coeliac serology (EMA or TTG) are recommended. Colonoscopy, barium enema, TFT, stool studies, occult blood and hydrogen breath test are not necessary when criteria are met.",
+  "source": "generated",
+  "file": "git3.html"
+ },
+ {
+  "lecture": "12 Inflammatory Bowel Syndrome",
+  "q": "Why should coeliac serology be checked even in a patient with constipation?",
+  "options": [
+   "It replaces colonoscopy",
+   "It diagnoses lactose intolerance",
+   "Coeliac disease can present with constipation",
+   "Coeliac serology is a screening test for cancer",
+   "Coeliac disease always causes diarrhoea"
+  ],
+  "answer": 2,
+  "reason": "Coeliac disease can present with constipation, not only diarrhoea, so TTG and EMA should be checked.",
+  "source": "generated",
+  "file": "git3.html"
+ },
+ {
+  "lecture": "12 Inflammatory Bowel Syndrome",
+  "q": "Which test is NOT necessary to confirm IBS when the diagnostic criteria are met?",
+  "options": [
+   "Colonoscopy",
+   "CRP",
+   "ESR",
+   "Full blood count",
+   "Coeliac antibodies"
+  ],
+  "answer": 0,
+  "reason": "Colonoscopy is not necessary when the Rome criteria are met and there are no red flags. It is reserved for alarm features or screening indications.",
+  "source": "generated",
+  "file": "git3.html"
+ },
+ {
+  "lecture": "12 Inflammatory Bowel Syndrome",
+  "q": "What proportion of the population has a colonic adenoma, and when does screening start?",
+  "options": [
+   "35%; at 45 years",
+   "10%; at 70 years",
+   "22%; at 50 years, or 40 with a family history",
+   "50%; at 30 years",
+   "5%; at 60 years"
+  ],
+  "answer": 2,
+  "reason": "About 22% of the population has a colonic adenoma, which is pre-cancerous. Screening starts at 50 years, or 40 with a family history.",
+  "source": "generated",
+  "file": "git3.html"
+ },
+ {
+  "lecture": "12 Inflammatory Bowel Syndrome",
+  "q": "Which dietary fibre is effective for global symptoms and abdominal pain in IBS?",
+  "options": [
+   "Only cellulose",
+   "Soluble fibre",
+   "Insoluble fibre",
+   "No fibre at all",
+   "Only wheat bran"
+  ],
+  "answer": 1,
+  "reason": "Soluble fibre is effective for global symptoms and abdominal pain, while insoluble fibre may worsen bloating.",
+  "source": "generated",
+  "file": "git3.html"
+ },
+ {
+  "lecture": "12 Inflammatory Bowel Syndrome",
+  "q": "What is the recommendation about IgG-based food elimination diets in IBS?",
+  "options": [
+   "Not recommended",
+   "Equivalent to a gluten-free diet",
+   "Strongly recommended",
+   "Recommended only in IBS-D",
+   "Recommended for all patients with bloating"
+  ],
+  "answer": 0,
+  "reason": "Food elimination diets based on IgG antibodies are not recommended, and gluten-free diets are not recommended routinely.",
+  "source": "generated",
+  "file": "git3.html"
+ },
+ {
+  "lecture": "12 Inflammatory Bowel Syndrome",
+  "q": "A trial of a wheat-free diet in IBS may benefit approximately:",
+  "options": [
+   "60%",
+   "90%",
+   "10%",
+   "30%",
+   "5%"
+  ],
+  "answer": 3,
+  "reason": "Up to 30% of patients may benefit from a wheat-free diet; some respond to lactose exclusion, and excess sorbitol should be avoided.",
+  "source": "generated",
+  "file": "git3.html"
+ },
+ {
+  "lecture": "12 Inflammatory Bowel Syndrome",
+  "q": "What is the recommendation about probiotics in IBS?",
+  "options": [
+   "A specific strain (Lactobacillus GG) is recommended",
+   "They are contraindicated",
+   "They may be effective, but no specific species or strain can be recommended",
+   "They replace antibiotics",
+   "They cure IBS permanently"
+  ],
+  "answer": 2,
+  "reason": "Probiotics may be effective for global symptoms and abdominal pain, but no specific species or strain can be recommended.",
+  "source": "generated",
+  "file": "git3.html"
+ },
+ {
+  "lecture": "12 Inflammatory Bowel Syndrome",
+  "q": "Which drug is first-line for diarrhoea in IBS?",
+  "options": [
+   "Polyethylene glycol",
+   "Rifaximin",
+   "Linaclotide",
+   "Loperamide",
+   "Amitriptyline"
+  ],
+  "answer": 3,
+  "reason": "Loperamide may be effective for diarrhoea. Peppermint oil and antispasmodics help pain, and polyethylene glycol helps constipation.",
+  "source": "generated",
+  "file": "git3.html"
+ },
+ {
+  "lecture": "12 Inflammatory Bowel Syndrome",
+  "q": "Which drug is first-line for constipation in IBS?",
+  "options": [
+   "5-HT3 antagonist",
+   "Eluxadoline",
+   "Loperamide",
+   "Rifaximin",
+   "Polyethylene glycol"
+  ],
+  "answer": 4,
+  "reason": "Polyethylene glycol may be effective for constipation, while loperamide is for diarrhoea and antispasmodics for pain.",
+  "source": "generated",
+  "file": "git3.html"
+ },
+ {
+  "lecture": "12 Inflammatory Bowel Syndrome",
+  "q": "What is the role of tricyclic antidepressants and SSRIs in IBS?",
+  "options": [
+   "They cure the underlying inflammation",
+   "They act as gut-brain neuromodulators, reducing pain perception even in non-depressed patients",
+   "They are first-line for diarrhoea only",
+   "They are used only in patients with major depression",
+   "They replace dietary therapy"
+  ],
+  "answer": 1,
+  "reason": "TCAs and SSRIs act as gut-brain neuromodulators: they reduce pain perception, often at doses lower than those used for depression.",
+  "source": "generated",
+  "file": "git3.html"
+ },
+ {
+  "lecture": "12 Inflammatory Bowel Syndrome",
+  "q": "Which drug is a second-line agent for IBS with constipation?",
+  "options": [
+   "Rifaximin",
+   "Loperamide",
+   "Eluxadoline",
+   "Linaclotide",
+   "Peppermint oil"
+  ],
+  "answer": 3,
+  "reason": "Linaclotide, lubiprostone, plecanatide, tenapanor and tegaserod are second-line agents for IBS-C. Eluxadoline is for diarrhoea.",
+  "source": "generated",
+  "file": "git3.html"
+ },
+ {
+  "lecture": "12 Inflammatory Bowel Syndrome",
+  "q": "Which antibiotic is sometimes used in IBS and acts in the gut lumen?",
+  "options": [
+   "Metronidazole",
+   "Amoxicillin",
+   "Rifaximin",
+   "Clarithromycin",
+   "Ciprofloxacin"
+  ],
+  "answer": 2,
+  "reason": "Rifaximin is a non-absorbable antibiotic acting in the gut lumen; its mechanism in IBS remains uncertain.",
+  "source": "generated",
+  "file": "git3.html"
+ },
+ {
+  "lecture": "12 Inflammatory Bowel Syndrome",
+  "q": "Which psychological therapies may be effective for global symptoms in IBS?",
+  "options": [
+   "Electroconvulsive therapy",
+   "IBS-specific cognitive behavioural therapy and gut-directed hypnotherapy",
+   "Only relaxation without structure",
+   "Psychoanalysis and group therapy",
+   "Only pharmacotherapy"
+  ],
+  "answer": 1,
+  "reason": "IBS-specific CBT and gut-directed hypnotherapy may be effective for global symptoms; severe or refractory cases need a multidisciplinary approach.",
+  "source": "generated",
+  "file": "git3.html"
+ },
+ {
+  "lecture": "12 Inflammatory Bowel Syndrome",
+  "q": "Which finding would argue AGAINST a diagnosis of IBS?",
+  "options": [
+   "Bloating",
+   "Normal colonoscopy",
+   "Pain relieved by defecation",
+   "Anaemia and weight loss",
+   "Alternating bowel habit"
+  ],
+  "answer": 3,
+  "reason": "Anaemia and weight loss suggest organic disease such as IBD or malignancy and argue against IBS, which does not cause anaemia or weight loss.",
+  "source": "generated",
+  "file": "git3.html"
+ },
+ {
+  "lecture": "12 Inflammatory Bowel Syndrome",
+  "q": "A 30-year-old man has IBS with bloating and pain. Which statement about dietary advice is correct?",
+  "options": [
+   "IgG antibody testing should guide elimination",
+   "Fasting is recommended",
+   "All patients should follow a strict gluten-free diet",
+   "Dietary advice should be given under the guidance of a dietitian to prevent nutritional deficiencies",
+   "Insoluble fibre should be increased in everyone"
+  ],
+  "answer": 3,
+  "reason": "Dietary advice should be implemented under a dietitian's guidance to prevent deficiencies from restrictive diets; gluten-free is not routine and IgG testing is not recommended.",
+  "source": "generated",
+  "file": "git3.html"
+ },
+ {
+  "lecture": "13 Chronic Diarrhea",
+  "q": "A 35-year-old woman has passed 4 loose stools daily for 8 weeks. Which definition best fits chronic diarrhoea?",
+  "options": [
+   "More than 6 stools per day for 48 hours",
+   "More than 3 loose stools per day for more than 4 weeks",
+   "Loose stools with weight loss of any duration",
+   "More than 3 stools per day for more than 3 days",
+   "Any change in stool frequency lasting 1 week"
+  ],
+  "answer": 1,
+  "reason": "Chronic diarrhoea is more than 4 weeks of increased frequency, fluidity or amount of stool; the acute form lasts less than 7-14 days.",
+  "source": "generated",
+  "file": "git4.html"
+ },
+ {
+  "lecture": "13 Chronic Diarrhea",
+  "q": "What proportion of chronic diarrhoea is non-infectious?",
+  "options": [
+   "70%",
+   "90%",
+   "50%",
+   "10%",
+   "30%"
+  ],
+  "answer": 1,
+  "reason": "About 90% of chronic diarrhoea is non-infectious and only 10% is infectious, so antibiotics are rarely the answer.",
+  "source": "generated",
+  "file": "git4.html"
+ },
+ {
+  "lecture": "13 Chronic Diarrhea",
+  "q": "Which feature best describes secretory diarrhoea?",
+  "options": [
+   "Bloody diarrhoea with fever and tenesmus",
+   "Bulky greasy stools that float",
+   "Painful diarrhoea that stops with fasting",
+   "Watery, painless diarrhoea that persists with fasting",
+   "Diarrhoea alternating with constipation"
+  ],
+  "answer": 3,
+  "reason": "Secretory diarrhoea is watery, usually painless and continues during fasting because secretion is independent of oral intake; luminal fluid stays isotonic with plasma.",
+  "source": "generated",
+  "file": "git4.html"
+ },
+ {
+  "lecture": "13 Chronic Diarrhea",
+  "q": "A patient's diarrhoea stops completely when he fasts and recurs with meals. Which mechanism is most likely?",
+  "options": [
+   "Exudative",
+   "Osmotic",
+   "Secretory",
+   "Dysmotility",
+   "Factitious"
+  ],
+  "answer": 1,
+  "reason": "Osmotic diarrhoea depends on an osmotically active solute in the lumen and stops with fasting or when the offending agent is withdrawn.",
+  "source": "generated",
+  "file": "git4.html"
+ },
+ {
+  "lecture": "13 Chronic Diarrhea",
+  "q": "Which finding is most typical of exudative diarrhoea?",
+  "options": [
+   "Watery stool with a high osmolal gap",
+   "Blood, pus and mucus in the stool with fever and pain",
+   "Stool that floats and is hard to flush",
+   "Nocturnal watery stool without pain",
+   "Stool fat above 6%"
+  ],
+  "answer": 1,
+  "reason": "Exudative diarrhoea reflects mucosal inflammation, with leukocyte exudate, mucus, fever, pain and blood.",
+  "source": "generated",
+  "file": "git4.html"
+ },
+ {
+  "lecture": "13 Chronic Diarrhea",
+  "q": "Which of the following causes steatorrhoea?",
+  "options": [
+   "Factitious diarrhoea with magnesium salts",
+   "Microscopic colitis",
+   "Irritable bowel syndrome",
+   "Chronic pancreatitis",
+   "Lactose intolerance"
+  ],
+  "answer": 3,
+  "reason": "Steatorrhoea means stool fat above 6%; any cause of fat malabsorption can produce it, and pancreatic exocrine insufficiency is the classic example.",
+  "source": "generated",
+  "file": "git4.html"
+ },
+ {
+  "lecture": "13 Chronic Diarrhea",
+  "q": "A 60-year-old with long-standing diabetes has nocturnal diarrhoea. Which mechanism best explains it?",
+  "options": [
+   "Secretory diarrhoea from a gastrinoma",
+   "Exudative diarrhoea from ischaemic colitis",
+   "Steatorrhoea from pancreatic insufficiency",
+   "Autonomic neuropathy with dysmotility and reduced absorption",
+   "Osmotic diarrhoea from metformin"
+  ],
+  "answer": 3,
+  "reason": "Diabetic autonomic neuropathy reduces motility but reduces absorption more, so the net effect is diarrhoea; nocturnal diarrhoea is always organic.",
+  "source": "generated",
+  "file": "git4.html"
+ },
+ {
+  "lecture": "13 Chronic Diarrhea",
+  "q": "Which statement about nocturnal diarrhoea is correct?",
+  "options": [
+   "It strongly suggests an organic cause",
+   "It is diagnostic of factitious diarrhoea",
+   "It is typical of irritable bowel syndrome",
+   "It excludes malabsorption",
+   "It excludes infection"
+  ],
+  "answer": 0,
+  "reason": "During sleep sympathetic tone falls and visceral hypersensitivity disappears, so IBS does not wake the patient; nocturnal diarrhoea points to organic disease.",
+  "source": "generated",
+  "file": "git4.html"
+ },
+ {
+  "lecture": "13 Chronic Diarrhea",
+  "q": "Which test is described as a good negative but poor positive test?",
+  "options": [
+   "Faecal calprotectin",
+   "Serum gastrin",
+   "72-hour stool fat",
+   "Anti-tTG antibody",
+   "Hydrogen breath test"
+  ],
+  "answer": 0,
+  "reason": "A normal calprotectin is reassuring, but it can be raised by NSAIDs, age under 10 and antibiotics for more than 10 days, so a positive result is non-specific.",
+  "source": "generated",
+  "file": "git4.html"
+ },
+ {
+  "lecture": "13 Chronic Diarrhea",
+  "q": "Which set of first-line tests is used to exclude other diagnoses in chronic diarrhoea?",
+  "options": [
+   "Colonoscopy, CT abdomen, MRI pelvis, PET, stool DNA",
+   "Faecal elastase, sweat chloride, alpha-1 antitrypsin, D-xylose, Schilling",
+   "Serum gastrin, calcitonin, VIP, chromogranin, CEA",
+   "Ultrasound, barium enema, stool culture, ANA, lipase",
+   "CBC, CRP, faecal calprotectin, coeliac serology, TSH"
+  ],
+  "answer": 4,
+  "reason": "CBC, CRP, faecal calprotectin, coeliac serology and TSH are the five core tests; ultrasound, colonoscopy and hydrogen breath testing are not required once criteria are met.",
+  "source": "generated",
+  "file": "git4.html"
+ },
+ {
+  "lecture": "13 Chronic Diarrhea",
+  "q": "Stool pH is alkaline. Which cause is most likely?",
+  "options": [
+   "Magnesium sulfate laxative use",
+   "Small bowel bacterial overgrowth",
+   "Coeliac disease",
+   "Lactose intolerance",
+   "Bile acid malabsorption"
+  ],
+  "answer": 0,
+  "reason": "Stool is acidic when unabsorbed lactose is fermented, and alkaline when the cause is a magnesium salt laxative.",
+  "source": "generated",
+  "file": "git4.html"
+ },
+ {
+  "lecture": "13 Chronic Diarrhea",
+  "q": "A patient has haemoglobin 8 g/dL, low ferritin, and no response to six months of oral iron. What is the best explanation?",
+  "options": [
+   "Ongoing blood loss from colon cancer only",
+   "Coeliac disease is excluded by the normal ferritin",
+   "Iron requirement exceeds absorption so the dose should be doubled",
+   "Selective malabsorption of iron, needing parenteral iron",
+   "The anaemia is dilutional"
+  ],
+  "answer": 3,
+  "reason": "Selective malabsorption means one nutrient is not absorbed; when oral iron fails, the answer is parenteral iron rather than a higher oral dose.",
+  "source": "generated",
+  "file": "git4.html"
+ },
+ {
+  "lecture": "13 Chronic Diarrhea",
+  "q": "Which antibody is the first-line serological test for coeliac disease?",
+  "options": [
+   "IgA anti-tissue transglutaminase",
+   "IgG anti-gliadin",
+   "p-ANCA",
+   "Anti-mitochondrial antibody",
+   "Anti-smooth muscle antibody"
+  ],
+  "answer": 0,
+  "reason": "IgA anti-tTG is first line, with IgG anti-tTG used when the patient is IgA deficient; anti-gliadin and anti-endomysial antibodies are also described.",
+  "source": "generated",
+  "file": "git4.html"
+ },
+ {
+  "lecture": "13 Chronic Diarrhea",
+  "q": "A patient started a gluten-free diet before testing. What is the likely effect on coeliac serology?",
+  "options": [
+   "False negative anti-tTG",
+   "Raised anti-gliadin only",
+   "False positive anti-tTG",
+   "Raised faecal calprotectin",
+   "No effect on serology"
+  ],
+  "answer": 0,
+  "reason": "Antibodies depend on ongoing gluten exposure, so testing after a gluten-free diet can be falsely negative; the patient must be on gluten when tested.",
+  "source": "generated",
+  "file": "git4.html"
+ },
+ {
+  "lecture": "13 Chronic Diarrhea",
+  "q": "Which treatment is correct for tropical sprue?",
+  "options": [
+   "Systemic corticosteroids",
+   "Rifaximin for 15 days",
+   "Ceftriaxone then co-trimoxazole for 1 year",
+   "Gluten-free diet for life",
+   "Tetracycline with folate for 6 months"
+  ],
+  "answer": 4,
+  "reason": "Tropical sprue responds to tetracycline with folate for 6 months, while coeliac disease needs a lifelong gluten-free diet.",
+  "source": "generated",
+  "file": "git4.html"
+ },
+ {
+  "lecture": "13 Chronic Diarrhea",
+  "q": "A patient with malabsorption has PAS-positive macrophages in the lamina propria. Which is the diagnosis and treatment?",
+  "options": [
+   "Whipple disease; ceftriaxone then co-trimoxazole for at least a year",
+   "Tropical sprue; tetracycline for 6 months",
+   "Coeliac disease; gluten-free diet",
+   "Intestinal lymphangiectasia; supportive care",
+   "Eosinophilic gastroenteritis; steroids"
+  ],
+  "answer": 0,
+  "reason": "Whipple disease is caused by Tropheryma whipplei, shows PAS-positive macrophages, and is treated with ceftriaxone or penicillin followed by co-trimoxazole for at least 1 year.",
+  "source": "generated",
+  "file": "git4.html"
+ },
+ {
+  "lecture": "13 Chronic Diarrhea",
+  "q": "Which statement about short bowel syndrome is correct?",
+  "options": [
+   "It is diagnosed by anti-tTG",
+   "It never requires parenteral nutrition",
+   "It always resolves with a gluten-free diet",
+   "It follows resection of more than two thirds of the small bowel and the ileocaecal valve matters",
+   "It is caused by gastric resection alone"
+  ],
+  "answer": 3,
+  "reason": "Short bowel syndrome follows extensive small bowel resection, usually more than two thirds, and an intact ileocaecal valve improves the outcome; treatment includes small feeds, antidiarrhoeals and TPN.",
+  "source": "generated",
+  "file": "git4.html"
+ },
+ {
+  "lecture": "13 Chronic Diarrhea",
+  "q": "Which disease is caused by malformation of intramucosal lymphatics and diagnosed by small bowel biopsy?",
+  "options": [
+   "SIBO",
+   "Coeliac disease",
+   "Intestinal lymphangiectasia",
+   "Tropical sprue",
+   "Whipple disease"
+  ],
+  "answer": 2,
+  "reason": "Intestinal lymphangiectasia affects children and young adults with growth retardation and protein loss, is diagnosed on biopsy, and treatment is supportive.",
+  "source": "generated",
+  "file": "git4.html"
+ },
+ {
+  "lecture": "13 Chronic Diarrhea",
+  "q": "Which test is used to diagnose small bowel bacterial overgrowth?",
+  "options": [
+   "72-hour stool fat",
+   "Serum gastrin",
+   "Anti-tTG antibody",
+   "Hydrogen and methane breath test with quantitative culture of aspirate",
+   "Faecal calprotectin"
+  ],
+  "answer": 3,
+  "reason": "SIBO is diagnosed by breath testing or quantitative culture of small bowel aspirate, and treated with oral antibiotics such as rifaximin followed by a probiotic.",
+  "source": "generated",
+  "file": "git4.html"
+ },
+ {
+  "lecture": "13 Chronic Diarrhea",
+  "q": "A patient has abdominal pain, chronic diarrhoea, then develops ascites and oedema. Which diagnosis should be considered first?",
+  "options": [
+   "Eosinophilic gastroenteritis",
+   "Tropical sprue",
+   "Irritable bowel syndrome",
+   "Lactose intolerance",
+   "Factitious diarrhoea"
+  ],
+  "answer": 0,
+  "reason": "Eosinophilic gastroenteritis can involve the muscle and subserosal layers, producing ascites; diagnosis needs upper and lower endoscopy with biopsies and treatment is systemic corticosteroids.",
+  "source": "generated",
+  "file": "git4.html"
+ },
+ {
+  "lecture": "13 Chronic Diarrhea",
+  "q": "Which of these is NOT a recognised cause of secretory diarrhoea?",
+  "options": [
+   "Cholera toxin",
+   "Gastrinoma",
+   "Addison disease",
+   "Stimulant laxatives",
+   "Pancreatic exocrine insufficiency"
+  ],
+  "answer": 4,
+  "reason": "Pancreatic insufficiency causes osmotic diarrhoea and steatorrhoea through maldigestion, not secretory diarrhoea.",
+  "source": "generated",
+  "file": "git4.html"
+ },
+ {
+  "lecture": "13 Chronic Diarrhea",
+  "q": "Which examination finding suggests coeliac disease?",
+  "options": [
+   "Asterixis",
+   "Caput medusae",
+   "Erythema nodosum",
+   "Janeway lesions",
+   "Dermatitis herpetiformis"
+  ],
+  "answer": 4,
+  "reason": "Dermatitis herpetiformis, with vesicles, occurs in about 10% of coeliac disease; erythema nodosum follows inflammatory bowel disease activity.",
+  "source": "generated",
+  "file": "git4.html"
+ },
+ {
+  "lecture": "13 Chronic Diarrhea",
+  "q": "A patient with ulcerative colitis develops jaundice. Which association explains it?",
+  "options": [
+   "Alpha-1 antitrypsin deficiency",
+   "Haemochromatosis",
+   "Wilson disease",
+   "Gilbert syndrome",
+   "Primary sclerosing cholangitis"
+  ],
+  "answer": 4,
+  "reason": "Ulcerative colitis is associated with primary sclerosing cholangitis, which produces cholestatic jaundice.",
+  "source": "generated",
+  "file": "git4.html"
+ },
+ {
+  "lecture": "13 Chronic Diarrhea",
+  "q": "Which statement about faecal incontinence is correct in the assessment of diarrhoea?",
+  "options": [
+   "It must be excluded, because patients may report leakage as diarrhoea",
+   "It excludes malabsorption",
+   "It confirms a diagnosis of IBS",
+   "It is diagnostic of factitious diarrhoea",
+   "It requires no assessment"
+  ],
+  "answer": 0,
+  "reason": "Faecal incontinence and OCD should be excluded first, because the patient may be describing leakage rather than true diarrhoea.",
+  "source": "generated",
+  "file": "git4.html"
+ },
+ {
+  "lecture": "13 Chronic Diarrhea",
+  "q": "Which investigation is required to quantify fat malabsorption?",
+  "options": [
+   "Serum calcitonin",
+   "Hydrogen breath test",
+   "Faecal occult blood",
+   "72-hour stool fat collection",
+   "Stool culture"
+  ],
+  "answer": 3,
+  "reason": "A 72-hour quantitative stool fat collection is the reference method; Sudan staining is only a screening test.",
+  "source": "generated",
+  "file": "git4.html"
+ },
+ {
+  "lecture": "13 Chronic Diarrhea",
+  "q": "A patient with chronic diarrhoea has a raised CRP. What is the next most appropriate step?",
+  "options": [
+   "Start loperamide and review in 3 months",
+   "Repeat CRP in 6 months",
+   "Trial of a gluten-free diet",
+   "CT or MR enterography",
+   "Reassurance and antispasmodics"
+  ],
+  "answer": 3,
+  "reason": "A raised CRP suggests inflammation and is followed by cross-sectional imaging; a raised calprotectin is followed by endoscopy.",
+  "source": "generated",
+  "file": "git4.html"
+ },
+ {
+  "lecture": "13 Chronic Diarrhea",
+  "q": "Which of the following is a recognised cause of factitious diarrhoea?",
+  "options": [
+   "Pancreatic insufficiency",
+   "Carcinoid syndrome",
+   "Self-administered osmotic laxatives",
+   "Coeliac disease",
+   "Giardia infection"
+  ],
+  "answer": 2,
+  "reason": "Factitious diarrhoea is self-induced, most often with osmotic laxatives, and is seen in young females, students, prisoners and soldiers.",
+  "source": "generated",
+  "file": "git4.html"
+ },
+ {
+  "lecture": "14 Acute Abdominal Pain Approach",
+  "q": "A patient describes a dull, poorly localized periumbilical ache. Which type of pain is this?",
+  "options": [
+   "Referred pain",
+   "Parietal pain",
+   "Visceral pain",
+   "Neuropathic pain",
+   "Somatic wall pain"
+  ],
+  "answer": 2,
+  "reason": "Visceral pain arises from organs covered by peritoneum, which have few nerve fibres, so it is dull, poorly localized and mild to moderate.",
+  "source": "generated",
+  "file": "git5.html"
+ },
+ {
+  "lecture": "14 Acute Abdominal Pain Approach",
+  "q": "Which feature best characterizes parietal (somatic) pain?",
+  "options": [
+   "Associated with jaundice",
+   "Poorly localized and colicky",
+   "Felt in a remote area with no tenderness there",
+   "Relieved by antacids",
+   "Severe, sharply localized to the dermatome, worse with movement"
+  ],
+  "answer": 4,
+  "reason": "Parietal pain comes from irritation of the parietal peritoneum, which is richly innervated; it is severe, well localized, constant and worse on movement.",
+  "source": "generated",
+  "file": "git5.html"
+ },
+ {
+  "lecture": "14 Acute Abdominal Pain Approach",
+  "q": "A patient with acute cholecystitis feels pain at the tip of the right shoulder but has no tenderness there. What is this called?",
+  "options": [
+   "Psychogenic pain",
+   "Referred tenderness",
+   "Visceral pain",
+   "Radicular pain",
+   "Referred pain"
+  ],
+  "answer": 4,
+  "reason": "Referred pain is visceral pain felt in a remote area of the same dermatome; it is a symptom with no sign, so there is no tenderness at the referred site.",
+  "source": "generated",
+  "file": "git5.html"
+ },
+ {
+  "lecture": "14 Acute Abdominal Pain Approach",
+  "q": "How long does uncomplicated biliary pain usually last?",
+  "options": [
+   "Exactly 24 hours",
+   "At least 30 minutes, plateauing within an hour",
+   "More than 12 hours",
+   "Several days",
+   "Less than 5 minutes"
+  ],
+  "answer": 1,
+  "reason": "Biliary pain lasts at least 30 minutes and plateaus within an hour, and the abdominal examination is typically unremarkable.",
+  "source": "generated",
+  "file": "git5.html"
+ },
+ {
+  "lecture": "14 Acute Abdominal Pain Approach",
+  "q": "Which finding best distinguishes acute cholecystitis from biliary colic?",
+  "options": [
+   "Absence of gallstones on ultrasound",
+   "Pain lasting more than 4-6 hours with fever and a positive Murphy sign",
+   "Pain radiating to the left shoulder",
+   "Pain lasting 30 minutes without fever",
+   "Normal white cell count"
+  ],
+  "answer": 1,
+  "reason": "Cholecystitis gives prolonged pain (more than 4-6 hours), fever, guarding, a positive Murphy sign and leukocytosis; biliary colic is shorter with a normal examination.",
+  "source": "generated",
+  "file": "git5.html"
+ },
+ {
+  "lecture": "14 Acute Abdominal Pain Approach",
+  "q": "Which is the commonest type of visceral abscess?",
+  "options": [
+   "Liver abscess",
+   "Renal abscess",
+   "Pancreatic abscess",
+   "Splenic abscess",
+   "Psoas abscess"
+  ],
+  "answer": 0,
+  "reason": "Liver abscess is the commonest visceral abscess; risk factors include diabetes, hepatobiliary or pancreatic disease and liver transplantation.",
+  "source": "generated",
+  "file": "git5.html"
+ },
+ {
+  "lecture": "14 Acute Abdominal Pain Approach",
+  "q": "Epigastric pain can be the presenting symptom of which cardiac emergency?",
+  "options": [
+   "Atrial fibrillation",
+   "Acute myocardial infarction",
+   "Aortic stenosis",
+   "Heart failure",
+   "Pericarditis only"
+  ],
+  "answer": 1,
+  "reason": "Acute myocardial infarction can present with epigastric pain, vomiting, sweating or dyspnoea, so an ECG and troponin are needed in at-risk patients.",
+  "source": "generated",
+  "file": "git5.html"
+ },
+ {
+  "lecture": "14 Acute Abdominal Pain Approach",
+  "q": "Which position typically relieves the pain of acute pancreatitis?",
+  "options": [
+   "Standing still",
+   "Lying flat on the back",
+   "Sitting upright and leaning forward",
+   "Lying on the right side",
+   "Prone position"
+  ],
+  "answer": 2,
+  "reason": "Pancreatitis pain is partially relieved by sitting upright or leaning forward, while peritonitis makes patients lie motionless on their backs.",
+  "source": "generated",
+  "file": "git5.html"
+ },
+ {
+  "lecture": "14 Acute Abdominal Pain Approach",
+  "q": "Which sign indicates severe necrotizing pancreatitis?",
+  "options": [
+   "Murphy sign",
+   "Psoas sign",
+   "Rovsing sign",
+   "Cullen sign and Grey Turner sign",
+   "Blumberg sign"
+  ],
+  "answer": 3,
+  "reason": "Periumbilical bruising (Cullen sign) and flank bruising (Grey Turner sign) suggest severe necrotizing pancreatitis.",
+  "source": "generated",
+  "file": "git5.html"
+ },
+ {
+  "lecture": "14 Acute Abdominal Pain Approach",
+  "q": "Serum amylase is most useful when:",
+  "options": [
+   "It is three times the upper limit of normal within 24 hours of onset",
+   "It is normal",
+   "It is mildly raised at any time",
+   "It is measured after 5 days",
+   "It is measured in urine only"
+  ],
+  "answer": 0,
+  "reason": "Amylase is highly sensitive when it reaches three times the upper limit of normal within 24 hours of pain onset, then falls over 3-5 days; lipase stays elevated longer.",
+  "source": "generated",
+  "file": "git5.html"
+ },
+ {
+  "lecture": "14 Acute Abdominal Pain Approach",
+  "q": "Which test best assesses the severity and prognosis of acute pancreatitis?",
+  "options": [
+   "Blood film",
+   "Serum amylase",
+   "CRP",
+   "Serum lipase",
+   "Alkaline phosphatase"
+  ],
+  "answer": 2,
+  "reason": "CRP is used to assess disease severity and prognosis; baseline bloods are repeated at 24 and 48 hours.",
+  "source": "generated",
+  "file": "git5.html"
+ },
+ {
+  "lecture": "14 Acute Abdominal Pain Approach",
+  "q": "Which is NOT part of the initial management of acute pancreatitis?",
+  "options": [
+   "Immediate ERCP in every patient",
+   "Nasogastric suction",
+   "IV resuscitation",
+   "Analgesia and feeding",
+   "Antibiotics if infection is evident"
+  ],
+  "answer": 0,
+  "reason": "ERCP is reserved for selected cases with duct stones; initial management is resuscitation, NG suction, antibiotics only if infected, analgesia, feeding and anticoagulation.",
+  "source": "generated",
+  "file": "git5.html"
+ },
+ {
+  "lecture": "14 Acute Abdominal Pain Approach",
+  "q": "A patient with a gastric ulcer typically has pain that:",
+  "options": [
+   "Improves with meals",
+   "Radiates to the right shoulder",
+   "Is always relieved by vomiting",
+   "Occurs only at night",
+   "Improves with fasting"
+  ],
+  "answer": 4,
+  "reason": "Gastric ulcer pain improves with fasting, while duodenal ulcer pain improves with meals and recurs several hours later.",
+  "source": "generated",
+  "file": "git5.html"
+ },
+ {
+  "lecture": "14 Acute Abdominal Pain Approach",
+  "q": "A 25-year-old has periumbilical pain that migrates to the right lower quadrant with anorexia and vomiting. What is the diagnosis?",
+  "options": [
+   "Mesenteric ischaemia",
+   "Cholecystitis",
+   "Diverticulitis",
+   "Acute appendicitis",
+   "Renal colic"
+  ],
+  "answer": 3,
+  "reason": "Acute appendicitis classically begins periumbilically and localizes to the right lower quadrant when the peritoneum becomes involved.",
+  "source": "generated",
+  "file": "git5.html"
+ },
+ {
+  "lecture": "14 Acute Abdominal Pain Approach",
+  "q": "Which feature is typical of diverticulitis?",
+  "options": [
+   "Right upper quadrant pain with jaundice",
+   "Pain out of proportion to examination",
+   "Periumbilical pain migrating to the right iliac fossa",
+   "Pain relieved by leaning forward",
+   "Left lower quadrant pain with fever and leukocytosis"
+  ],
+  "answer": 4,
+  "reason": "Diverticulitis results from faecal stagnation and pressure necrosis in a diverticulum, giving left lower quadrant pain, fever and leukocytosis.",
+  "source": "generated",
+  "file": "git5.html"
+ },
+ {
+  "lecture": "14 Acute Abdominal Pain Approach",
+  "q": "Renal colic pain typically radiates:",
+  "options": [
+   "To the left scapula",
+   "To the epigastrium only",
+   "To the right shoulder",
+   "Nowhere",
+   "From the loin to the groin"
+  ],
+  "answer": 4,
+  "reason": "Kidney stone pain begins when the stone passes into the ureter and radiates from the loin to the groin.",
+  "source": "generated",
+  "file": "git5.html"
+ },
+ {
+  "lecture": "14 Acute Abdominal Pain Approach",
+  "q": "A patient with pyelonephritis is most likely to have:",
+  "options": [
+   "Rebound tenderness with absent bowel sounds",
+   "Costovertebral angle tenderness with fever and chills",
+   "Murphy sign",
+   "Arcus senilis",
+   "Cullen sign"
+  ],
+  "answer": 1,
+  "reason": "Pyelonephritis gives fever, chills, flank pain and costovertebral angle tenderness, with or without cystitis symptoms.",
+  "source": "generated",
+  "file": "git5.html"
+ },
+ {
+  "lecture": "14 Acute Abdominal Pain Approach",
+  "q": "Which patients with perforation may have little or no pain and tenderness?",
+  "options": [
+   "Athletes",
+   "Children under 5",
+   "Patients with hypertension",
+   "Patients on immunosuppressive or anti-inflammatory agents",
+   "Patients with migraine"
+  ],
+  "answer": 3,
+  "reason": "Immunosuppressive and anti-inflammatory drugs blunt the inflammatory response, so perforation can present with minimal signs and be missed.",
+  "source": "generated",
+  "file": "git5.html"
+ },
+ {
+  "lecture": "14 Acute Abdominal Pain Approach",
+  "q": "Pain out of proportion to examination is characteristic of:",
+  "options": [
+   "Peptic ulcer disease",
+   "Biliary colic",
+   "Acute cholecystitis",
+   "Acute mesenteric ischaemia",
+   "Diverticulitis"
+  ],
+  "answer": 3,
+  "reason": "Acute mesenteric ischaemia classically causes severe diffuse pain with a deceptively soft abdomen, because pain starts as visceral ischaemia before peritoneal signs appear.",
+  "source": "generated",
+  "file": "git5.html"
+ },
+ {
+  "lecture": "14 Acute Abdominal Pain Approach",
+  "q": "Which statement about familial Mediterranean fever is correct?",
+  "options": [
+   "Attacks last 1-3 days and resolve spontaneously with the patient well in between",
+   "It causes chronic daily pain",
+   "It always requires surgery",
+   "It is diagnosed by Murphy sign",
+   "Attacks last weeks and never resolve"
+  ],
+  "answer": 0,
+  "reason": "FMF causes recurrent attacks of serositis with fever lasting one to three days, resolving spontaneously, with the patient entirely well between attacks.",
+  "source": "generated",
+  "file": "git5.html"
+ },
+ {
+  "lecture": "14 Acute Abdominal Pain Approach",
+  "q": "Which pain pattern suggests chronic mesenteric ischaemia?",
+  "options": [
+   "Pain with haematuria",
+   "Pain only at night",
+   "Pain with jaundice",
+   "Pain starting within an hour of eating with weight loss",
+   "Pain relieved by food"
+  ],
+  "answer": 3,
+  "reason": "Chronic mesenteric ischaemia causes postprandial pain (intestinal angina), weight loss, nausea, vomiting and diarrhoea; patients may develop sitophobia.",
+  "source": "generated",
+  "file": "git5.html"
+ },
+ {
+  "lecture": "14 Acute Abdominal Pain Approach",
+  "q": "Sudden severe abdominal pain with syncope should raise concern for:",
+  "options": [
+   "Irritable bowel syndrome",
+   "Lactose intolerance",
+   "Ruptured ectopic pregnancy or abdominal aortic aneurysm",
+   "Gastro-oesophageal reflux",
+   "Chronic constipation"
+  ],
+  "answer": 2,
+  "reason": "Sudden severe onset suggests a catastrophic intra-abdominal event such as ruptured ectopic pregnancy, AAA or perforated viscus; syncope raises concern further.",
+  "source": "generated",
+  "file": "git5.html"
+ },
+ {
+  "lecture": "14 Acute Abdominal Pain Approach",
+  "q": "Which investigation is mandatory in every woman of childbearing age with acute abdominal pain?",
+  "options": [
+   "Liver biopsy",
+   "Pregnancy test",
+   "ERCP",
+   "Colonoscopy",
+   "Barium enema"
+  ],
+  "answer": 1,
+  "reason": "A pregnancy test is mandatory because ectopic pregnancy is a life-threatening cause of acute abdominal pain.",
+  "source": "generated",
+  "file": "git5.html"
+ },
+ {
+  "lecture": "14 Acute Abdominal Pain Approach",
+  "q": "Which finding on auscultation indicates ileus?",
+  "options": [
+   "A bruit over the aorta",
+   "High-pitched bowel sounds",
+   "Absent bowel sounds for at least 3 minutes",
+   "Absent breath sounds",
+   "A succussion splash"
+  ],
+  "answer": 2,
+  "reason": "Absent intestinal sounds for at least 3 minutes indicate ileus, whereas high-pitched sounds suggest obstruction.",
+  "source": "generated",
+  "file": "git5.html"
+ },
+ {
+  "lecture": "14 Acute Abdominal Pain Approach",
+  "q": "Guarding is typically absent in which condition?",
+  "options": [
+   "Peritonitis",
+   "Acute appendicitis with perforation",
+   "Renal colic and pancreatitis",
+   "Perforated peptic ulcer",
+   "Diverticular abscess"
+  ],
+  "answer": 2,
+  "reason": "Deeper sources of pain such as renal colic and pancreatitis typically do not produce guarding, which is an early sign of peritoneal inflammation.",
+  "source": "generated",
+  "file": "git5.html"
+ },
+ {
+  "lecture": "14 Acute Abdominal Pain Approach",
+  "q": "A 48-year-old smoker on regular NSAIDs has 3 hours of severe pain, BP 90/60, pulse 130, fever and rebound tenderness, with air under the right diaphragm on erect chest X-ray. What is the diagnosis?",
+  "options": [
+   "Acute pancreatitis",
+   "Renal colic",
+   "Perforated peptic ulcer",
+   "Acute cholecystitis",
+   "Diverticulitis"
+  ],
+  "answer": 2,
+  "reason": "NSAID use, peritonitic signs, shock and free air under the diaphragm indicate a perforated peptic ulcer; treatment is resuscitation then surgery, not endoscopy.",
+  "source": "generated",
+  "file": "git5.html"
+ },
+ {
+  "lecture": "14 Acute Abdominal Pain Approach",
+  "q": "A 55-year-old smoker with diabetes, previous MI and xanthelasma has postprandial pain radiating to the back, bulky offensive stools and weight loss. Which investigation confirms the diagnosis?",
+  "options": [
+   "Anti-tTG antibody",
+   "CT mesenteric angiography",
+   "Murphy sign",
+   "Hydrogen breath test",
+   "Erect chest X-ray"
+  ],
+  "answer": 1,
+  "reason": "The picture suggests chronic mesenteric ischaemia; CT mesenteric angiography confirms it after other causes such as chronic pancreatitis are excluded.",
+  "source": "generated",
+  "file": "git5.html"
+ }
+]

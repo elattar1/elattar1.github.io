@@ -1,0 +1,230 @@
+{
+ "title": "Internal Medicine — Midround",
+ "updated": "2026-12-25",
+ "branches": [
+  {
+   "id": "hep",
+   "code": "HEP",
+   "name": "Hepatology",
+   "lectures": [
+    {
+     "n": 1,
+     "title": "Acute Hepatitis",
+     "notes": [],
+     "hot": [],
+     "pdf": null
+    },
+    {
+     "n": 2,
+     "title": "Chronic Hepatitis",
+     "notes": [],
+     "hot": [],
+     "pdf": null
+    },
+    {
+     "n": 3,
+     "title": "Drug-Induced Liver Injury + Non-Alcoholic Fatty Liver Disease",
+     "notes": [],
+     "hot": [],
+     "pdf": null
+    },
+    {
+     "n": 4,
+     "title": "Liver Cirrhosis",
+     "notes": [],
+     "hot": [],
+     "pdf": null
+    },
+    {
+     "n": 5,
+     "title": "Hypersplenism",
+     "notes": [],
+     "hot": [],
+     "pdf": null
+    },
+    {
+     "n": 6,
+     "title": "Hepatic Encephalopathy",
+     "notes": [],
+     "hot": [],
+     "pdf": null
+    },
+    {
+     "n": 7,
+     "title": "Budd-Chiari Syndrome + Autoimmune Hepatitis + Primary Biliary Cholangitis & Primary Sclerosing Cholangitis + Approach to High Liver Enzymes",
+     "notes": [],
+     "hot": [],
+     "pdf": null
+    },
+    {
+     "n": 8,
+     "title": "Hepatic Focal Lesions",
+     "notes": [],
+     "hot": [],
+     "pdf": null
+    }
+   ]
+  },
+  {
+   "id": "git",
+   "code": "GIT",
+   "name": "Gastrointestinal",
+   "lectures": [
+    {
+     "n": 9,
+     "title": "Upper GIT Bleeding",
+     "notes": [],
+     "hot": [],
+     "pdf": null
+    },
+    {
+     "n": 10,
+     "title": "GERD + Dysphagia",
+     "notes": [],
+     "hot": [],
+     "pdf": null
+    },
+    {
+     "n": 11,
+     "title": "Peptic Ulcer Disease",
+     "notes": [],
+     "hot": [],
+     "pdf": null
+    },
+    {
+     "n": 12,
+     "title": "Inflammatory Bowel Syndrome",
+     "notes": [],
+     "hot": [],
+     "pdf": null
+    },
+    {
+     "n": 13,
+     "title": "Chronic Diarrhea",
+     "notes": [],
+     "hot": [],
+     "pdf": null
+    },
+    {
+     "n": 14,
+     "title": "Acute Abdominal Pain Approach",
+     "notes": [],
+     "hot": [],
+     "pdf": null
+    },
+    {
+     "n": 15,
+     "title": "Acute Constipation",
+     "notes": [],
+     "hot": [],
+     "pdf": null
+    },
+    {
+     "n": 16,
+     "title": "Chronic Constipation",
+     "notes": [],
+     "hot": [],
+     "pdf": null
+    },
+    {
+     "n": 17,
+     "title": "Inflammatory Bowel Disease",
+     "notes": [],
+     "hot": [],
+     "pdf": null
+    }
+   ]
+  },
+  {
+   "id": "cardio",
+   "code": "CARDIO",
+   "name": "Cardiology",
+   "lectures": [
+    {
+     "n": 18,
+     "title": "Normal ECG",
+     "notes": [],
+     "hot": [],
+     "pdf": null
+    },
+    {
+     "n": 19,
+     "title": "Valvular Heart Diseases",
+     "notes": [],
+     "hot": [],
+     "pdf": null
+    },
+    {
+     "n": 20,
+     "title": "Ischemic Heart Disease",
+     "notes": [],
+     "hot": [],
+     "pdf": null
+    },
+    {
+     "n": 21,
+     "title": "Pericardial Diseases",
+     "notes": [],
+     "hot": [],
+     "pdf": null
+    },
+    {
+     "n": 22,
+     "title": "Heart Failure + Myocarditis",
+     "notes": [],
+     "hot": [],
+     "pdf": null
+    },
+    {
+     "n": 23,
+     "title": "Rheumatic Fever + Infective Endocarditis",
+     "notes": [],
+     "hot": [],
+     "pdf": null
+    },
+    {
+     "n": 24,
+     "title": "Cardiomyopathy",
+     "notes": [],
+     "hot": [],
+     "pdf": null
+    },
+    {
+     "n": 25,
+     "title": "Tachycardia",
+     "notes": [],
+     "hot": [],
+     "pdf": null
+    },
+    {
+     "n": 26,
+     "title": "Bradycardia",
+     "notes": [],
+     "hot": [],
+     "pdf": null
+    },
+    {
+     "n": 27,
+     "title": "Abnormal ECG",
+     "notes": [],
+     "hot": [],
+     "pdf": null
+    },
+    {
+     "n": 28,
+     "title": "Aortic Dissection",
+     "notes": [],
+     "hot": [],
+     "pdf": null
+    },
+    {
+     "n": 29,
+     "title": "Hypertension",
+     "notes": [],
+     "hot": [],
+     "pdf": null
+    }
+   ]
+  }
+ ]
+}

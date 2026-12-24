@@ -1,19 +1,17 @@
-/* MCQ GIT service worker — bump VERSION on every release */
-const VERSION = 'mcq-v4';
+/* Exam hub service worker — bump VERSION on every release */
+const VERSION = 'exam-v1';
 const CACHE = VERSION;
 
-/* Everything listed here is downloaded once and then served from the cache,
-   so it keeps working with no network. Add new quiz pages here. */
 const ASSETS = [
   './',
   './index.html',
-  './gerd',
-  './git1',
-  './git2',
-  './git3',
-  './git4',
-  './git5',
+  './style.css',
+  './app.js',
   './manifest.webmanifest',
+  './branches.json',
+  './questions-hep.json',
+  './questions-git.json',
+  './questions-cardio.json',
   './icon-192.png',
   './icon-512.png'
 ];
@@ -25,24 +23,22 @@ function markCached(res) {
     const headers = new Headers(res.headers);
     headers.set('X-MCQ-Cache', CACHE);
     return new Response(res.body, { status: res.status, statusText: res.statusText, headers });
-  } catch (e) {
-    return res;
-  }
+  } catch (e) { return res; }
 }
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.open(CACHE)
-      .then((cache) => cache.addAll(ASSETS))
-      .then(() => self.skipWaiting())
+    caches.open(CACHE).then(async (cache) => {
+      // One missing file must never break the offline copy.
+      await Promise.all(ASSETS.map((a) => cache.add(a).catch(() => {})));
+      await self.skipWaiting();
+    })
   );
 });
 
 self.addEventListener('activate', (event) => {
   event.waitUntil(
-    caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
-      .then(() => self.clients.claim())
+    caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())
   );
 });
 
@@ -52,15 +48,22 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
-  // Pre-cached study pages: cache first, so they open with no network.
-  if (PRECACHED.has(url.pathname)) {
+  // Data files: network first so a content update lands, cache as the offline fallback.
+  if (/\.json$/.test(url.pathname) && url.pathname !== '/manifest.webmanifest') {
     event.respondWith(
-      caches.match(req, { ignoreSearch: true }).then((hit) => hit ? markCached(hit) : fetch(req))
+      fetch(req).then((res) => {
+        if (res && res.status === 200) { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(req, copy)).catch(() => {}); }
+        return res;
+      }).catch(() => caches.match(req, { ignoreSearch: true }))
     );
     return;
   }
 
-  // Anything else (future pages): network first, cache as a fallback.
+  if (PRECACHED.has(url.pathname)) {
+    event.respondWith(caches.match(req, { ignoreSearch: true }).then((hit) => hit ? markCached(hit) : fetch(req)));
+    return;
+  }
+
   event.respondWith(
     fetch(req).then((res) => {
       if (res && res.status === 200 && res.type === 'basic') {

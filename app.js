@@ -1,0 +1,407 @@
+/* Exam hub — Internal Medicine. Structure: branches.json. Questions: questions-<branch>.json */
+(function () {
+  'use strict';
+
+  var app = document.getElementById('app');
+  var root = document.documentElement;
+  var TKEY = 'mcq-theme', SKEY = 'eh-source', CKEY = 'eh-count';
+
+  /* ---------- theme (same key as the rest of the site) ---------- */
+  function theme(t) {
+    root.setAttribute('data-theme', t);
+    var b = document.getElementById('themeBtn');
+    if (b) {
+      b.textContent = t === 'dark' ? 'Light' : 'Dark';
+      b.setAttribute('aria-label', t === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
+    }
+  }
+  function stored(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function store(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  var mq = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)');
+  theme(stored(TKEY) || (mq && mq.matches ? 'dark' : 'light'));
+  if (mq && mq.addEventListener) mq.addEventListener('change', function (e) { if (!stored(TKEY)) theme(e.matches ? 'dark' : 'light'); });
+  function toggleTheme() { var n = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark'; theme(n); store(TKEY, n); }
+
+  /* ---------- helpers ---------- */
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  var LET = 'ABCDE';
+  function shuffle(a) {
+    for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; }
+    return a;
+  }
+  function norm(s) {
+    return String(s || '').toLowerCase()
+      .replace(/[+&]/g, ' and ')
+      .replace(/[^a-z0-9 ]+/g, ' ')
+      .replace(/\b(lecture|lec|the|of|and|in|to|approach)\b/g, ' ')
+      .replace(/\s+/g, ' ').trim();
+  }
+  function words(s) { return norm(s).split(' ').filter(function (w) { return w.length > 2; }); }
+
+  /* ---------- data ---------- */
+  var DATA = null, ALL = [], LEC = {}, BYN = {};
+  var S = { source: stored(SKEY) || 'all', count: stored(CKEY) || '20' };
+  var Q = null; /* active quiz */
+
+  function dot(q) {
+    var cls = q.source === 'doctor' ? 'doc' : 'gen';
+    var lab = q.source === 'doctor' ? 'From the doctors\u2019 files' : 'Generated question';
+    return '<span class="dot ' + cls + '" title="' + lab + '" aria-label="' + lab + '"></span>';
+  }
+
+  function matchLecture(branch, name) {
+    var n = parseInt(String(name || '').match(/^\s*(\d{1,2})\b/), 10);
+    if (n) { var byNum = branch.lectures.filter(function (l) { return l.n === n; })[0]; if (byNum) return byNum; }
+    var w = words(name);
+    var best = null, bestScore = 0;
+    branch.lectures.forEach(function (l) {
+      var lw = words(l.title), hit = 0;
+      w.forEach(function (x) { if (lw.indexOf(x) >= 0) hit++; });
+      var score = w.length ? hit / Math.max(w.length, lw.length) : 0;
+      if (score > bestScore) { bestScore = score; best = l; }
+    });
+    return bestScore >= 0.34 ? best : null;
+  }
+
+  function load() {
+    return fetch('branches.json', { cache: 'no-cache' })
+      .then(function (r) { if (!r.ok) throw new Error('branches'); return r.json(); })
+      .then(function (d) {
+        DATA = d;
+        return Promise.all(DATA.branches.map(function (b) {
+          return fetch('questions-' + b.id + '.json', { cache: 'no-cache' })
+            .then(function (r) { return r.ok ? r.json() : []; })
+            .catch(function () { return []; });
+        }));
+      })
+      .then(function (sets) {
+        DATA.branches.forEach(function (b, i) {
+          b.lectures.forEach(function (l) { l.branch = b.id; LEC[l.n] = l; BYN[l.n] = b; });
+          b.questions = (sets[i] || []).map(function (q) {
+            var lec = matchLecture(b, q.lecture);
+            var out = {
+              branch: b.id,
+              lec: lec ? lec.n : null,
+              lecture: q.lecture || '',
+              q: q.q || '',
+              options: q.options || q.o || [],
+              answer: typeof q.answer === 'number' ? q.answer : q.a,
+              reason: q.reason || q.e || '',
+              source: (q.source || 'generated').toLowerCase(),
+              file: q.file || ''
+            };
+            return (out.q && out.options.length >= 2 && out.answer >= 0) ? out : null;
+          }).filter(Boolean);
+        });
+        ALL = [];
+        DATA.branches.forEach(function (b) { ALL = ALL.concat(b.questions); });
+      });
+  }
+
+  /* ---------- shared bits ---------- */
+  function topbar() {
+    return '<div class="top"><span class="brand">Internal Medicine \u00b7 Midround</span>' +
+      '<button class="tt" id="themeBtn" type="button">Dark</button></div>';
+  }
+  function bindTop() {
+    var b = document.getElementById('themeBtn');
+    if (b) { b.addEventListener('click', toggleTheme); theme(root.getAttribute('data-theme') || 'light'); }
+  }
+  function totalQ() { return ALL.length; }
+  function lectureQ(n) { return ALL.filter(function (q) { return String(q.lec) === String(n); }); }
+  function branchQ(id) { return ALL.filter(function (q) { return q.branch === id; }); }
+
+  /* ---------- hub ---------- */
+  function renderHub() {
+    var docN = ALL.filter(function (q) { return q.source === 'doctor'; }).length;
+    var html = topbar();
+    html += '<section class="intro"><h1>Exam hub</h1>' +
+      '<p class="lede">All 29 lectures with the points the doctors flagged, and every question in one place. Once the page has loaded it works offline.</p>' +
+      '<div class="facts">' + DATA.branches.map(function (b) {
+        return '<span><b>' + b.lectures.length + '</b> ' + esc(b.name) + '</span>';
+      }).join('') + '<span><b>' + totalQ() + '</b> questions</span></div></section>';
+
+    html += '<section class="start">' +
+      '<div class="start-row">' +
+      '<button class="primary" id="startMixed">Start a mixed quiz</button>' +
+      '<button class="ghost" id="startRandom">Random 10</button>' +
+      '</div>' +
+      '<div class="setting"><span class="lab">Questions</span><div class="seg" id="segSource">' +
+      segBtn('all', 'All', S.source) + segBtn('doctor', 'Doctors\u2019 files only', S.source) +
+      '</div></div>' +
+      '<div class="setting"><span class="lab">Length</span><div class="seg" id="segCount">' +
+      segBtn('10', '10', S.count) + segBtn('20', '20', S.count) + segBtn('all', 'All', S.count) +
+      '</div></div>' +
+      '<div class="legend"><span><i class="dot doc"></i>from the doctors\u2019 files</span><span><i class="dot gen"></i>generated</span>' + (docN ? '<span>' + docN + ' doctor questions</span>' : '') + '</div>' +
+      '</section>';
+
+    html += '<div class="search"><input id="find" type="search" placeholder="Find a lecture" autocomplete="off" enterkeyhint="search"></div>';
+
+    DATA.branches.forEach(function (b) {
+      html += '<section class="branch" data-branch="' + b.id + '">' +
+        '<div class="branch-head"><span class="code ' + b.id + '">' + esc(b.code) + '</span>' +
+        '<h2>' + esc(b.name) + '</h2><span class="meta">' + b.lectures.length + ' lectures \u00b7 ' + b.questions.length + ' Q</span>' +
+        '<a class="mini" href="#/quiz/branch/' + b.id + '">Quiz branch</a></div><ol class="lectures">';
+      b.lectures.forEach(function (l) {
+        var n = lectureQ(l.n).length;
+        html += '<li data-row><a href="#/l/' + l.n + '"><span class="n">' + l.n + '</span>' +
+          '<span class="lt">' + esc(l.title) + '</span>' +
+          '<span class="lm">' + (n ? '<span class="q">' + n + '</span> Q' : '<span class="soon">soon</span>') + '</span>' +
+          '<span class="chev">\u203a</span></a></li>';
+      });
+      html += '</ol></section>';
+    });
+    html += '<footer class="foot"><span>Answers are checked against the lecture packs.</span><span>' + (DATA.updated ? 'Updated ' + esc(DATA.updated) : '') + '</span></footer>';
+
+    app.innerHTML = html;
+    bindTop();
+
+    document.getElementById('startMixed').addEventListener('click', function () { go('#/quiz/all/all'); });
+    document.getElementById('startRandom').addEventListener('click', function () { S.count = '10'; store(CKEY, '10'); go('#/quiz/all/all'); });
+    segBind('segSource', function (v) { S.source = v; store(SKEY, v); });
+    segBind('segCount', function (v) { S.count = v; store(CKEY, v); });
+
+    var find = document.getElementById('find');
+    find.addEventListener('input', function () {
+      var t = norm(find.value);
+      Array.prototype.forEach.call(app.querySelectorAll('.branch'), function (sec) {
+        var any = false;
+        Array.prototype.forEach.call(sec.querySelectorAll('[data-row]'), function (row) {
+          var hit = !t || norm(row.textContent).indexOf(t) >= 0;
+          row.style.display = hit ? '' : 'none';
+          if (hit) any = true;
+        });
+        sec.style.display = any ? '' : 'none';
+      });
+    });
+  }
+
+  function segBtn(v, label, cur) {
+    return '<button type="button" data-v="' + v + '" aria-pressed="' + (String(cur) === String(v)) + '">' + label + '</button>';
+  }
+  function segBind(id, cb) {
+    var box = document.getElementById(id);
+    if (!box) return;
+    box.addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return;
+      Array.prototype.forEach.call(box.querySelectorAll('button'), function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+      cb(b.getAttribute('data-v'));
+    });
+  }
+
+  /* ---------- branch ---------- */
+  function renderBranch(id) {
+    var b = DATA.branches.filter(function (x) { return x.id === id; })[0];
+    if (!b) return renderHub();
+    var html = topbar() + '<a class="back" href="#/">\u2190 All branches</a>' +
+      '<div class="crumb">' + esc(b.code) + '</div><h1 class="lecture-h">' + esc(b.name) + '</h1>' +
+      '<div class="actions"><a class="primary" href="#/quiz/branch/' + b.id + '">Quiz this branch</a>' +
+      '<a class="ghost" href="#/quiz/all/all">Mixed with the others</a></div><section class="branch"><ol class="lectures">';
+    b.lectures.forEach(function (l) {
+      var n = lectureQ(l.n).length;
+      html += '<li><a href="#/l/' + l.n + '"><span class="n">' + l.n + '</span><span class="lt">' + esc(l.title) + '</span>' +
+        '<span class="lm">' + (n ? '<span class="q">' + n + '</span> Q' : '<span class="soon">soon</span>') + '</span><span class="chev">\u203a</span></a></li>';
+    });
+    html += '</ol></section>';
+    app.innerHTML = html; bindTop();
+  }
+
+  /* ---------- lecture ---------- */
+  function renderLecture(n) {
+    var l = LEC[n];
+    if (!l) return renderHub();
+    var b = BYN[n];
+    var qs = lectureQ(l.n);
+    var idx = b.lectures.indexOf(l);
+    var prev = b.lectures[idx - 1], next = b.lectures[idx + 1];
+
+    var html = topbar() + '<a class="back" href="#/b/' + b.id + '">\u2190 ' + esc(b.name) + '</a>' +
+      '<div class="crumb">' + esc(b.code) + ' \u00b7 lecture ' + l.n + '</div>' +
+      '<h1 class="lecture-h">' + esc(l.title) + '</h1>' +
+      '<div class="actions">' +
+      (qs.length ? '<a class="primary" href="#/quiz/lecture/' + l.n + '">Quiz this lecture \u00b7 ' + qs.length + ' Q</a>' : '') +
+      '<a class="ghost" href="#/quiz/branch/' + b.id + '">Mixed from ' + esc(b.name) + '</a></div>';
+
+    if (l.hot && l.hot.length) {
+      html += '<section class="block"><h2>Hot points</h2><ul class="hot">' +
+        l.hot.map(function (h) { return '<li>' + esc(h) + '</li>'; }).join('') + '</ul></section>';
+    }
+    if (l.notes && l.notes.length) {
+      html += '<section class="block"><h2>Notes</h2><div class="notes">' + l.notes.map(block).join('') + '</div></section>';
+    } else {
+      html += '<section class="block"><h2>Notes</h2><div class="pending">Notes for this lecture are still being written. The quiz is ready.</div></section>';
+    }
+    if (l.pdf) html += '<section class="block"><a class="pdflink" href="' + esc(l.pdf) + '" target="_blank" rel="noopener">Open the lecture PDF</a></section>';
+
+    html += '<nav class="pager">' +
+      (prev ? '<a href="#/l/' + prev.n + '">\u2190 Previous<b>' + esc(prev.title) + '</b></a>' : '<span></span>') +
+      (next ? '<a href="#/l/' + next.n + '" style="text-align:right">Next \u2192<b>' + esc(next.title) + '</b></a>' : '<span></span>') +
+      '</nav>';
+    app.innerHTML = html; bindTop();
+  }
+  function block(x) {
+    if (typeof x === 'string') return '<p>' + esc(x) + '</p>';
+    if (x.h) return '<h3>' + esc(x.h) + '</h3>';
+    if (x.list) return '<ul>' + x.list.map(function (i) { return '<li>' + esc(i) + '</li>'; }).join('') + '</ul>';
+    return '';
+  }
+
+  /* ---------- quiz ---------- */
+  function labelFor(mode, id) {
+    if (mode === 'lecture') { var l = LEC[id]; return l ? 'Lecture ' + l.n + ' \u00b7 ' + l.title : 'Lecture'; }
+    if (mode === 'branch') { var b = DATA.branches.filter(function (x) { return x.id === id; })[0]; return b ? b.name : 'Branch'; }
+    return 'All branches';
+  }
+  function buildPool(mode, id, onlyWrong) {
+    var pool;
+    if (mode === 'lecture') pool = lectureQ(id).slice();
+    else if (mode === 'branch') pool = branchQ(id).slice();
+    else pool = ALL.slice();
+    if (onlyWrong) pool = onlyWrong.slice();
+    else {
+      if (S.source === 'doctor') pool = pool.filter(function (q) { return q.source === 'doctor'; });
+      shuffle(pool);
+      if (S.count !== 'all') pool = pool.slice(0, parseInt(S.count, 10) || 10);
+    }
+    return pool;
+  }
+  function startQuiz(mode, id, onlyWrong) {
+    var pool = buildPool(mode, id, onlyWrong);
+    if (!pool.length) {
+      app.innerHTML = topbar() + '<a class="back" href="#/">\u2190 Home</a><h1 class="lecture-h">' + esc(labelFor(mode, id)) + '</h1>' +
+        '<div class="pending">No questions in this set yet' + (S.source === 'doctor' ? ' with the doctors\u2019-files filter' : '') + '. The packs are still being written.</div>';
+      bindTop();
+      return;
+    }
+    Q = { mode: mode, id: id, pool: pool, i: 0, answers: new Array(pool.length).fill(null), label: labelFor(mode, id) };
+    renderQuestion();
+  }
+  function score() { return Q.answers.filter(function (a, k) { return a === Q.pool[k].answer; }).length; }
+
+  function renderQuestion() {
+    var q = Q.pool[Q.i], answered = Q.answers[Q.i] !== null;
+    var html = '<div class="qbar"><button class="icon" id="quit" aria-label="Leave the quiz">\u2715</button>' +
+      '<div class="qbar-mid"><div class="qbar-label">' + esc(Q.label) + '</div>' +
+      '<div class="qbar-sub">Question ' + (Q.i + 1) + ' of ' + Q.pool.length + '</div></div>' +
+      '<div class="qbar-score"><b>' + score() + '</b><span>correct</span></div></div>' +
+      '<div class="progress"><i style="width:' + (Q.i / Q.pool.length * 100) + '%"></i></div>' +
+      '<article class="qcard"><div class="qhead"><span class="qnum">Q' + (Q.i + 1) + '</span>' + dot(q) + '</div>' +
+      '<p class="stem">' + esc(q.q) + '</p><div class="opts" id="opts">' +
+      q.options.map(function (o, k) {
+        return '<button class="opt" type="button" data-k="' + k + '"><span class="k">' + LET[k] + '</span><span class="t">' + esc(o) + '</span></button>';
+      }).join('') + '</div><div class="exp" id="exp" hidden></div>' +
+      '<button class="primary next" id="next" hidden>' + (Q.i + 1 < Q.pool.length ? 'Next question' : 'See result') + '</button></article>';
+
+    app.innerHTML = html;
+    document.getElementById('quit').addEventListener('click', function () { go('#/'); });
+    Array.prototype.forEach.call(document.querySelectorAll('#opts .opt'), function (btn) {
+      btn.addEventListener('click', function () { pick(parseInt(btn.getAttribute('data-k'), 10)); });
+    });
+    document.getElementById('next').addEventListener('click', function () {
+      if (Q.i + 1 < Q.pool.length) { Q.i++; renderQuestion(); window.scrollTo(0, 0); }
+      else renderResult();
+    });
+    if (answered) reveal(q, Q.answers[Q.i], true);
+  }
+
+  function pick(k) {
+    var q = Q.pool[Q.i];
+    if (Q.answers[Q.i] !== null) return;
+    Q.answers[Q.i] = k;
+    reveal(q, k, false);
+    var sc = document.querySelector('.qbar-score b'); if (sc) sc.textContent = score();
+  }
+
+  function reveal(q, picked, replay) {
+    Array.prototype.forEach.call(document.querySelectorAll('#opts .opt'), function (b) {
+      var k = parseInt(b.getAttribute('data-k'), 10);
+      b.disabled = true;
+      if (k === q.answer) b.classList.add('ok');
+      else if (k === picked) b.classList.add('bad');
+    });
+    var ok = picked === q.answer;
+    var exp = document.getElementById('exp');
+    exp.hidden = false;
+    exp.innerHTML = '<b>' + (ok ? 'Correct' : 'Answer: ' + LET[q.answer]) + '</b>' + esc(q.reason) +
+      (q.file ? '<div class="src">Source file: ' + esc(q.file) + '</div>' : '');
+    document.getElementById('next').hidden = false;
+    if (replay) document.getElementById('next').hidden = false;
+  }
+
+  function renderResult() {
+    var total = Q.pool.length, right = score(), pct = Math.round(right * 100 / total);
+    var missed = [];
+    Q.pool.forEach(function (q, k) { if (Q.answers[k] !== q.answer) missed.push(k + 1); });
+    var html = topbar() + '<div class="result"><div class="pct">' + pct + '%</div>' +
+      '<p class="rline">' + right + ' of ' + total + ' correct</p>' +
+      '<div class="rbtns"><button class="primary" id="review">Review answers</button>' +
+      '<button class="ghost" id="retry">Retry</button>' +
+      (missed.length ? '<button class="ghost" id="retryWrong">Retry the ' + missed.length + ' missed</button>' : '') +
+      '<a class="ghost" href="#/">Home</a></div>';
+    if (missed.length) {
+      html += '<div class="missed"><h2>Missed</h2><ol>' + missed.map(function (n) {
+        var t = Q.pool[n - 1].q;
+        return '<li><b>Q' + n + '</b> ' + esc(t.length > 120 ? t.slice(0, 120) + '\u2026' : t) + '</li>';
+      }).join('') + '</ol></div>';
+    }
+    html += '</div>';
+    app.innerHTML = html; bindTop();
+    document.getElementById('review').addEventListener('click', function () { go('#/review'); });
+    document.getElementById('retry').addEventListener('click', function () { startQuiz(Q.mode, Q.id); });
+    var rw = document.getElementById('retryWrong');
+    if (rw) rw.addEventListener('click', function () {
+      var wrong = Q.pool.filter(function (q, k) { return Q.answers[k] !== q.answer; });
+      Q = { mode: Q.mode, id: Q.id, pool: shuffle(wrong), i: 0, answers: new Array(wrong.length).fill(null), label: Q.label };
+      renderQuestion();
+    });
+  }
+
+  /* ---------- review ---------- */
+  function renderReview() {
+    if (!Q) return go('#/');
+    var html = topbar() + '<a class="back" href="#/">\u2190 Home</a><h1 class="lecture-h">Review</h1>' +
+      '<p class="rline" style="margin:0 0 10px">' + esc(Q.label) + ' \u00b7 ' + score() + ' of ' + Q.pool.length + ' correct</p>' +
+      '<div class="legend" style="margin:0 0 18px"><span><i class="dot doc"></i>from the doctors\u2019 files</span><span><i class="dot gen"></i>generated</span></div>';
+    Q.pool.forEach(function (q, k) {
+      var a = Q.answers[k], ok = a === q.answer;
+      html += '<div class="rev"><div class="rev-head"><span class="qnum">Q' + (k + 1) + '</span>' + dot(q) + '</div>' +
+        '<p class="stem">' + esc(q.q) + '</p>' +
+        '<div class="ans ' + (ok ? 'right' : 'wrong') + '">Your answer: <span>' + (a == null ? '\u2014' : LET[a] + '. ' + esc(q.options[a])) + '</span></div>' +
+        (ok ? '' : '<div class="ans right">Correct: <span>' + LET[q.answer] + '. ' + esc(q.options[q.answer]) + '</span></div>') +
+        '<div class="why">' + esc(q.reason) + '</div>' +
+        (q.file ? '<div class="src">Source file: ' + esc(q.file) + '</div>' : '') + '</div>';
+    });
+    app.innerHTML = html; bindTop();
+  }
+
+  /* ---------- routing ---------- */
+  function go(h) { if (location.hash === h) route(); else location.hash = h; }
+  function route() {
+    if (!DATA) return;
+    var parts = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
+    window.scrollTo(0, 0);
+    if (parts[0] === 'l') return renderLecture(parts[1]);
+    if (parts[0] === 'b') return renderBranch(parts[1]);
+    if (parts[0] === 'quiz') return startQuiz(parts[1] || 'all', parts[2] || 'all');
+    if (parts[0] === 'review') return renderReview();
+    return renderHub();
+  }
+
+  /* ---------- boot ---------- */
+  app.innerHTML = '<div class="empty">Loading the question bank\u2026</div>';
+  load().then(function () {
+    window.addEventListener('hashchange', route);
+    route();
+  }).catch(function () {
+    app.innerHTML = topbar() + '<div class="pending">Could not load the study data. Check the connection and reload.</div>';
+    bindTop();
+  });
+
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
+  }
+})();
