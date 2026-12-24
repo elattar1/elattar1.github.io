@@ -73,9 +73,12 @@
       .then(function (d) {
         DATA = d;
         return Promise.all(DATA.branches.map(function (b) {
-          return fetch('questions-' + b.id + '.json', { cache: 'no-cache' })
-            .then(function (r) { return r.ok ? r.json() : []; })
-            .catch(function () { return []; });
+          var files = b.files && b.files.length ? b.files : ['questions-' + b.id + '.json'];
+          return Promise.all(files.map(function (f) {
+            return fetch(f, { cache: 'no-cache' })
+              .then(function (r) { return r.ok ? r.json() : []; })
+              .catch(function () { return []; });
+          })).then(function (parts) { return parts.reduce(function (a, p) { return a.concat(p); }, []); });
         }));
       })
       .then(function (sets) {
@@ -233,7 +236,7 @@
     if (l.notes && l.notes.length) {
       html += '<section class="block"><h2>Notes</h2><div class="notes">' + l.notes.map(block).join('') + '</div></section>';
     } else {
-      html += '<section class="block"><h2>Notes</h2><div class="pending">Notes for this lecture are still being written. The quiz is ready.</div></section>';
+      html += '<section class="block"><h2>Notes</h2><div class="pending">' + (l.pdf ? 'The full notes are in the PDF below. A short in-page version is being written.' : 'Notes for this lecture are still being written. The quiz is ready.') + '</div></section>';
     }
     if (l.pdf) html += '<section class="block"><a class="pdflink" href="' + esc(l.pdf) + '" target="_blank" rel="noopener">Open the lecture PDF</a></section>';
 
