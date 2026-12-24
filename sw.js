@@ -1,5 +1,5 @@
 /* Exam hub service worker — bump VERSION on every release */
-const VERSION = 'exam-v1';
+const VERSION = 'exam-v2';
 const CACHE = VERSION;
 
 const ASSETS = [
@@ -11,6 +11,7 @@ const ASSETS = [
   './branches.json',
   './questions-hep.json',
   './questions-git.json',
+  './questions-git-2.json',
   './questions-cardio.json',
   './icon-192.png',
   './icon-512.png'
