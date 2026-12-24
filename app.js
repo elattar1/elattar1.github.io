@@ -105,6 +105,47 @@
       });
   }
 
+
+  /* ---------- tiny markdown renderer for the lecture notes ---------- */
+  function mdToHtml(md) {
+    var lines = String(md || '').replace(/\r/g, '').split('\n');
+    var out = [], i = 0;
+    function inline(x) {
+      return esc(x).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/`(.+?)`/g, '<code>$1</code>');
+    }
+    while (i < lines.length) {
+      var line = lines[i];
+      if (/^\s*$/.test(line)) { i++; continue; }
+      if (/^###\s+/.test(line)) { out.push('<h3>' + inline(line.replace(/^###\s+/, '')) + '</h3>'); i++; continue; }
+      if (/^\s*\|/.test(line)) {
+        var rows = [];
+        while (i < lines.length && /^\s*\|/.test(lines[i])) { rows.push(lines[i].trim()); i++; }
+        var cells = rows.map(function (r) { return r.replace(/^\|/, '').replace(/\|$/, '').split('|').map(function (c) { return c.trim(); }); });
+        var head = cells[0] || [];
+        var body = cells.slice(1).filter(function (r) { return !/^[-: ]*$/.test(r.join('')); });
+        out.push('<div class="tbl"><table><thead><tr>' + head.map(function (c) { return '<th>' + inline(c) + '</th>'; }).join('') +
+          '</tr></thead><tbody>' + body.map(function (r) { return '<tr>' + r.map(function (c) { return '<td>' + inline(c) + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div>');
+        continue;
+      }
+      if (/^\s*[-*]\s+/.test(line)) {
+        var items = [];
+        while (i < lines.length && /^\s*[-*]\s+/.test(lines[i])) { items.push(lines[i].replace(/^\s*[-*]\s+/, '')); i++; }
+        out.push('<ul>' + items.map(function (t) { return '<li>' + inline(t) + '</li>'; }).join('') + '</ul>');
+        continue;
+      }
+      if (/^\s*\d+[.)]\s+/.test(line)) {
+        var oitems = [];
+        while (i < lines.length && /^\s*\d+[.)]\s+/.test(lines[i])) { oitems.push(lines[i].replace(/^\s*\d+[.)]\s+/, '')); i++; }
+        out.push('<ol>' + oitems.map(function (t) { return '<li>' + inline(t) + '</li>'; }).join('') + '</ol>');
+        continue;
+      }
+      var para = [];
+      while (i < lines.length && !/^\s*$/.test(lines[i]) && !/^\s*(#|\||[-*]\s|\d+[.)]\s)/.test(lines[i])) { para.push(lines[i]); i++; }
+      out.push('<p>' + inline(para.join(' ')) + '</p>');
+    }
+    return out.join('');
+  }
+
   /* ---------- shared bits ---------- */
   function topbar() {
     return '<div class="top"><span class="brand">Internal Medicine \u00b7 Midround</span>' +
@@ -233,7 +274,9 @@
       html += '<section class="block"><h2>Hot points</h2><ul class="hot">' +
         l.hot.map(function (h) { return '<li>' + esc(h) + '</li>'; }).join('') + '</ul></section>';
     }
-    if (l.notes && l.notes.length) {
+    if (l.notesMd) {
+      html += '<section class="block"><h2>Notes</h2><div class="notes">' + mdToHtml(l.notesMd) + '</div></section>';
+    } else if (l.notes && l.notes.length) {
       html += '<section class="block"><h2>Notes</h2><div class="notes">' + l.notes.map(block).join('') + '</div></section>';
     } else {
       html += '<section class="block"><h2>Notes</h2><div class="pending">' + (l.pdf ? 'The full notes are in the PDF below. A short in-page version is being written.' : 'Notes for this lecture are still being written. The quiz is ready.') + '</div></section>';
