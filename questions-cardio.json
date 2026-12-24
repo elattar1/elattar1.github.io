@@ -1,1 +1,662 @@
-[]
+[
+ {
+  "lecture": "18 Normal ECG",
+  "q": "A 24-year-old man has a routine ECG. R-R interval is 3 large squares, every P is followed by a QRS, P is upright in II and inverted in aVR, PR 160 ms, QRS 80 ms. What is the interpretation?",
+  "options": [
+   "Sinus tachycardia 100/min",
+   "Sinus rhythm 60/min with 1st-degree AV block",
+   "Sinus tachycardia 100/min with normal intervals",
+   "Atrial flutter with 3:1 block",
+   "Junctional tachycardia"
+  ],
+  "answer": 2,
+  "reason": "300/3 = 100 bpm, sinus criteria met, PR 120-200 ms and QRS <120 ms are normal.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "18 Normal ECG",
+  "q": "A 30-year-old obese woman has an ECG with QRS complexes < 5 mm in all limb leads and normal calibration. Which is the LEAST likely cause?",
+  "options": [
+   "Obesity",
+   "COPD with emphysema",
+   "Pericardial effusion",
+   "Left ventricular hypertrophy",
+   "Hypothyroidism"
+  ],
+  "answer": 3,
+  "reason": "LVH increases voltage; low limb-lead voltage is caused by obesity, COPD, effusion, hypothyroidism and infiltration.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "18 Normal ECG",
+  "q": "Which statement about the PR interval is correct?",
+  "options": [
+   "It is measured from the start of P to the end of QRS",
+   "Normal range is 120-200 ms (3-5 small squares)",
+   "It represents ventricular repolarization",
+   "It is prolonged in WPW syndrome",
+   "It shortens with high vagal tone"
+  ],
+  "answer": 1,
+  "reason": "PR runs from the start of P to the start of QRS; 120-200 ms; it is short in WPW and long with vagal tone/drugs.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "18 Normal ECG",
+  "q": "A 65-year-old man has an ECG with QT of 16 small squares and R-R of 5 large squares. What is the QTc and its significance?",
+  "options": [
+   "400 ms - normal",
+   "480 ms - borderline",
+   "640 ms - high risk of torsades de pointes",
+   "640 ms but harmless because the rate is normal",
+   "320 ms - short QT syndrome"
+  ],
+  "answer": 2,
+  "reason": "QT = 16x40 = 640 ms, RR = 1 s, QTc = 640/1 = 640 ms; >500 ms carries high torsades risk.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "18 Normal ECG",
+  "q": "An ECG shows lead I negative and aVF positive. What is the axis?",
+  "options": [
+   "Normal axis",
+   "Left axis deviation",
+   "Right axis deviation",
+   "Extreme axis",
+   "Indeterminate, needs lead II"
+  ],
+  "answer": 2,
+  "reason": "I negative with aVF positive is the classic quick rule for right axis deviation.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "18 Normal ECG",
+  "q": "Which condition characteristically produces a left axis deviation?",
+  "options": [
+   "Secundum ASD",
+   "Left posterior fascicular block",
+   "Left anterior fascicular block",
+   "Acute pulmonary embolism",
+   "Dextrocardia"
+  ],
+  "answer": 2,
+  "reason": "Left anterior fascicular block is the commonest cause of LAD; the other options cause RAD.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "18 Normal ECG",
+  "q": "A 22-year-old athlete has a tall R wave in V1. Which is NOT a recognised cause?",
+  "options": [
+   "Right ventricular hypertrophy",
+   "Right bundle branch block",
+   "Posterior myocardial infarction",
+   "Left ventricular hypertrophy",
+   "Wrong lead placement"
+  ],
+  "answer": 3,
+  "reason": "Tall R in V1 comes from RVH, RBBB, posterior MI, WPW, children or misplacement; LVH gives deep S in V1.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "18 Normal ECG",
+  "q": "Which finding is normal on a 12-lead ECG?",
+  "options": [
+   "P wave duration 160 ms",
+   "QRS duration 140 ms",
+   "S in V1 + R in V5 = 28 mm",
+   "QTc 520 ms",
+   "Negative T wave in V5-V6"
+  ],
+  "answer": 2,
+  "reason": "S(V1)+R(V5/V6) <35 mm is normal; the rest are abnormal values.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "18 Normal ECG",
+  "q": "A 70-year-old woman with AF has a rhythm strip; you count 9 QRS complexes in 30 large squares. What is the ventricular rate?",
+  "options": [
+   "45/min",
+   "60/min",
+   "90/min",
+   "120/min",
+   "180/min"
+  ],
+  "answer": 2,
+  "reason": "Irregular rhythm: QRS in 6 seconds x 10 = 9 x 10 = 90/min.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "18 Normal ECG",
+  "q": "On a standard ECG, one small square on the horizontal axis equals:",
+  "options": [
+   "0.02 s",
+   "0.04 s",
+   "0.1 s",
+   "0.2 s",
+   "0.4 s"
+  ],
+  "answer": 1,
+  "reason": "At 25 mm/s each small square is 0.04 s and each large square 0.2 s.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "19 Valvular",
+  "q": "A 32-year-old woman has exertional dyspnoea, malar flush, irregular pulse, tapping apex, loud S1 with an opening snap and a mid-diastolic rumble at the apex. Which finding would NOT fit?",
+  "options": [
+   "Mid-diastolic rumbling murmur",
+   "Loud S1",
+   "Opening snap",
+   "Pansystolic murmur radiating to the axilla",
+   "Loud P2"
+  ],
+  "answer": 3,
+  "reason": "A pansystolic murmur to the axilla is mitral regurgitation, not mitral stenosis.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "19 Valvular",
+  "q": "The same patient has mitral valve area 1.2 cm2, pliable non-calcified leaflets, no MR and no LA thrombus, with atrial fibrillation. Best plan?",
+  "options": [
+   "Mitral valve replacement and warfarin",
+   "Balloon mitral commissurotomy and warfarin",
+   "Balloon mitral commissurotomy and apixaban",
+   "Transcatheter edge-to-edge repair",
+   "Rate control alone and review in one year"
+  ],
+  "answer": 1,
+  "reason": "Pliable valve without MR or thrombus suits balloon commissurotomy; AF in MS requires a VKA, never a DOAC.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "19 Valvular",
+  "q": "A 58-year-old man is breathless on exertion. Echo shows flail posterior leaflet with severe MR, LVEF 60% and early LV dilatation; he is low surgical risk. Best treatment?",
+  "options": [
+   "Beta blockers",
+   "Diuretics and review in one year",
+   "Surgical mitral valve repair",
+   "Mechanical circulatory support",
+   "Mechanical mitral valve replacement"
+  ],
+  "answer": 2,
+  "reason": "Severe primary MR with symptoms and early LV dilatation: repair is superior to replacement.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "19 Valvular",
+  "q": "A 78-year-old man blacked out while walking uphill. Slow-rising small-volume pulse, ejection systolic murmur to the carotids, soft S2. Echo: area 0.7 cm2, mean gradient 48 mmHg. Best treatment?",
+  "options": [
+   "Balloon aortic valvuloplasty",
+   "Diuretics and review in six months",
+   "TAVI",
+   "Surgical aortic valve replacement",
+   "No treatment after a single symptom"
+  ],
+  "answer": 2,
+  "reason": "Symptomatic severe AS in a patient over 70: TAVI is the preferred route.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "19 Valvular",
+  "q": "A tall 30-year-old man with Marfan habitus has an early diastolic murmur at the left sternal edge and BP 160/45. Which finding would NOT be expected?",
+  "options": [
+   "Collapsing water-hammer pulse",
+   "Austin-Flint murmur",
+   "Soft S2",
+   "Systolic flow murmur",
+   "Narrow pulse pressure"
+  ],
+  "answer": 4,
+  "reason": "Chronic AR gives a wide pulse pressure; everything else fits AR.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "19 Valvular",
+  "q": "Which statement about acute severe aortic regurgitation is correct?",
+  "options": [
+   "Peripheral signs are prominent",
+   "Beta blockers and IABP are helpful",
+   "It presents with pulmonary oedema and shock and needs urgent surgery",
+   "The diastolic murmur is long and easy to hear",
+   "It is usually caused by calcific degeneration"
+  ],
+  "answer": 2,
+  "reason": "Acute AR gives pulmonary oedema/shock, a short easily missed murmur, no peripheral signs, and beta blockers/IABP are contraindicated.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "19 Valvular",
+  "q": "A 40-year-old woman with rheumatic MS develops palpitations at 130/min irregular with basal crackles. Which immediate step is most appropriate?",
+  "options": [
+   "Start apixaban",
+   "Rate control, diuretics and anticoagulation with warfarin",
+   "Emergency balloon commissurotomy before rate control",
+   "Fibrinolysis",
+   "Start antibiotic prophylaxis for endocarditis"
+  ],
+  "answer": 1,
+  "reason": "AF with pulmonary congestion in MS: control rate, offload with diuretics, and anticoagulate with a VKA.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "19 Valvular",
+  "q": "Which murmur is characteristically louder on inspiration?",
+  "options": [
+   "Mitral stenosis",
+   "Aortic stenosis",
+   "Tricuspid regurgitation",
+   "Aortic regurgitation",
+   "Mitral regurgitation"
+  ],
+  "answer": 2,
+  "reason": "Right-sided murmurs (TR) increase with inspiration (Carvallo sign); left-sided ones increase with expiration.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "19 Valvular",
+  "q": "A 25-year-old woman has palpitations and a mid-systolic click with a late systolic murmur. What is the diagnosis and usual course?",
+  "options": [
+   "Mitral stenosis, progressive",
+   "Mitral valve prolapse, usually benign",
+   "Aortic stenosis, needs surgery",
+   "Hypertrophic cardiomyopathy",
+   "Infective endocarditis"
+  ],
+  "answer": 1,
+  "reason": "Click plus late systolic murmur is MVP; common in young women and usually benign.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "19 Valvular",
+  "q": "Which echo measurement defines severe aortic stenosis?",
+  "options": [
+   "Valve area 1.5 cm2",
+   "Valve area 1.2 cm2 with gradient 25 mmHg",
+   "Valve area < 1.0 cm2 with gradient >= 40 mmHg",
+   "Peak velocity 2.5 m/s",
+   "LVEF 55%"
+  ],
+  "answer": 2,
+  "reason": "Severe AS: area <1.0 cm2, mean gradient >=40 mmHg, velocity >=4 m/s.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "20 Ischemic heart disease",
+  "q": "A 55-year-old diabetic smoker has 3 hours of retrosternal pain with sweating. Which is the most important first step?",
+  "options": [
+   "Chest X-ray",
+   "12-lead ECG within 10 minutes and troponin",
+   "Exercise stress test",
+   "CT coronary angiography",
+   "Echocardiography after 24 hours"
+  ],
+  "answer": 1,
+  "reason": "Every chest pain needs an ECG within 10 minutes plus troponin; a normal ECG does not exclude ischaemia.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "20 Ischemic heart disease",
+  "q": "Which combination represents the five causes of acute severe chest pain?",
+  "options": [
+   "ACS, dissection, pericarditis, PE, pneumothorax",
+   "ACS, reflux, costochondritis, anxiety, zoster",
+   "Dissection, pneumonia, asthma, pleurisy, PE",
+   "ACS, AS, HOCM, MVP, hypertension",
+   "Pericarditis, pancreatitis, cholecystitis, PE, ACS"
+  ],
+  "answer": 0,
+  "reason": "The five emergencies are ACS, aortic dissection, pericarditis, pulmonary embolism and pneumothorax.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "20 Ischemic heart disease",
+  "q": "A 60-year-old has chest pain only on climbing two flights of stairs, relieved by rest within minutes. Which is the best description?",
+  "options": [
+   "Unstable angina",
+   "Stable angina of chronic coronary syndrome",
+   "Acute pericarditis",
+   "Vasospastic angina",
+   "Aortic dissection"
+  ],
+  "answer": 1,
+  "reason": "Predictable exertional pain relieved by rest is stable angina (chronic coronary syndrome).",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "20 Ischemic heart disease",
+  "q": "A 58-year-old man has ST elevation in II, III and aVF, and the nearest PCI centre is 3 hours away. What is the best next step?",
+  "options": [
+   "Transfer for primary PCI",
+   "Fibrinolysis within 10 minutes, then angiography in 2-24 hours",
+   "Heparin and repeat troponin in 3 hours",
+   "CT coronary angiography",
+   "Fibrinolysis alone with no further angiography"
+  ],
+  "answer": 1,
+  "reason": "When primary PCI cannot be delivered within 120 minutes, give fibrinolysis within 10 minutes and transfer for angiography.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "20 Ischemic heart disease",
+  "q": "A 65-year-old woman has rest pain, ST depression in V4-V6 and rising troponin; she becomes hypotensive with ongoing pain. When should angiography be done?",
+  "options": [
+   "Within 72 hours",
+   "Within 24 hours",
+   "Immediately, within 2 hours",
+   "After a stress test",
+   "After fibrinolysis"
+  ],
+  "answer": 2,
+  "reason": "Very high-risk NSTE-ACS (shock, ongoing pain) needs immediate angiography within 2 hours.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "20 Ischemic heart disease",
+  "q": "Which is an absolute contraindication to fibrinolysis?",
+  "options": [
+   "Age over 70",
+   "Suspected aortic dissection",
+   "Inferior STEMI",
+   "Hypertension controlled on treatment",
+   "Previous PCI"
+  ],
+  "answer": 1,
+  "reason": "Suspected aortic dissection is an absolute contraindication; fibrinolysis is also contraindicated in NSTEMI/UA.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "20 Ischemic heart disease",
+  "q": "A patient with STEMI has ST elevation in V1-V4. Which artery is most likely occluded?",
+  "options": [
+   "Right coronary artery",
+   "Left anterior descending",
+   "Left circumflex",
+   "Left main only",
+   "Posterior descending"
+  ],
+  "answer": 1,
+  "reason": "Anterior leads V1-V4 look at the LAD territory.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "20 Ischemic heart disease",
+  "q": "Which finding indicates successful reperfusion after fibrinolysis?",
+  "options": [
+   "Rise of troponin",
+   "Pain relief with ST elevation falling more than 50% within 60-90 minutes",
+   "New Q waves",
+   "Persistent ST elevation",
+   "Bradycardia alone"
+  ],
+  "answer": 1,
+  "reason": "Pain relief plus >50% fall of ST elevation within 60-90 minutes marks successful reperfusion.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "20 Ischemic heart disease",
+  "q": "A 45-year-old has chest pain, ST elevation in II, III, aVF plus ST depression in V1-V3. What does the depression represent?",
+  "options": [
+   "A second infarct",
+   "Reciprocal change (or posterior extension)",
+   "Normal variant",
+   "Digoxin effect",
+   "Pericarditis"
+  ],
+  "answer": 1,
+  "reason": "Look for the elevation; depression in opposite leads is usually reciprocal (posterior MI when in V1-V3).",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "20 Ischemic heart disease",
+  "q": "Which secondary prevention target is correct after MI?",
+  "options": [
+   "LDL below 100 mg/dL",
+   "LDL below 70 mg/dL",
+   "LDL below 55 mg/dL with at least 50% reduction",
+   "No lipid target needed",
+   "LDL below 130 mg/dL"
+  ],
+  "answer": 2,
+  "reason": "In established IHD the target is LDL <55 mg/dL with at least a 50% reduction.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "18 Normal ECG",
+  "q": "All the following can cause right axis deviation EXCEPT:",
+  "options": [
+   "Left posterior fascicular block",
+   "Dextrocardia",
+   "Primum atrial septal defect",
+   "Right ventricular hypertrophy",
+   "Secundum ASD"
+  ],
+  "answer": 2,
+  "reason": "Primum ASD causes left axis deviation; secundum ASD causes RAD.",
+  "source": "doctor",
+  "file": "Cardio 1. Normal ECG.pdf"
+ },
+ {
+  "lecture": "18 Normal ECG",
+  "q": "The following is true:",
+  "options": [
+   "The P wave represents atrial repolarization",
+   "The normal PR interval is >0.2 sec",
+   "The P wave duration is <0.12 sec and amplitude <2.5 mm",
+   "The PR interval is measured to the end of the QRS",
+   "The QRS is normally >120 ms"
+  ],
+  "answer": 2,
+  "reason": "P <120 ms and <2.5 mm; P is atrial depolarization and PR is measured to the start of QRS.",
+  "source": "doctor",
+  "file": "Cardio 1. Normal ECG.pdf"
+ },
+ {
+  "lecture": "18 Normal ECG",
+  "q": "Regarding the ECG grid at ordinary speed and standard calibration, the following is false:",
+  "options": [
+   "Paper speed is ordinarily 25 mm/sec",
+   "Each 1 mm small box corresponds to 0.02 sec",
+   "Standard calibration is 10 mm equal to 1 mV",
+   "The paper is divided into 1 mm2 boxes",
+   "A large box is 0.2 sec"
+  ],
+  "answer": 1,
+  "reason": "One small box is 0.04 s, not 0.02 s.",
+  "source": "doctor",
+  "file": "Cardio 1. Normal ECG.pdf"
+ },
+ {
+  "lecture": "18 Normal ECG",
+  "q": "A 21-year-old student: R-R 4 large squares, PR 4 small squares, QRS 2 small squares, regular with P before every QRS. Best interpretation?",
+  "options": [
+   "Sinus tachycardia 150/min",
+   "Normal sinus rhythm 75/min",
+   "Sinus rhythm 75/min with first-degree AV block",
+   "Sinus rhythm 75/min with bundle branch block",
+   "Atrial fibrillation with controlled rate"
+  ],
+  "answer": 1,
+  "reason": "300/4 = 75 bpm, PR 160 ms and QRS 80 ms are normal.",
+  "source": "doctor",
+  "file": "Cardio 1. Normal ECG.pdf"
+ },
+ {
+  "lecture": "18 Normal ECG",
+  "q": "A 28-year-old woman with exertional dyspnoea and fixed wide splitting of S2 has lead I negative, aVF positive and tall R in V1. What is the axis and likely explanation?",
+  "options": [
+   "Normal axis",
+   "Left axis deviation: left anterior fascicular block",
+   "Right axis deviation: right ventricular overload (secundum ASD)",
+   "Left axis deviation: primum ASD",
+   "Extreme axis: lead misplacement"
+  ],
+  "answer": 2,
+  "reason": "I negative with aVF positive is RAD; fixed split S2 and tall R in V1 suggest RV volume overload.",
+  "source": "doctor",
+  "file": "Cardio 1. Normal ECG.pdf"
+ },
+ {
+  "lecture": "19 Valvular",
+  "q": "A 32-year-old woman with rheumatic mitral stenosis: which finding would NOT fit her diagnosis?",
+  "options": [
+   "Mid-diastolic rumbling murmur",
+   "Loud S1",
+   "Opening snap",
+   "Pansystolic apical murmur radiating to the axilla",
+   "Loud P2"
+  ],
+  "answer": 3,
+  "reason": "A pansystolic murmur to the axilla indicates mitral regurgitation.",
+  "source": "doctor",
+  "file": "Simplified Valvular MED-411 (26-27).pdf"
+ },
+ {
+  "lecture": "19 Valvular",
+  "q": "Mitral area 1.2 cm2, pliable leaflets, no MR, no LA thrombus, atrial fibrillation. Most appropriate plan?",
+  "options": [
+   "Mitral valve replacement and warfarin",
+   "Balloon mitral commissurotomy and warfarin",
+   "Balloon mitral commissurotomy and apixaban",
+   "Transcatheter edge-to-edge repair",
+   "Rate control alone"
+  ],
+  "answer": 1,
+  "reason": "Pliable valve without MR/thrombus: balloon commissurotomy; AF in MS needs warfarin, not a DOAC.",
+  "source": "doctor",
+  "file": "Simplified Valvular MED-411 (26-27).pdf"
+ },
+ {
+  "lecture": "19 Valvular",
+  "q": "A 58-year-old man with flail posterior leaflet, severe MR, LVEF 60% and early LV dilatation, low surgical risk. Recommended treatment?",
+  "options": [
+   "Beta blockers",
+   "Diuretics and review in one year",
+   "Surgical mitral valve repair",
+   "Mechanical circulatory support",
+   "Mechanical mitral valve replacement"
+  ],
+  "answer": 2,
+  "reason": "Severe primary MR with symptoms and early LV dilatation: surgical repair.",
+  "source": "doctor",
+  "file": "Simplified Valvular MED-411 (26-27).pdf"
+ },
+ {
+  "lecture": "19 Valvular",
+  "q": "A 78-year-old man with exertional syncope, slow-rising pulse, ejection systolic murmur to the carotids, soft S2, area 0.7 cm2 and gradient 48 mmHg. Best treatment?",
+  "options": [
+   "Balloon aortic valvuloplasty",
+   "Diuretics and review in six months",
+   "TAVI",
+   "Surgical aortic valve replacement",
+   "No treatment"
+  ],
+  "answer": 2,
+  "reason": "Symptomatic severe AS at 78 years: TAVI.",
+  "source": "doctor",
+  "file": "Simplified Valvular MED-411 (26-27).pdf"
+ },
+ {
+  "lecture": "19 Valvular",
+  "q": "A 30-year-old Marfan patient with early diastolic murmur and BP 160/45: which finding would NOT be expected?",
+  "options": [
+   "Collapsing pulse",
+   "Austin-Flint murmur",
+   "Soft S2",
+   "Systolic flow murmur",
+   "Narrow pulse pressure"
+  ],
+  "answer": 4,
+  "reason": "Chronic AR gives a wide pulse pressure.",
+  "source": "doctor",
+  "file": "Simplified Valvular MED-411 (26-27).pdf"
+ },
+ {
+  "lecture": "19 Valvular",
+  "q": "Which is NOT present in severe chronic aortic regurgitation?",
+  "options": [
+   "Early diastolic soft decrescendo murmur",
+   "Austin Flint murmur",
+   "Muffled S2",
+   "Functional aortic stenosis murmur",
+   "Narrow pulse pressure"
+  ],
+  "answer": 4,
+  "reason": "Severe chronic AR has a wide pulse pressure, not a narrow one.",
+  "source": "doctor",
+  "file": "Simplified Valvular MED-411 (26-27).pdf"
+ },
+ {
+  "lecture": "20 Ischemic heart disease",
+  "q": "Which symptom suggests angina pectoris?",
+  "options": [
+   "Chest pain on climbing 2 flights of stairs",
+   "Epigastric pain after meals",
+   "Chest pain at night when sleeping on the right side",
+   "Shortness of breath at rest",
+   "A tight feeling in the throat on breathing in"
+  ],
+  "answer": 0,
+  "reason": "Exertional central chest pain relieved by rest is typical angina.",
+  "source": "doctor",
+  "file": "17- Ischemic Heart Disease 26-27 .pdf"
+ },
+ {
+  "lecture": "20 Ischemic heart disease",
+  "q": "A 58-year-old man with ST elevation in II, III, aVF is 3 hours from the nearest PCI centre. Best next step?",
+  "options": [
+   "Transfer for primary PCI",
+   "Fibrinolysis within 10 minutes then angiography in 2-24 hours",
+   "IV heparin and repeat troponin",
+   "CT coronary angiography",
+   "Fibrinolysis alone"
+  ],
+  "answer": 1,
+  "reason": "When PCI cannot be done within 120 minutes, give fibrinolysis within 10 minutes then transfer.",
+  "source": "doctor",
+  "file": "17- Ischemic Heart Disease 26-27 .pdf"
+ },
+ {
+  "lecture": "20 Ischemic heart disease",
+  "q": "A 65-year-old woman with rest pain, ST depression in V4-V6, rising troponin, hypotension and ongoing pain. When is angiography indicated?",
+  "options": [
+   "Within 72 hours",
+   "Within 24 hours",
+   "Immediately within 2 hours",
+   "After a stress test",
+   "After fibrinolysis"
+  ],
+  "answer": 2,
+  "reason": "Very high-risk NSTE-ACS requires immediate angiography within 2 hours.",
+  "source": "doctor",
+  "file": "17- Ischemic Heart Disease 26-27 .pdf"
+ }
+]
