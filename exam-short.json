@@ -1,0 +1,49 @@
+[
+  {
+    "q": "A 32-year-old woman comes with sudden ascites, tender hepatomegaly and jaundice. How do you confirm Budd-Chiari syndrome, and how do you treat it?",
+    "points": [
+      "First-line imaging: Doppler US of the hepatic veins - absent, reversed or turbulent flow.",
+      "Caudate lobe enlargement with sparing, because its venous drainage goes straight to the IVC.",
+      "CT or MRI venography maps the obstruction; hepatic venography is the gold standard.",
+      "Screen for thrombophilia: JAK2, Factor V Leiden, PNH, antiphospholipid syndrome, OCP, pregnancy.",
+      "Treatment is stepwise: anticoagulation, diuretics and treating the cause; TIPS or shunt for refractory portal hypertension; transplant in fulminant disease."
+    ]
+  },
+  {
+    "q": "How do you diagnose autoimmune hepatitis, and what is first-line treatment?",
+    "points": [
+      "Middle-aged woman, bimodal age (20-10 and 45-70 years), may present as acute hepatitis or as cirrhosis.",
+      "Autoantibodies: ANA, ASMA, anti-LKM1; raised IgG; interface hepatitis on biopsy.",
+      "HLA DR3 and DR4 are associated; look for overlap with PBC or PSC and for other autoimmune disease.",
+      "First line: prednisolone, with azathioprine as a steroid-sparing agent; treat before cirrhosis sets in."
+    ]
+  },
+  {
+    "q": "A patient arrives with hematemesis. Outline your first hour and your plan for the next 24 hours.",
+    "points": [
+      "Resuscitate first: airway, breathing, two large-bore IV lines, cross-match, and a PPI infusion.",
+      "Risk stratify with the Glasgow-Blatchford score; transfuse to a restrictive target (Hb below 7 g/dL).",
+      "Endoscopy within 24 hours, and sooner if the patient is unstable; treat the bleed endoscopically.",
+      "Stop NSAIDs, test for H. pylori and eradicate it, and start secondary prophylaxis if indicated."
+    ]
+  },
+  {
+    "q": "Describe how you read a normal ECG, step by step.",
+    "points": [
+      "Check standardization first: 25 mm/s paper speed and 10 mm/mV calibration, plus lead placement.",
+      "Then in order: rate, rhythm, axis, intervals (PR, QRS, QT), hypertrophy, and ischemia or infarction.",
+      "The AV node conducts decrementally: the faster the atrial rate, the slower it conducts, which protects the ventricle.",
+      "Normal values to quote: PR 120-200 ms, QRS under 120 ms, QTc under 440 ms in men and 460 ms in women."
+    ]
+  },
+  {
+    "q": "A 68-year-old with palpitations has an irregularly irregular pulse. How do you confirm and manage it?",
+    "points": [
+      "Confirm with a 12-lead ECG: absent P waves, irregularly irregular rhythm, narrow QRS.",
+      "Decide rate control versus rhythm control; rate control first in the elderly and in persistent AF.",
+      "Anticoagulate by CHA2DS2-VASc score, with a DOAC unless there is a mechanical valve or severe mitral stenosis.",
+      "Cardiovert if unstable, or electively after 3 weeks of anticoagulation or a TOE; consider ablation if drugs fail.",
+      "Treat the cause: thyroid disease, alcohol, sepsis, hypertension, sleep apnea."
+    ]
+  }
+]
