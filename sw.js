@@ -1,5 +1,5 @@
 /* Exam hub service worker — bump VERSION on every release */
-const VERSION = 'exam-v4';
+const VERSION = 'exam-v5';
 const CACHE = VERSION;
 
 const ASSETS = [
@@ -30,8 +30,12 @@ function markCached(res) {
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE).then(async (cache) => {
-      // One missing file must never break the offline copy.
-      await Promise.all(ASSETS.map((a) => cache.add(a).catch(() => {})));
+      // One missing file must never break the offline copy. The ?v= tag keeps a
+      // CDN or browser cache from handing the new worker an old copy of a file.
+      await Promise.all(ASSETS.map((a) => {
+        const url = a + (a.indexOf('?') >= 0 ? '&' : '?') + 'v=' + VERSION;
+        return cache.add(url).catch(() => cache.add(a).catch(() => {}));
+      }));
       await self.skipWaiting();
     })
   );
