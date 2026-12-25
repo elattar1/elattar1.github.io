@@ -131,7 +131,9 @@
     var s = String(x == null ? '' : x).replace(/[\u00AB\u00BB\u201C\u201D\u2018\u2019"]/g, '');
     s = esc(s);
     // a parenthesised Latin group is one LTR unit, so its brackets never mirror
-    s = s.replace(/\(([^()]*[A-Za-z][^()]*)\)/g, '<bdi dir="ltr">($1)</bdi>');
+    s = s.replace(/\(([^()]*)\)/g, function (m, inner) {
+      return (/[A-Za-z]/.test(inner) && !/[\u0600-\u06FF]/.test(inner)) ? '<bdi dir="ltr">(' + inner + ')</bdi>' : m;
+    });
     s = isolateLatin(s);
     s = s.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/`(.+?)`/g, '<code>$1</code>');
     if (hasArabic(s)) s = s.replace(/\s+[\u2014\u2013-]\s+/g, '\u060C ');
