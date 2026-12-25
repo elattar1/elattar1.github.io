@@ -106,13 +106,29 @@
   }
 
 
+  /* mixed Arabic/English: isolate Latin runs so the line reads correctly */
+  function isolateLatin(escaped) {
+    return escaped.split(/(&[a-zA-Z]+;|&#\d+;)/).map(function (part, k) {
+      if (k % 2) return part;
+      return part.replace(/[A-Za-z0-9][A-Za-z0-9 \t.,:\/\-+%()'"!?]*/g, function (m, offset, whole) {
+        var trail = '';
+        var t = m.replace(/[\s.,:!?]+$/, function (x) { trail = x; return ''; });
+        if (!/[A-Za-z]/.test(t) || t.length < 2) return m;
+        var prev = offset > 0 ? whole.charAt(offset - 1) : '';
+        if (/[\u0600-\u06FF\u0640]/.test(prev)) return m;
+        return '<bdi dir="ltr">' + t + '</bdi>' + trail;
+      });
+    }).join('');
+  }
+  function rich(x) {
+    return isolateLatin(esc(x)).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/`(.+?)`/g, '<code>$1</code>');
+  }
+
   /* ---------- tiny markdown renderer for the lecture notes ---------- */
   function mdToHtml(md) {
     var lines = String(md || '').replace(/\r/g, '').split('\n');
     var out = [], i = 0;
-    function inline(x) {
-      return esc(x).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/`(.+?)`/g, '<code>$1</code>');
-    }
+    function inline(x) { return rich(x); }
     while (i < lines.length) {
       var line = lines[i];
       if (/^\s*$/.test(line)) { i++; continue; }
@@ -272,12 +288,12 @@
 
     if (l.hot && l.hot.length) {
       html += '<section class="block"><h2>Hot points</h2><ul class="hot">' +
-        l.hot.map(function (h) { return '<li>' + esc(h) + '</li>'; }).join('') + '</ul></section>';
+        l.hot.map(function (h) { return '<li dir="auto">' + rich(h) + '</li>'; }).join('') + '</ul></section>';
     }
     if (l.notesMd) {
-      html += '<section class="block"><h2>Notes</h2><div class="notes">' + mdToHtml(l.notesMd) + '</div></section>';
+      html += '<section class="block"><h2>Notes</h2><div class="notes" dir="auto">' + mdToHtml(l.notesMd) + '</div></section>';
     } else if (l.notes && l.notes.length) {
-      html += '<section class="block"><h2>Notes</h2><div class="notes">' + l.notes.map(block).join('') + '</div></section>';
+      html += '<section class="block"><h2>Notes</h2><div class="notes" dir="auto">' + l.notes.map(block).join('') + '</div></section>';
     } else {
       html += '<section class="block"><h2>Notes</h2><div class="pending">' + (l.pdf ? 'The full notes are in the PDF below. A short in-page version is being written.' : 'Notes for this lecture are still being written. The quiz is ready.') + '</div></section>';
     }
