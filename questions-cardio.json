@@ -658,5 +658,1355 @@
   "reason": "Very high-risk NSTE-ACS requires immediate angiography within 2 hours.",
   "source": "doctor",
   "file": "17- Ischemic Heart Disease 26-27 .pdf"
+ },
+ {
+  "lecture": "21 Pericardial diseases",
+  "q": "A 32-year-old man has sharp chest pain worse lying flat and better leaning forward, with a friction rub. ECG shows widespread concave ST elevation with PR depression. What is the diagnosis?",
+  "options": [
+   "Acute STEMI",
+   "Acute pericarditis",
+   "Pulmonary embolism",
+   "Aortic dissection",
+   "Unstable angina"
+  ],
+  "answer": 1,
+  "reason": "Positional pleuritic pain, rub and widespread concave ST elevation with PR depression are classic pericarditis.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "21 Pericardial diseases",
+  "q": "Which ECG finding best distinguishes acute pericarditis from STEMI?",
+  "options": [
+   "ST elevation in aVR",
+   "Reciprocal ST depression in opposite leads",
+   "PR elevation in aVR with widespread concave ST elevation and no reciprocal depression",
+   "Hyperacute T waves",
+   "New Q waves"
+  ],
+  "answer": 2,
+  "reason": "Pericarditis gives diffuse concave ST elevation with PR depression and no reciprocal ST depression.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "21 Pericardial diseases",
+  "q": "A 45-year-old with pericarditis has a raised troponin. What does this mean?",
+  "options": [
+   "STEMI requiring PCI",
+   "Myopericarditis",
+   "Aortic dissection",
+   "Normal variant",
+   "Pulmonary embolism"
+  ],
+  "answer": 1,
+  "reason": "Troponin release in pericarditis means myocardial involvement (myopericarditis).",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "21 Pericardial diseases",
+  "q": "Which is the first-line anti-inflammatory regimen for acute pericarditis?",
+  "options": [
+   "High-dose steroids alone",
+   "NSAID or aspirin plus colchicine for at least 3 months",
+   "Colchicine alone for one week",
+   "Antibiotics for 2 weeks",
+   "Diuretics alone"
+  ],
+  "answer": 1,
+  "reason": "NSAID/aspirin plus colchicine for 3 months (6 if recurrent); steroids only if NSAIDs fail.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "21 Pericardial diseases",
+  "q": "A 65-year-old with lung cancer has dyspnoea, hypotension, distended neck veins and muffled heart sounds; ECG shows low voltage. What is the immediate step?",
+  "options": [
+   "Pericardiocentesis",
+   "IV diuretics",
+   "Pericardial window",
+   "CT chest",
+   "Pericardiectomy"
+  ],
+  "answer": 0,
+  "reason": "Beck triad with low voltage indicates tamponade; urgent echo-guided pericardiocentesis.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "21 Pericardial diseases",
+  "q": "Which haemodynamic sign favours cardiac tamponade?",
+  "options": [
+   "Deep y descent of the JVP",
+   "Pulsus paradoxus with absent y descent",
+   "Kussmaul sign",
+   "Pericardial knock",
+   "Wide pulse pressure"
+  ],
+  "answer": 1,
+  "reason": "Tamponade gives pulsus paradoxus and absent y descent; constriction gives deep y and Kussmaul sign.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "21 Pericardial diseases",
+  "q": "How much pericardial fluid can cause tamponade in an acute setting?",
+  "options": [
+   "100-150 ml",
+   "500 ml",
+   "1000 ml",
+   "2000 ml",
+   "Only more than 2 litres"
+  ],
+  "answer": 0,
+  "reason": "The speed of accumulation matters: 100-150 ml collected rapidly can tamponade.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "21 Pericardial diseases",
+  "q": "Which condition makes needle pericardiocentesis inappropriate, so surgical drainage is preferred?",
+  "options": [
+   "Malignant effusion",
+   "Uraemic effusion",
+   "Aortic dissection",
+   "Viral pericarditis",
+   "Hypothyroidism"
+  ],
+  "answer": 2,
+  "reason": "In aortic dissection, trauma and free wall rupture, surgical drainage is needed.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "21 Pericardial diseases",
+  "q": "A patient has raised JVP with a deep y descent, Kussmaul sign, a pericardial knock and pericardial calcification on CXR with a normal heart size. What is the diagnosis?",
+  "options": [
+   "Cardiac tamponade",
+   "Constrictive pericarditis",
+   "Restrictive cardiomyopathy",
+   "Right ventricular infarction",
+   "Tricuspid stenosis"
+  ],
+  "answer": 1,
+  "reason": "Deep y descent, Kussmaul sign, knock and calcification indicate constrictive pericarditis.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "21 Pericardial diseases",
+  "q": "Which is the definitive treatment of chronic constrictive pericarditis?",
+  "options": [
+   "Long-term steroids",
+   "Pericardiocentesis",
+   "Surgical pericardiectomy",
+   "Colchicine for 6 months",
+   "Pericardial window"
+  ],
+  "answer": 2,
+  "reason": "Chronic constriction is treated with pericardiectomy; diuretics only relieve congestion.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "22 Heart failure & myocarditis",
+  "q": "A 70-year-old woman with hypertension and diabetes has worsening dyspnoea, basal crepitations, raised JVP and ankle oedema; LVEF is 60% with a thick non-dilated ventricle. What type of heart failure is this?",
+  "options": [
+   "HFrEF",
+   "HFpEF",
+   "High-output failure",
+   "Right heart failure only",
+   "Constrictive pericarditis"
+  ],
+  "answer": 1,
+  "reason": "LVEF 60% with a thick stiff ventricle is HFpEF (LVEF >=50%).",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "22 Heart failure & myocarditis",
+  "q": "Which of the following is the most likely precipitant of her decompensation?",
+  "options": [
+   "Stopping her medications and a high salt intake",
+   "A new beta blocker",
+   "Moderate exercise",
+   "Seasonal allergy",
+   "Iron deficiency"
+  ],
+  "answer": 0,
+  "reason": "Non-adherence, salt excess, arrhythmia and infection are the classic precipitants.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "22 Heart failure & myocarditis",
+  "q": "Which chest X-ray finding is NOT typical of pulmonary congestion?",
+  "options": [
+   "Bat-wing alveolar oedema",
+   "Kerley B lines",
+   "Upper lobe blood diversion",
+   "Pleural effusion",
+   "Hyperlucent lung fields"
+  ],
+  "answer": 4,
+  "reason": "Congestion gives oedema, Kerley B, cardiomegaly, diversion and effusion, not hyperlucency.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "22 Heart failure & myocarditis",
+  "q": "Which test most reliably excludes heart failure when normal?",
+  "options": [
+   "ECG",
+   "Chest X-ray",
+   "NT-proBNP",
+   "Troponin",
+   "D-dimer"
+  ],
+  "answer": 2,
+  "reason": "A normal natriuretic peptide (NT-proBNP <125 pg/ml) makes heart failure unlikely.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "22 Heart failure & myocarditis",
+  "q": "Which four drug classes form the foundation of HFrEF therapy?",
+  "options": [
+   "ACEI/ARB/ARNI, beta blocker, SGLT2 inhibitor, MRA",
+   "Diuretic, digoxin, nitrate, ivabradine",
+   "Statin, aspirin, nitrate, CCB",
+   "Beta blocker, verapamil, diuretic, digoxin",
+   "ACEI, amiodarone, diuretic, statin"
+  ],
+  "answer": 0,
+  "reason": "The four pillars reduce mortality in HFrEF and are started early and uptitrated.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "22 Heart failure & myocarditis",
+  "q": "Which patient is an indication for an ICD in heart failure?",
+  "options": [
+   "LVEF 45% with no symptoms",
+   "LVEF 35% or less after at least 3 months of optimal therapy",
+   "LVEF 55% with AF",
+   "NYHA class I with normal ECG",
+   "QRS 100 ms with LVEF 60%"
+  ],
+  "answer": 1,
+  "reason": "ICD for primary prevention at LVEF <=35% after 3 months of optimal therapy.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "22 Heart failure & myocarditis",
+  "q": "Which combination is an indication for cardiac resynchronisation therapy?",
+  "options": [
+   "LVEF 35% or less with LBBB and QRS 150 ms or more",
+   "LVEF 60% with RBBB",
+   "LVEF 50% with QRS 90 ms",
+   "AF with LVEF 55%",
+   "LVEF 40% with QRS 110 ms"
+  ],
+  "answer": 0,
+  "reason": "CRT is indicated for LVEF <=35% with LBBB and QRS >=150 ms.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "22 Heart failure & myocarditis",
+  "q": "A patient with HFpEF and BMI 33 should receive which foundational therapy?",
+  "options": [
+   "Digoxin and ivabradine",
+   "SGLT2 inhibitor plus MRA",
+   "Verapamil plus diuretic",
+   "Amiodarone plus statin",
+   "Nitrates plus hydralazine"
+  ],
+  "answer": 1,
+  "reason": "SGLT2 inhibitors and MRA are foundational in HFpEF; semaglutide may help obesity.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "22 Heart failure & myocarditis",
+  "q": "Which statement about NYHA class and HF stages is correct?",
+  "options": [
+   "Both can improve with treatment",
+   "Stages improve with treatment but NYHA cannot",
+   "NYHA can improve but the stage does not regress",
+   "Both are fixed once assigned",
+   "They are the same classification"
+  ],
+  "answer": 2,
+  "reason": "NYHA class can improve with treatment; stages only move forward.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "22 Heart failure & myocarditis",
+  "q": "A 30-year-old develops heart failure two weeks after a viral illness with high CRP and troponin; CMR shows oedema. When are steroids indicated?",
+  "options": [
+   "Routinely in all viral myocarditis",
+   "Only in biopsy-proven forms such as giant cell or eosinophilic myocarditis",
+   "Never in myocarditis",
+   "Only if troponin is normal",
+   "Only with LVEF above 60%"
+  ],
+  "answer": 1,
+  "reason": "Immunosuppression is reserved for biopsy-proven specific forms; otherwise supportive HF therapy.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "23 Rheumatic fever & IE",
+  "q": "A 14-year-old has migratory polyarthritis and a new murmur two weeks after a sore throat with high ASO. Which is a major Jones criterion?",
+  "options": [
+   "Fever 38.5 C",
+   "Raised ESR",
+   "Prolonged PR interval",
+   "Carditis",
+   "Monoarthralgia"
+  ],
+  "answer": 3,
+  "reason": "Carditis, arthritis, chorea, nodules and erythema marginatum are major; the rest are minor.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "23 Rheumatic fever & IE",
+  "q": "Which finding is minor and NOT counted when carditis is already a major criterion?",
+  "options": [
+   "Fever",
+   "Prolonged PR interval",
+   "Raised CRP",
+   "Monoarthralgia",
+   "Raised ESR"
+  ],
+  "answer": 1,
+  "reason": "A prolonged PR interval cannot be counted as minor when carditis is counted as major.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "23 Rheumatic fever & IE",
+  "q": "Which cardiac lesion is most typical of rheumatic carditis?",
+  "options": [
+   "Aortic stenosis",
+   "Mitral regurgitation",
+   "Tricuspid stenosis",
+   "Pulmonary stenosis",
+   "Mitral stenosis in the acute phase"
+  ],
+  "answer": 1,
+  "reason": "Valvulitis with mitral regurgitation is the commonest acute lesion; mitral stenosis develops years later.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "23 Rheumatic fever & IE",
+  "q": "What is the treatment of the streptococcal infection in acute rheumatic fever?",
+  "options": [
+   "Benzathine penicillin IM single dose (or oral penicillin for 10 days)",
+   "No antibiotics if throat culture is negative",
+   "Vancomycin for 6 weeks",
+   "Surgical valve replacement",
+   "Antifungals"
+  ],
+  "answer": 0,
+  "reason": "Every patient gets penicillin to eradicate GAS even when the culture is negative.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "23 Rheumatic fever & IE",
+  "q": "When are corticosteroids indicated in acute rheumatic fever?",
+  "options": [
+   "For all patients with arthritis",
+   "Only for severe carditis with heart failure",
+   "For chorea only",
+   "For erythema marginatum",
+   "Never"
+  ],
+  "answer": 1,
+  "reason": "Steroids are reserved for severe carditis with heart failure; aspirin covers arthritis and fever.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "23 Rheumatic fever & IE",
+  "q": "A patient had carditis with residual valve disease. How long should secondary prophylaxis continue?",
+  "options": [
+   "5 years or until age 21",
+   "10 years or until age 21",
+   "10 years or until age 40, sometimes lifelong",
+   "3 months",
+   "Only one year"
+  ],
+  "answer": 2,
+  "reason": "Carditis with residual valve disease needs prophylaxis for 10 years or until age 40, sometimes lifelong.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "23 Rheumatic fever & IE",
+  "q": "A 35-year-old with mitral valve prolapse has 3 weeks of fever, night sweats, weight loss, a new murmur and splinter haemorrhages; cultures grow viridans streptococci. What is the diagnosis?",
+  "options": [
+   "Acute infective endocarditis",
+   "Subacute infective endocarditis",
+   "Rheumatic fever",
+   "Pericarditis",
+   "Myocarditis"
+  ],
+  "answer": 1,
+  "reason": "Insidious course with viridans streptococci on a previously abnormal valve is subacute IE.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "23 Rheumatic fever & IE",
+  "q": "Which organism most commonly causes acute native valve endocarditis?",
+  "options": [
+   "Viridans streptococci",
+   "Staphylococcus aureus",
+   "Enterococcus",
+   "Coxiella burnetii",
+   "HACEK"
+  ],
+  "answer": 1,
+  "reason": "S. aureus is the leading cause of acute IE with rapid valve destruction.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "23 Rheumatic fever & IE",
+  "q": "How should blood cultures be taken in suspected infective endocarditis?",
+  "options": [
+   "One set after starting antibiotics",
+   "Three sets 30 minutes apart before antibiotics",
+   "Two sets after 48 hours of antibiotics",
+   "Only if fever exceeds 39 C",
+   "Cultures are unnecessary if echo is positive"
+  ],
+  "answer": 1,
+  "reason": "Three sets before antibiotics; giving antibiotics first is the commonest cause of culture-negative IE.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "23 Rheumatic fever & IE",
+  "q": "Which is the commonest indication for early surgery in infective endocarditis?",
+  "options": [
+   "Fever persisting 48 hours",
+   "Heart failure from severe valve regurgitation",
+   "Vegetation of 5 mm",
+   "Splenomegaly",
+   "Positive rheumatoid factor"
+  ],
+  "answer": 1,
+  "reason": "Heart failure from valve destruction is the leading indication and the main cause of death.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "24 Cardiomyopathies",
+  "q": "A 19-year-old footballer collapses during a match; his uncle died suddenly at 30. There is a harsh ejection systolic murmur at the left sternal border that gets louder on standing and softer on squatting; echo shows a 22 mm septum with SAM. What is the diagnosis?",
+  "options": [
+   "Aortic stenosis",
+   "Dilated cardiomyopathy",
+   "Hypertrophic obstructive cardiomyopathy",
+   "Restrictive cardiomyopathy",
+   "Athlete's heart"
+  ],
+  "answer": 2,
+  "reason": "Septum >=15 mm with SAM and dynamic murmur behaviour is HOCM.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "24 Cardiomyopathies",
+  "q": "Which manoeuvre makes the murmur of HOCM softer?",
+  "options": [
+   "Standing",
+   "Valsalva",
+   "Squatting and handgrip",
+   "Dehydration",
+   "Nitrates"
+  ],
+  "answer": 2,
+  "reason": "Squatting and handgrip increase LV filling and afterload, reducing obstruction.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "24 Cardiomyopathies",
+  "q": "Which drug should be avoided in hypertrophic cardiomyopathy?",
+  "options": [
+   "Beta blockers",
+   "Verapamil",
+   "Digoxin",
+   "Disopyramide",
+   "Mavacamten"
+  ],
+  "answer": 2,
+  "reason": "Digoxin, vasodilators and high-dose diuretics worsen obstruction.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "24 Cardiomyopathies",
+  "q": "Which gradient defines obstruction in HCM on echocardiography?",
+  "options": [
+   "10 mmHg",
+   "20 mmHg",
+   "30 mmHg or more",
+   "50 mmHg or more at rest only",
+   "100 mmHg"
+  ],
+  "answer": 2,
+  "reason": "LVOT gradient >=30 mmHg (rest or provoked) defines obstruction; >=50 mmHg with symptoms triggers septal reduction.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "24 Cardiomyopathies",
+  "q": "A patient with HCM develops atrial fibrillation. What is the anticoagulation rule?",
+  "options": [
+   "Anticoagulate only if CHA2DS2-VA >=2",
+   "Anticoagulate all patients",
+   "Aspirin is sufficient",
+   "No anticoagulation needed",
+   "Anticoagulate only after cardioversion"
+  ],
+  "answer": 1,
+  "reason": "All HCM patients with AF should be anticoagulated.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "24 Cardiomyopathies",
+  "q": "Which is the most common cause of restrictive cardiomyopathy?",
+  "options": [
+   "Amyloidosis",
+   "Sarcoidosis",
+   "Haemochromatosis",
+   "Endomyocardial fibrosis",
+   "Radiation"
+  ],
+  "answer": 0,
+  "reason": "Amyloidosis is the commonest cause of RCM.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "24 Cardiomyopathies",
+  "q": "Which condition must always be excluded in a patient with restrictive cardiomyopathy?",
+  "options": [
+   "Dilated cardiomyopathy",
+   "Constrictive pericarditis",
+   "HOCM",
+   "ARVC",
+   "Myocarditis"
+  ],
+  "answer": 1,
+  "reason": "Constrictive pericarditis mimics RCM and is curable with surgery.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "24 Cardiomyopathies",
+  "q": "A patient with restrictive cardiomyopathy has low voltage on ECG and atrial fibrillation. Which cause should you suspect?",
+  "options": [
+   "Sarcoidosis",
+   "Amyloidosis",
+   "Haemochromatosis",
+   "Fabry disease",
+   "Radiation fibrosis"
+  ],
+  "answer": 1,
+  "reason": "Low voltage with AF in RCM suggests cardiac amyloidosis.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "24 Cardiomyopathies",
+  "q": "Which is the commonest cause of dilated cardiomyopathy?",
+  "options": [
+   "Alcohol",
+   "Peripartum",
+   "Idiopathic (often familial)",
+   "Doxorubicin",
+   "Persistent tachycardia"
+  ],
+  "answer": 2,
+  "reason": "Idiopathic disease, frequently genetic, is the commonest cause of DCM.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "24 Cardiomyopathies",
+  "q": "A patient with tachycardia-induced cardiomyopathy is treated with rate control. What is expected?",
+  "options": [
+   "No change in LV function",
+   "Reversible improvement in LV function",
+   "Progression to HCM",
+   "Need for immediate transplant",
+   "Development of amyloidosis"
+  ],
+  "answer": 1,
+  "reason": "Tachycardia-mediated cardiomyopathy is reversible once the rate is controlled.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "25 Tachyarrhythmias",
+  "q": "A 28-year-old woman has sudden palpitations; BP 118/76, ECG shows regular narrow complex tachycardia at 190 bpm with no visible P waves, and Valsalva failed. Best next step?",
+  "options": [
+   "IV adenosine 6 mg rapid bolus",
+   "IV amiodarone",
+   "Unsynchronised defibrillation",
+   "IV digoxin",
+   "Oral bisoprolol and discharge"
+  ],
+  "answer": 0,
+  "reason": "Stable regular narrow SVT after vagal manoeuvres: IV adenosine 6 mg.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "25 Tachyarrhythmias",
+  "q": "Which arrhythmia gives an irregularly irregular rhythm with no P waves?",
+  "options": [
+   "Atrial flutter with 2:1 block",
+   "AVNRT",
+   "Atrial fibrillation",
+   "Sinus tachycardia",
+   "Monomorphic VT"
+  ],
+  "answer": 2,
+  "reason": "Irregularly irregular with absent P waves is atrial fibrillation.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "25 Tachyarrhythmias",
+  "q": "A regular narrow complex tachycardia at exactly 150 bpm should raise suspicion of:",
+  "options": [
+   "Atrial flutter with 2:1 block",
+   "Ventricular tachycardia",
+   "Ventricular fibrillation",
+   "Torsade de pointes",
+   "Complete heart block"
+  ],
+  "answer": 0,
+  "reason": "Atrial rate about 300 with 2:1 conduction gives a ventricular rate of 150.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "25 Tachyarrhythmias",
+  "q": "Which finding favours ventricular tachycardia over SVT with aberrancy?",
+  "options": [
+   "Young age with known bundle branch block",
+   "AV dissociation with capture beats",
+   "QRS 130 ms",
+   "Typical RBBB morphology",
+   "Rate of 160 bpm"
+  ],
+  "answer": 1,
+  "reason": "AV dissociation, capture/fusion beats, very wide QRS and concordance favour VT.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "25 Tachyarrhythmias",
+  "q": "What is the first-line treatment of torsade de pointes?",
+  "options": [
+   "IV amiodarone",
+   "IV magnesium",
+   "IV verapamil",
+   "IV adenosine",
+   "Oral beta blocker"
+  ],
+  "answer": 1,
+  "reason": "IV magnesium is first line even when magnesium is normal; correct potassium and stop QT-prolonging drugs.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "25 Tachyarrhythmias",
+  "q": "A patient in pre-excited AF with a wide irregular tachycardia should NOT receive:",
+  "options": [
+   "DC cardioversion",
+   "Procainamide",
+   "Ibutilide",
+   "AV nodal blockers such as verapamil",
+   "Magnesium if torsade"
+  ],
+  "answer": 3,
+  "reason": "AV nodal blockers can accelerate conduction down the accessory pathway and precipitate VF.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "25 Tachyarrhythmias",
+  "q": "Which score guides anticoagulation in atrial fibrillation?",
+  "options": [
+   "GRACE",
+   "HAS-BLED alone",
+   "CHA2DS2-VA",
+   "Killip",
+   "Wells"
+  ],
+  "answer": 2,
+  "reason": "CHA2DS2-VA >=2 indicates anticoagulation; HAS-BLED guides bleeding risk but does not withhold treatment.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "25 Tachyarrhythmias",
+  "q": "Which patient with atrial fibrillation must receive warfarin rather than a DOAC?",
+  "options": [
+   "Age 80 with hypertension",
+   "Moderate-to-severe mitral stenosis",
+   "Diabetes with prior MI",
+   "Heart failure with LVEF 30%",
+   "Prior stroke"
+  ],
+  "answer": 1,
+  "reason": "Mechanical valves and moderate-severe mitral stenosis require warfarin only.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "25 Tachyarrhythmias",
+  "q": "What is the difference between cardioversion and defibrillation?",
+  "options": [
+   "Cardioversion is unsynchronised and used in VF",
+   "Cardioversion is synchronised to the QRS and used when a pulse is present",
+   "Defibrillation is synchronised and used for AF",
+   "Both are synchronised",
+   "Defibrillation is low energy"
+  ],
+  "answer": 1,
+  "reason": "Synchronised cardioversion for patients with a pulse; unsynchronised defibrillation for VF/pulseless VT.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "25 Tachyarrhythmias",
+  "q": "A patient with AF of 3 days' duration needs elective cardioversion. What is required first?",
+  "options": [
+   "Nothing, proceed immediately",
+   "Three weeks of anticoagulation or TOE to exclude LA thrombus, continuing anticoagulation at least 4 weeks after",
+   "Aspirin for one week",
+   "Beta blocker for 48 hours",
+   "Digoxin loading"
+  ],
+  "answer": 1,
+  "reason": "AF over 24 hours requires 3 weeks of anticoagulation or TOE before cardioversion, then 4 weeks after.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "26 Bradyarrhythmias",
+  "q": "An ECG shows progressive lengthening of the PR interval until a P wave is not conducted, then the cycle repeats. What is the diagnosis and site?",
+  "options": [
+   "Mobitz II, below the AV node",
+   "Mobitz I (Wenckebach), AV node",
+   "Complete heart block, His bundle",
+   "First-degree block, AV node",
+   "2:1 block, bundle branches"
+  ],
+  "answer": 1,
+  "reason": "PR lengthening until a dropped beat is Mobitz I, located in the AV node.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "26 Bradyarrhythmias",
+  "q": "A 72-year-old has dizzy spells; ECG shows a constant PR with sudden non-conducted P waves and a wide QRS, with normal electrolytes and no rate-slowing drugs. What is the correct management?",
+  "options": [
+   "No treatment needed",
+   "Oral atropine long term",
+   "Permanent pacemaker, even if symptoms settle",
+   "Start a beta blocker",
+   "Repeat ECG in one year"
+  ],
+  "answer": 2,
+  "reason": "Mobitz II (especially with wide QRS) needs a permanent pacemaker regardless of symptoms.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "26 Bradyarrhythmias",
+  "q": "Which AV block shows no relationship between P waves and QRS complexes?",
+  "options": [
+   "First degree",
+   "Mobitz I",
+   "Mobitz II",
+   "Third degree (complete)",
+   "2:1 block"
+  ],
+  "answer": 3,
+  "reason": "Complete heart block causes AV dissociation with independent atrial and ventricular rhythms.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "26 Bradyarrhythmias",
+  "q": "What is the first drug in the acute management of symptomatic bradycardia with adverse features?",
+  "options": [
+   "IV atropine 1 mg",
+   "IV adenosine",
+   "IV amiodarone",
+   "IV verapamil",
+   "Oral digoxin"
+  ],
+  "answer": 0,
+  "reason": "IV atropine 1 mg repeated every 3-5 minutes to a maximum of 3 mg.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "26 Bradyarrhythmias",
+  "q": "Which finding is NOT an adverse feature requiring immediate treatment of bradycardia?",
+  "options": [
+   "Shock",
+   "Syncope",
+   "Heart failure",
+   "Ischaemia",
+   "Heart rate of 55 bpm in an asymptomatic athlete"
+  ],
+  "answer": 4,
+  "reason": "Asymptomatic sinus bradycardia in an athlete needs no treatment.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "26 Bradyarrhythmias",
+  "q": "In a 2:1 AV block, which feature helps decide whether pacing is likely needed?",
+  "options": [
+   "The PR interval of conducted beats",
+   "A narrow QRS suggests nodal block while a wide QRS suggests infranodal block",
+   "The presence of sinus arrhythmia",
+   "The P wave amplitude",
+   "The QT interval"
+  ],
+  "answer": 1,
+  "reason": "QRS width hints at the level of block in 2:1 block, where Mobitz type cannot be determined.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "26 Bradyarrhythmias",
+  "q": "A junctional escape rhythm typically shows:",
+  "options": [
+   "Wide QRS at 20-40 bpm with no P waves",
+   "Narrow QRS at 40-60 bpm with absent or inverted P waves",
+   "Narrow QRS at 100 bpm with P waves",
+   "Wide QRS at 60-100 bpm",
+   "Saw-tooth waves"
+  ],
+  "answer": 1,
+  "reason": "AV nodal escape gives a narrow complex at 40-60 bpm without normal P waves.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "26 Bradyarrhythmias",
+  "q": "Which ECG pattern is characteristic of sick sinus syndrome?",
+  "options": [
+   "Fixed long PR interval",
+   "Alternating bradycardia and tachycardia with pauses",
+   "Saw-tooth flutter waves",
+   "Delta waves",
+   "Concordant wide complexes"
+  ],
+  "answer": 1,
+  "reason": "Brady-tachy syndrome, sinus pauses and inappropriate bradycardia are typical of SSS.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "26 Bradyarrhythmias",
+  "q": "Which drug class is a common reversible cause of bradycardia and AV block?",
+  "options": [
+   "Thiazide diuretics",
+   "Beta blockers and non-dihydropyridine calcium channel blockers",
+   "ACE inhibitors",
+   "Statins",
+   "Proton pump inhibitors"
+  ],
+  "answer": 1,
+  "reason": "Beta blockers, verapamil/diltiazem, digoxin and amiodarone are classic culprits.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "26 Bradyarrhythmias",
+  "q": "A patient with complete heart block has a wide QRS escape at 30 bpm and is hypotensive. Which sequence is correct?",
+  "options": [
+   "Atropine, then transcutaneous pacing, then transvenous pacing",
+   "Adenosine then cardioversion",
+   "Amiodarone infusion",
+   "Observation only",
+   "Oral beta blocker"
+  ],
+  "answer": 0,
+  "reason": "Adverse features require atropine, then pacing (transcutaneous then transvenous) and a permanent device later.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "27 Abnormal ECG",
+  "q": "An ECG shows a QRS of 0.14 s with a broad notched R wave in leads I, aVL and V6 and a deep QS in V1. What is the diagnosis?",
+  "options": [
+   "Right bundle branch block",
+   "Left bundle branch block",
+   "Left ventricular hypertrophy",
+   "Ventricular tachycardia",
+   "Wolff-Parkinson-White"
+  ],
+  "answer": 1,
+  "reason": "Broad notched R in lateral leads with QS in V1 is LBBB.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "27 Abnormal ECG",
+  "q": "Which criteria suggest left ventricular hypertrophy on the ECG?",
+  "options": [
+   "S in V1 plus R in V5 or V6 greater than 35 mm",
+   "R in V1 greater than S in V1",
+   "PR longer than 0.2 s",
+   "QRS 0.10 s",
+   "P mitrale"
+  ],
+  "answer": 0,
+  "reason": "S(V1)+R(V5/V6) >35 mm, or R in aVL >13 mm, indicate LVH.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "27 Abnormal ECG",
+  "q": "Which finding indicates right ventricular hypertrophy?",
+  "options": [
+   "R/S ratio greater than 1 in V1 with a deep S in V6",
+   "Deep S in V1 with tall R in V6",
+   "Bifid P in lead II",
+   "Q waves in V5-V6",
+   "Prolonged QT"
+  ],
+  "answer": 0,
+  "reason": "Tall R in V1 with R/S >1 and deep S in V6 indicate RVH.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "27 Abnormal ECG",
+  "q": "A P wave in lead II is wide and bifid, and biphasic in V1 with a deep terminal negative component. What does it indicate?",
+  "options": [
+   "Right atrial enlargement",
+   "Left atrial enlargement",
+   "First-degree AV block",
+   "Left ventricular hypertrophy",
+   "Atrial flutter"
+  ],
+  "answer": 1,
+  "reason": "P mitrale pattern indicates left atrial enlargement.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "27 Abnormal ECG",
+  "q": "Which statement about reciprocal ST depression is correct?",
+  "options": [
+   "It is a rare finding of no value",
+   "It is a highly sensitive (about 90%) indicator of infarction",
+   "It excludes infarction",
+   "It only occurs in pericarditis",
+   "It is diagnostic of NSTEMI only"
+  ],
+  "answer": 1,
+  "reason": "Reciprocal depression is about 90% sensitive for infarction and common in inferior MI.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "27 Abnormal ECG",
+  "q": "Which is the earliest ECG sign of an acute STEMI?",
+  "options": [
+   "Hyperacute T waves",
+   "Deep Q waves",
+   "ST normalisation",
+   "T wave inversion",
+   "Pathological Q with ST depression"
+  ],
+  "answer": 0,
+  "reason": "Hyperacute T waves are the earliest sign, followed by ST elevation, T inversion, normalisation and persistent T inversion.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "27 Abnormal ECG",
+  "q": "Which cause of ST elevation is NOT an acute coronary syndrome?",
+  "options": [
+   "Anterior STEMI",
+   "Inferior STEMI",
+   "Left ventricular aneurysm",
+   "Lateral STEMI",
+   "Posterior STEMI"
+  ],
+  "answer": 2,
+  "reason": "LV aneurysm, pericarditis and early repolarisation are non-ischaemic causes of ST elevation.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "27 Abnormal ECG",
+  "q": "A patient with a prolonged QT interval starts a drug and develops polymorphic VT with twisting QRS complexes. What is the mechanism?",
+  "options": [
+   "Re-entry around a scar",
+   "Early afterdepolarisation",
+   "Enhanced automaticity",
+   "Delayed afterdepolarisation from calcium overload",
+   "AV nodal re-entry"
+  ],
+  "answer": 1,
+  "reason": "Torsade de pointes is triggered by early afterdepolarisations in the setting of a long QT.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "27 Abnormal ECG",
+  "q": "Which finding defines a pathological Q wave?",
+  "options": [
+   "Any small q in V6",
+   "Wider than 40 ms or deeper than 25% of the R wave",
+   "Deeper than 2 mm in lead III only",
+   "A q wave in aVR",
+   "Absent q waves in V5-V6"
+  ],
+  "answer": 1,
+  "reason": "Pathological Q waves are wider than 40 ms or deeper than 25% of the R wave and indicate scar.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "27 Abnormal ECG",
+  "q": "Which electrolyte abnormality classically causes ST depression and prominent U waves?",
+  "options": [
+   "Hyperkalaemia",
+   "Hypokalaemia",
+   "Hypercalcaemia",
+   "Hyponatraemia",
+   "Hypernatraemia"
+  ],
+  "answer": 1,
+  "reason": "Hypokalaemia gives ST depression, flat T waves and prominent U waves.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "28 Aortic dissection",
+  "q": "A 60-year-old hypertensive man has sudden tearing chest pain radiating to the back, a 25 mmHg blood pressure difference between arms and an early diastolic murmur. What is the diagnosis?",
+  "options": [
+   "Acute STEMI",
+   "Aortic dissection",
+   "Pulmonary embolism",
+   "Pericarditis",
+   "Pneumothorax"
+  ],
+  "answer": 1,
+  "reason": "Sudden tearing pain with interarm BP difference and AR murmur indicates aortic dissection.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "28 Aortic dissection",
+  "q": "What is the test of choice for suspected aortic dissection?",
+  "options": [
+   "Chest X-ray",
+   "Transthoracic echo",
+   "CT angiography from neck to pelvis",
+   "Troponin",
+   "Exercise ECG"
+  ],
+  "answer": 2,
+  "reason": "CT angiography is the diagnostic test of choice; echo is used if the patient is unstable.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "28 Aortic dissection",
+  "q": "Which classification determines the need for emergency surgery?",
+  "options": [
+   "Stanford type A versus B",
+   "DeBakey only",
+   "NYHA class",
+   "Killip class",
+   "CHA2DS2-VA"
+  ],
+  "answer": 0,
+  "reason": "Stanford type A (ascending aorta involved) needs emergency surgery; type B is usually medical.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "28 Aortic dissection",
+  "q": "Which drug must be given FIRST in aortic dissection?",
+  "options": [
+   "IV vasodilator alone",
+   "IV beta blocker (esmolol or labetalol)",
+   "IV thrombolytic",
+   "IV heparin",
+   "Oral ACE inhibitor"
+  ],
+  "answer": 1,
+  "reason": "Beta blockade first reduces heart rate and dP/dt; a vasodilator alone causes reflex tachycardia.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "28 Aortic dissection",
+  "q": "What are the target heart rate and systolic blood pressure in acute dissection?",
+  "options": [
+   "HR below 100, SBP below 160",
+   "HR 60 or below, SBP 100-120 mmHg",
+   "HR below 80, SBP 140-160",
+   "HR 90, SBP 130",
+   "No specific targets"
+  ],
+  "answer": 1,
+  "reason": "Targets are HR <=60 bpm and systolic BP 100-120 mmHg.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "28 Aortic dissection",
+  "q": "A patient with dissection develops inferior ST elevation. Which treatment is contraindicated?",
+  "options": [
+   "Beta blocker",
+   "Morphine",
+   "Thrombolysis",
+   "CT angiography",
+   "Surgery"
+  ],
+  "answer": 2,
+  "reason": "Thrombolysis is contraindicated in aortic dissection, which can present as inferior MI.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "28 Aortic dissection",
+  "q": "Which is the most common risk factor for aortic dissection?",
+  "options": [
+   "Hypertension",
+   "Marfan syndrome",
+   "Cocaine",
+   "Bicuspid valve",
+   "Cardiac catheterisation"
+  ],
+  "answer": 0,
+  "reason": "Hypertension is the commonest cause.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "28 Aortic dissection",
+  "q": "A complicated type B dissection with organ ischaemia should be treated with:",
+  "options": [
+   "Medical therapy only",
+   "Emergency ascending aorta replacement",
+   "Thoracic endovascular stent graft (TEVAR)",
+   "Thrombolysis",
+   "Pericardiocentesis"
+  ],
+  "answer": 2,
+  "reason": "Complicated type B is treated with TEVAR.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "28 Aortic dissection",
+  "q": "Which finding on chest X-ray may be seen in dissection?",
+  "options": [
+   "Widened mediastinum, but the film may be normal",
+   "Kerley B lines only",
+   "Calcified pericardium",
+   "Air under the diaphragm",
+   "Pleural calcification"
+  ],
+  "answer": 0,
+  "reason": "A widened mediastinum is typical but a normal film does not exclude dissection.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "28 Aortic dissection",
+  "q": "A patient with suspected dissection is too unstable for CT. What is the best bedside alternative?",
+  "options": [
+   "Transoesophageal echocardiography",
+   "Chest X-ray",
+   "Treadmill test",
+   "MRI",
+   "Troponin"
+  ],
+  "answer": 0,
+  "reason": "TOE can be done at the bedside in unstable patients; MRI is for follow-up.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "29 Hypertension",
+  "q": "A 45-year-old has an office BP of 150/95 mmHg on one reading. What is the correct next step?",
+  "options": [
+   "Start three drugs immediately",
+   "Confirm with home or ambulatory BP monitoring",
+   "Diagnose hypertensive emergency",
+   "Do nothing",
+   "Start intravenous therapy"
+  ],
+  "answer": 1,
+  "reason": "Hypertension must be confirmed with out-of-office measurement or repeated visits.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "29 Hypertension",
+  "q": "According to ESC 2024, hypertension is defined as office BP:",
+  "options": [
+   "140/90 mmHg or more",
+   "130/80 mmHg or more",
+   "120/70 mmHg or more",
+   "160/100 mmHg or more",
+   "150/95 mmHg or more"
+  ],
+  "answer": 0,
+  "reason": "Hypertension is office SBP >=140 and/or DBP >=90; 120-139/70-89 is elevated BP.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "29 Hypertension",
+  "q": "Which home and 24-hour ambulatory thresholds confirm hypertension?",
+  "options": [
+   "Home 140/90 and ABPM 140/90",
+   "Home 135/85 and ABPM 130/80",
+   "Home 130/80 and ABPM 125/75",
+   "Home 150/95 and ABPM 145/90",
+   "Home 120/70 and ABPM 120/70"
+  ],
+  "answer": 1,
+  "reason": "Home >=135/85 and 24-hour ABPM >=130/80 mmHg.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "29 Hypertension",
+  "q": "Which is the most common endocrine cause of secondary hypertension?",
+  "options": [
+   "Pheochromocytoma",
+   "Primary aldosteronism",
+   "Cushing disease",
+   "Hyperthyroidism",
+   "Acromegaly"
+  ],
+  "answer": 1,
+  "reason": "Primary aldosteronism is the commonest endocrine cause; renal disease is the commonest overall cause of secondary hypertension.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "29 Hypertension",
+  "q": "What is the first-step pharmacological strategy in ESC 2024?",
+  "options": [
+   "Monotherapy with a beta blocker",
+   "A single pill combining ACE inhibitor or ARB with a calcium channel blocker or thiazide-like diuretic",
+   "Three drugs at once",
+   "Alpha blocker first",
+   "Spironolactone first"
+  ],
+  "answer": 1,
+  "reason": "Step 1 is dual therapy in one pill; step 3 adds spironolactone.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "29 Hypertension",
+  "q": "Which drug is the preferred fourth-line agent in resistant hypertension?",
+  "options": [
+   "Spironolactone",
+   "Furosemide",
+   "Doxazosin",
+   "Hydralazine",
+   "Clonidine"
+  ],
+  "answer": 0,
+  "reason": "Spironolactone is the preferred fourth drug in resistant hypertension.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "29 Hypertension",
+  "q": "A 32-year-old pregnant woman has hypertension. Which drugs are safe?",
+  "options": [
+   "Enalapril and losartan",
+   "Methyldopa, labetalol and nifedipine",
+   "Spironolactone and ramipril",
+   "Atenolol and valsartan",
+   "Aliskiren"
+  ],
+  "answer": 1,
+  "reason": "Methyldopa, labetalol and nifedipine are safe; ACE inhibitors and ARBs are contraindicated in pregnancy.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "29 Hypertension",
+  "q": "A patient has BP 200/120 with acute pulmonary oedema and confusion. What is the diagnosis and management?",
+  "options": [
+   "Hypertensive urgency, oral therapy and early review",
+   "Hypertensive emergency, ICU with intravenous therapy and controlled BP lowering",
+   "White coat hypertension",
+   "Normal variant",
+   "Start a DOAC"
+  ],
+  "answer": 1,
+  "reason": "Severe BP with acute organ damage is an emergency needing ICU and IV therapy.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "29 Hypertension",
+  "q": "Which is true about hypertensive urgency?",
+  "options": [
+   "It requires immediate IV therapy",
+   "It is severe BP without acute organ damage; use oral treatment and early review",
+   "It always needs ICU admission",
+   "It requires a 25% BP drop within an hour",
+   "It is defined by a diastolic above 110 only"
+  ],
+  "answer": 1,
+  "reason": "Urgency has no acute organ damage; avoid rapid lowering.",
+  "source": "generated",
+  "file": ""
+ },
+ {
+  "lecture": "29 Hypertension",
+  "q": "How much does every 10 mmHg fall in systolic pressure reduce stroke risk?",
+  "options": [
+   "About 5%",
+   "About 10%",
+   "About 27%",
+   "About 50%",
+   "No reduction"
+  ],
+  "answer": 2,
+  "reason": "A 10 mmHg reduction lowers stroke by about 27%, heart failure by 28% and all-cause death by 13%.",
+  "source": "generated",
+  "file": ""
  }
 ]
