@@ -108,7 +108,13 @@
 
   /* mixed Arabic/English: isolate Latin runs so the line reads correctly */
   function hasArabic(x) { return /[\u0600-\u06FF]/.test(x); }
-  function dirAttr(x) { return hasArabic(x) ? 'rtl' : 'ltr'; }
+  function dirAttr(x) {
+    var t = String(x == null ? '' : x);
+    var ar = (t.match(/[\u0600-\u06FF]/g) || []).length;
+    var la = (t.match(/[A-Za-z]/g) || []).length;
+    if (!ar) return 'ltr';
+    return la > ar ? 'ltr' : 'rtl';
+  }
 
   function isolateLatin(escaped) {
     return escaped.split(/(<[^>]+>)/).map(function (seg) {
