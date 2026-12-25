@@ -43,7 +43,7 @@
   function words(s) { return norm(s).split(' ').filter(function (w) { return w.length > 2; }); }
 
   /* ---------- data ---------- */
-  var DATA = null, ALL = [], LEC = {}, BYN = {};
+  var DATA = null, ALL = [], SHORT = [], LEC = {}, BYN = {};
   var S = { source: stored(SKEY) || 'all', count: stored(CKEY) || '20' };
   var Q = null; /* active quiz */
 
@@ -68,6 +68,7 @@
   }
 
   function load() {
+    fetch('exam-short.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : []; }).then(function (d) { SHORT = d || []; }).catch(function () { SHORT = []; });
     return fetch('branches.json', { cache: 'no-cache' })
       .then(function (r) { if (!r.ok) throw new Error('branches'); return r.json(); })
       .then(function (d) {
@@ -211,6 +212,7 @@
       '<div class="start-row">' +
       '<button class="primary" id="startMixed">Start a mixed quiz</button>' +
       '<button class="ghost" id="startRandom">Random 10</button>' +
+      '<a class="ghost examlink" href="#/exam">Comprehensive exam \u00b7 30 MCQ + 5 short</a>' +
       '</div>' +
       '<div class="setting"><span class="lab">Questions</span><div class="seg" id="segSource">' +
       segBtn('all', 'All', S.source) + segBtn('doctor', 'Doctors\u2019 files only', S.source) +
@@ -312,14 +314,11 @@
       html += '<section class="block"><h2>Hot points</h2><ul class="hot">' +
         l.hot.map(function (h) { return '<li dir="' + dirAttr(h) + '">' + rich(h) + '</li>'; }).join('') + '</ul></section>';
     }
-    if (l.notesMd) {
-      html += '<section class="block"><h2>Notes</h2><div class="notes" dir="auto">' + mdToHtml(l.notesMd) + '</div></section>';
-    } else if (l.notes && l.notes.length) {
-      html += '<section class="block"><h2>Notes</h2><div class="notes" dir="auto">' + l.notes.map(block).join('') + '</div></section>';
-    } else {
-      html += '<section class="block"><h2>Notes</h2><div class="pending">' + (l.pdf ? 'The full notes are in the PDF below. A short in-page version is being written.' : 'Notes for this lecture are still being written. The quiz is ready.') + '</div></section>';
+    if (l.pdf) {
+      html += '<section class="block"><a class="pdflink" href="' + esc(l.pdf) + '" target="_blank" rel="noopener">Open the lecture PDF</a></section>';
+    } else if (!(l.hot && l.hot.length)) {
+      html += '<section class="block"><div class="pending">Notes for this lecture are in the doctors\u2019 files. The quiz is ready.</div></section>';
     }
-    if (l.pdf) html += '<section class="block"><a class="pdflink" href="' + esc(l.pdf) + '" target="_blank" rel="noopener">Open the lecture PDF</a></section>';
 
     html += '<nav class="pager">' +
       (prev ? '<a href="#/l/' + prev.n + '">\u2190 Previous<b>' + esc(prev.title) + '</b></a>' : '<span></span>') +
@@ -432,10 +431,12 @@
         return '<li><b>Q' + n + '</b> ' + esc(t.length > 120 ? t.slice(0, 120) + '\u2026' : t) + '</li>';
       }).join('') + '</ol></div>';
     }
+    if (Q.mode === 'exam') html += examShortHtml();
     html += '</div>';
     app.innerHTML = html; bindTop();
+    if (Q.mode === 'exam') bindShort();
     document.getElementById('review').addEventListener('click', function () { go('#/review'); });
-    document.getElementById('retry').addEventListener('click', function () { startQuiz(Q.mode, Q.id); });
+    document.getElementById('retry').addEventListener('click', function () { if (Q.mode === 'exam') return startExam(); startQuiz(Q.mode, Q.id); });
     var rw = document.getElementById('retryWrong');
     if (rw) rw.addEventListener('click', function () {
       var wrong = Q.pool.filter(function (q, k) { return Q.answers[k] !== q.answer; });
@@ -463,6 +464,37 @@
   }
 
   /* ---------- routing ---------- */
+
+  /* ---------- comprehensive exam ---------- */
+  function examMcqCount() { return Math.min(30, ALL.length); }
+  function startExam() {
+    var pool = shuffle(ALL.slice()).slice(0, examMcqCount());
+    if (!pool.length) { app.innerHTML = topbar() + '<a class="back" href="#/">\u2190 Home</a><div class="pending">The question bank is still loading.</div>'; bindTop(); return; }
+    Q = { mode: 'exam', id: 'all', pool: pool, i: 0, answers: new Array(pool.length).fill(null), label: 'Comprehensive exam' };
+    renderQuestion();
+  }
+  function examShortHtml() {
+    if (!SHORT || !SHORT.length) return '';
+    var h = '<section class="block short"><h2>Short answer \u00b7 ' + SHORT.length + ' questions</h2>' +
+      '<p class="hint">Answer each one in your own words first, then open the key points.</p>';
+    SHORT.forEach(function (s, k) {
+      h += '<div class="sq"><p class="sq-q" dir="' + dirAttr(s.q) + '"><b>' + (k + 1) + '.</b> ' + esc(s.q) + '</p>' +
+        '<button class="ghost toggle" data-k="' + k + '">Show key points</button>' +
+        '<ul class="keys" id="keys' + k + '" hidden>' + (s.points || []).map(function (pt) { return '<li dir="' + dirAttr(pt) + '">' + rich(pt) + '</li>'; }).join('') + '</ul></div>';
+    });
+    return h + '</section>';
+  }
+  function bindShort() {
+    Array.prototype.forEach.call(document.querySelectorAll('.toggle'), function (btn) {
+      btn.addEventListener('click', function () {
+        var k = btn.getAttribute('data-k'), ul = document.getElementById('keys' + k);
+        if (!ul) return;
+        ul.hidden = !ul.hidden;
+        btn.textContent = ul.hidden ? 'Show key points' : 'Hide key points';
+      });
+    });
+  }
+
   function go(h) { if (location.hash === h) route(); else location.hash = h; }
   function route() {
     if (!DATA) return;
@@ -472,6 +504,7 @@
     if (parts[0] === 'b') return renderBranch(parts[1]);
     if (parts[0] === 'quiz') return startQuiz(parts[1] || 'all', parts[2] || 'all');
     if (parts[0] === 'review') return renderReview();
+    if (parts[0] === 'exam') return startExam();
     return renderHub();
   }
 
