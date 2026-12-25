@@ -41,9 +41,17 @@
       .replace(/\s+/g, ' ').trim();
   }
   function words(s) { return norm(s).split(' ').filter(function (w) { return w.length > 2; }); }
+  /* stable id for a question: branch + 32-bit FNV-1a of lecture and text.
+     Saved progress is keyed on this, so it must not change between loads. */
+  function hash32(s) {
+    var h = 2166136261;
+    for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); }
+    return (h >>> 0).toString(36);
+  }
+  function qidFor(branch, lecture, text) { return branch + '-' + hash32(String(lecture || '') + '|' + String(text || '')); }
 
   /* ---------- data ---------- */
-  var DATA = null, ALL = [], SHORT = [], LEC = {}, BYN = {};
+  var DATA = null, ALL = [], SHORT = [], LEC = {}, BYN = {}, BYQID = {}, DONE = {};
   var S = { source: stored(SKEY) || 'all', count: stored(CKEY) || '20' };
   var Q = null; /* active quiz */
 
@@ -98,7 +106,10 @@
               source: (q.source || 'generated').toLowerCase(),
               file: q.file || ''
             };
-            return (out.q && out.options.length >= 2 && out.answer >= 0) ? out : null;
+            if (!(out.q && out.options.length >= 2 && out.answer >= 0)) return null;
+            out.qid = qidFor(b.id, out.lecture, out.q);
+            BYQID[out.qid] = out;
+            return out;
           }).filter(Boolean);
         });
         ALL = [];
@@ -223,6 +234,13 @@
       '<div class="legend"><span><i class="dot doc"></i>from the doctors\u2019 files</span><span><i class="dot gen"></i>generated</span>' + (docN ? '<span>' + docN + ' doctor questions</span>' : '') + '</div>' +
       '</section>';
 
+    html += '<section class="start acct"><div class="acct-line" id="acctLine">Checking your account\u2026</div>' +
+      '<div class="start-row">' +
+      '<a class="primary" href="#/today">Today\u2019s questions</a>' +
+      '<a class="ghost" href="#/progress">Progress</a>' +
+      '<a class="ghost" href="#/account">Account</a>' +
+      '</div></section>';
+
     html += '<div class="search"><input id="find" type="search" placeholder="Find a lecture" autocomplete="off" enterkeyhint="search"></div>';
 
     DATA.branches.forEach(function (b) {
@@ -243,6 +261,7 @@
 
     app.innerHTML = html;
     bindTop();
+    fillAccountLine();
 
     document.getElementById('startMixed').addEventListener('click', function () { go('#/quiz/all/all'); });
     document.getElementById('startRandom').addEventListener('click', function () { S.count = '10'; store(CKEY, '10'); go('#/quiz/all/all'); });
@@ -320,11 +339,24 @@
       html += '<section class="block"><div class="pending">Notes for this lecture are in the doctors\u2019 files. The quiz is ready.</div></section>';
     }
 
+    html += '<section class="block"><button class="ghost" id="lecDone" type="button">' +
+      (DONE[l.n] ? '\u2713 Marked as done \u00b7 tap to undo' : 'Mark this lecture as done') + '</button>' +
+      '<p class="hint">Lectures you mark done feed \u201cToday\u2019s questions\u201d.</p></section>';
+
     html += '<nav class="pager">' +
       (prev ? '<a href="#/l/' + prev.n + '">\u2190 Previous<b>' + esc(prev.title) + '</b></a>' : '<span></span>') +
       (next ? '<a href="#/l/' + next.n + '" style="text-align:right">Next \u2192<b>' + esc(next.title) + '</b></a>' : '<span></span>') +
       '</nav>';
     app.innerHTML = html; bindTop();
+
+    var ld = document.getElementById('lecDone');
+    if (ld) ld.addEventListener('click', function () {
+      if (!window.EH || !window.EH.signedIn()) { go('#/account'); return; }
+      var was = !!DONE[l.n];
+      if (was) { delete DONE[l.n]; } else { DONE[l.n] = 1; }
+      ld.textContent = was ? 'Mark this lecture as done' : '\u2713 Marked as done \u00b7 tap to undo';
+      window.EH.setLectureDone(l.n, !was).catch(function () {});
+    });
   }
   function block(x) {
     if (typeof x === 'string') return '<p>' + esc(x) + '</p>';
@@ -395,8 +427,20 @@
     var q = Q.pool[Q.i];
     if (Q.answers[Q.i] !== null) return;
     Q.answers[Q.i] = k;
+    recordAnswer(q, k);
     reveal(q, k, false);
     var sc = document.querySelector('.qbar-score b'); if (sc) sc.textContent = score();
+  }
+
+  function recordAnswer(q, picked) {
+    try {
+      if (!window.EH || !q || !q.qid) return;
+      window.EH.recordAttempt({
+        qid: q.qid, lecture: q.lec, branch: q.branch,
+        correct: picked === q.answer,
+        mode: Q.mode === 'exam' ? 'exam' : (Q.mode === 'today' ? 'today' : 'quiz')
+      });
+    } catch (e) {}
   }
 
   function reveal(q, picked, replay) {
@@ -421,6 +465,7 @@
     Q.pool.forEach(function (q, k) { if (Q.answers[k] !== q.answer) missed.push(k + 1); });
     var html = topbar() + '<div class="result"><div class="pct">' + pct + '%</div>' +
       '<p class="rline">' + right + ' of ' + total + ' correct</p>' +
+      '<p class="rline" id="examSaved" hidden></p>' +
       '<div class="rbtns"><button class="primary" id="review">Review answers</button>' +
       '<button class="ghost" id="retry">Retry</button>' +
       (missed.length ? '<button class="ghost" id="retryWrong">Retry the ' + missed.length + ' missed</button>' : '') +
@@ -435,6 +480,7 @@
     html += '</div>';
     app.innerHTML = html; bindTop();
     if (Q.mode === 'exam') bindShort();
+    if (Q.mode === 'exam') saveExamResult(total, right);
     document.getElementById('review').addEventListener('click', function () { go('#/review'); });
     document.getElementById('retry').addEventListener('click', function () { if (Q.mode === 'exam') return startExam(); startQuiz(Q.mode, Q.id); });
     var rw = document.getElementById('retryWrong');
@@ -461,6 +507,266 @@
         (q.file ? '<div class="src">Source file: ' + esc(q.file) + '</div>' : '') + '</div>';
     });
     app.innerHTML = html; bindTop();
+  }
+
+
+  /* ---------- account ---------- */
+  function saveExamResult(total, right) {
+    var note = document.getElementById('examSaved');
+    if (!window.EH || !window.EH.configured) return;
+    if (!window.EH.signedIn()) {
+      if (note) { note.hidden = false; note.innerHTML = '<a href="#/account">Sign in</a> to keep this result.'; }
+      return;
+    }
+    window.EH.saveExam({ kind: 'exam', label: 'Comprehensive exam', total: total, correct: right }).then(function (r) {
+      if (!note) return;
+      note.hidden = false;
+      note.textContent = r && r.saved ? 'Saved to your account.' : 'Could not save this result.';
+    });
+  }
+
+  function fillAccountLine() {
+    var el = document.getElementById('acctLine');
+    if (!el) return;
+    if (!window.EH || !window.EH.configured) { el.textContent = 'Accounts need a connection. Everything else works offline as before.'; return; }
+    window.EH.ready().then(function (u) {
+      if (!el.parentNode) return;
+      if (!u) { el.innerHTML = '<b>Sign in</b> to save what you answer and get a daily set of questions.'; return; }
+      el.innerHTML = 'Signed in as <b>' + esc(u.email || '') + '</b>';
+      return window.EH.loadProgress().then(function (p) {
+        if (!el.parentNode) return;
+        var due = 0, now = Date.now();
+        Object.keys(p.srs || {}).forEach(function (k) { var s = p.srs[k]; if (s && s.due && new Date(s.due).getTime() <= now) due++; });
+        el.innerHTML = 'Signed in as <b>' + esc(u.email || '') + '</b> \u00b7 ' + due + ' to review \u00b7 ' + (p.lectures || []).length + ' lectures done';
+      });
+    }).catch(function () {});
+  }
+
+  function authMsg(id, text, kind) {
+    var el = document.getElementById(id);
+    if (!el) return;
+    el.textContent = text || '';
+    el.className = 'msg' + (kind ? ' ' + kind : '');
+  }
+  function friendlyAuthError(e) {
+    var m = (e && e.message) || 'Something went wrong.';
+    if (/Invalid login credentials/i.test(m)) return 'Wrong email or password.';
+    if (/already registered|already been registered/i.test(m)) return 'That email already has an account. Sign in instead.';
+    if (/Password should be at least/i.test(m)) return 'The password is too short (at least 6 characters).';
+    if (/valid email/i.test(m)) return 'That does not look like an email address.';
+    if (/rate limit|too many/i.test(m)) return 'Too many tries. Wait a minute and try again.';
+    return m;
+  }
+
+  function renderAccount() {
+    var head = topbar() + '<a class="back" href="#/">\u2190 Home</a><h1 class="lecture-h">Account</h1>';
+    app.innerHTML = head + '<div class="pending">Checking\u2026</div>';
+    bindTop();
+    if (!window.EH || !window.EH.configured) {
+      app.innerHTML = head + '<div class="pending">Accounts need a connection. The quizzes work without one.</div>';
+      bindTop();
+      return;
+    }
+    window.EH.ready().then(function (u) {
+      if (u) {
+        app.innerHTML = head +
+          '<section class="block"><p>Signed in as <b>' + esc(u.email || '') + '</b></p>' +
+          '<p class="hint">Every answer you give on this device is saved to this account, and the questions you get wrong come back at 1 day, 3 days, then a week.</p>' +
+          '<div class="actions"><a class="primary" href="#/today">Today\u2019s questions</a><a class="ghost" href="#/progress">Progress</a></div>' +
+          '<button class="ghost" id="signOut" type="button">Sign out</button></section>';
+        bindTop();
+        document.getElementById('signOut').addEventListener('click', function () {
+          window.EH.signOut().then(function () { go('#/account'); });
+        });
+        return;
+      }
+      app.innerHTML = head +
+        '<form class="block" id="formIn" autocomplete="on"><h2>Sign in</h2>' +
+        '<label class="fld">Email<input id="inEmail" name="email" type="email" inputmode="email" autocomplete="username" autocapitalize="none" spellcheck="false" required></label>' +
+        '<label class="fld">Password<input id="inPass" name="password" type="password" autocomplete="current-password" required></label>' +
+        '<div class="actions"><button class="primary" id="btnIn" type="submit">Sign in</button></div>' +
+        '<p class="msg" id="msg1"></p>' +
+        '<p class="hint"><a href="#/reset" id="forgot">Forgot your password?</a></p></form>' +
+        '<form class="block" id="formUp" autocomplete="on"><h2>Create your account</h2>' +
+        '<p class="hint">Pick your own email and password. Nothing is sent to anyone.</p>' +
+        '<label class="fld">Email<input id="upEmail" name="email" type="email" inputmode="email" autocomplete="username" autocapitalize="none" spellcheck="false" required></label>' +
+        '<label class="fld">Password (6 characters or more)<input id="upPass" name="new-password" type="password" autocomplete="new-password" minlength="6" required></label>' +
+        '<div class="actions"><button class="primary" id="btnUp" type="submit">Create account</button></div>' +
+        '<p class="msg" id="msg2"></p></form>';
+      bindTop();
+
+      document.getElementById('formIn').addEventListener('submit', function (ev) {
+        ev.preventDefault();
+        var email = (document.getElementById('inEmail').value || '').trim();
+        var pass = document.getElementById('inPass').value || '';
+        if (!email || !pass) { authMsg('msg1', 'Type your email and password.', 'bad'); return; }
+        authMsg('msg1', 'Signing in\u2026');
+        window.EH.signIn(email, pass).then(function () { go('#/'); }).catch(function (e) {
+          authMsg('msg1', friendlyAuthError(e), 'bad');
+        });
+      });
+      document.getElementById('formUp').addEventListener('submit', function (ev) {
+        ev.preventDefault();
+        var email = (document.getElementById('upEmail').value || '').trim();
+        var pass = document.getElementById('upPass').value || '';
+        if (!email || !pass) { authMsg('msg2', 'Type an email and a password.', 'bad'); return; }
+        if (pass.length < 6) { authMsg('msg2', 'Use at least 6 characters.', 'bad'); return; }
+        authMsg('msg2', 'Creating\u2026');
+        window.EH.signUp(email, pass).then(function (r) {
+          if (r && r.session) { go('#/'); return; }
+          authMsg('msg2', 'Account created. Check your email to confirm it, then sign in.', 'ok');
+        }).catch(function (e) { authMsg('msg2', friendlyAuthError(e), 'bad'); });
+      });
+      var f = document.getElementById('forgot');
+      if (f) f.addEventListener('click', function (ev) {
+        ev.preventDefault();
+        var email = (document.getElementById('inEmail').value || '').trim();
+        if (!email) { authMsg('msg1', 'Type your email first, then tap the link.', 'bad'); return; }
+        window.EH.resetPassword(email).then(function () { authMsg('msg1', 'Sent. Open the link in your email to set a new password.', 'ok'); })
+          .catch(function (e) { authMsg('msg1', friendlyAuthError(e), 'bad'); });
+      });
+    }).catch(function () {
+      app.innerHTML = head + '<div class="pending">Could not reach the account service.</div>';
+      bindTop();
+    });
+  }
+
+  /* ---------- today ---------- */
+  function buildToday(p) {
+    var now = Date.now(), due = [], seen = {};
+    Object.keys(p.srs || {}).forEach(function (qid) {
+      var s = p.srs[qid];
+      if (!s || !s.due || new Date(s.due).getTime() > now) return;
+      var q = BYQID[qid];
+      if (q) { due.push(q); seen[qid] = 1; }
+    });
+    due.sort(function (a, b) { return new Date(p.srs[a.qid].due) - new Date(p.srs[b.qid].due); });
+    due = due.slice(0, 12);
+
+    var learned = (p.lectures && p.lectures.length) ? p.lectures : null;
+    var fresh = ALL.filter(function (q) {
+      if (seen[q.qid]) return false;
+      return learned ? learned.indexOf(q.lec) >= 0 : true;
+    });
+    shuffle(fresh);
+
+    var out = due.slice();
+    for (var i = 0; i < fresh.length && out.length < 20; i++) out.push(fresh[i]);
+    if (out.length < 20) {
+      var extra = ALL.filter(function (q) { return !seen[q.qid] && out.indexOf(q) < 0; });
+      shuffle(extra);
+      for (var j = 0; j < extra.length && out.length < 20; j++) out.push(extra[j]);
+    }
+    return out;
+  }
+
+  function renderToday() {
+    var head = topbar() + '<a class="back" href="#/">\u2190 Home</a><h1 class="lecture-h">Today\u2019s questions</h1>';
+    app.innerHTML = head + '<div class="pending" id="todayMsg">Building today\u2019s set\u2026</div>';
+    bindTop();
+    if (!window.EH || !window.EH.configured) {
+      document.getElementById('todayMsg').textContent = 'This needs a connection. The quizzes below work offline.';
+      return;
+    }
+    window.EH.loadProgress().then(function (p) {
+      if (!p.signed) {
+        app.innerHTML = head + '<div class="pending">Sign in to get your daily set. <a href="#/account">Sign in or create an account</a></div>';
+        bindTop();
+        return;
+      }
+      DONE = {};
+      (p.lectures || []).forEach(function (n) { DONE[n] = 1; });
+      var pool = buildToday(p);
+      if (!pool.length) {
+        app.innerHTML = head + '<div class="pending">Nothing to show yet. Answer a few questions first and they will come back here.</div>';
+        bindTop();
+        return;
+      }
+      var dueCount = 0, now = Date.now();
+      Object.keys(p.srs || {}).forEach(function (k) { var s = p.srs[k]; if (s && s.due && new Date(s.due).getTime() <= now) dueCount++; });
+      Q = {
+        mode: 'today', id: 'today', pool: pool, i: 0,
+        answers: new Array(pool.length).fill(null),
+        label: 'Today\u2019s questions'
+      };
+      renderQuestion();
+    }).catch(function () {
+      var m = document.getElementById('todayMsg');
+      if (m) m.textContent = 'Could not load your questions. Check the connection and try again.';
+    });
+  }
+
+  /* ---------- progress ---------- */
+  function stat(v, label) { return '<div class="stat"><b>' + esc(v) + '</b><span>' + esc(label) + '</span></div>'; }
+  function branchName(id) { var b = DATA.branches.filter(function (x) { return x.id === id; })[0]; return b ? b.name : id; }
+  function fmtWhen(s) {
+    try {
+      var d = new Date(s);
+      if (!s || isNaN(d.getTime())) return '';
+      return d.toLocaleDateString(undefined, { day: 'numeric', month: 'short' }) + ' \u00b7 ' +
+        d.toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit' });
+    } catch (e) { return ''; }
+  }
+
+  function renderProgress() {
+    var head = topbar() + '<a class="back" href="#/">\u2190 Home</a><h1 class="lecture-h">Progress</h1>';
+    app.innerHTML = head + '<div class="pending" id="pMsg">Loading\u2026</div>';
+    bindTop();
+    if (!window.EH || !window.EH.configured) {
+      document.getElementById('pMsg').textContent = 'Progress needs a connection.';
+      return;
+    }
+    window.EH.ready().then(function (u) {
+      if (!u) {
+        app.innerHTML = head + '<div class="pending">Sign in to see your progress. <a href="#/account">Sign in</a></div>';
+        bindTop();
+        return;
+      }
+      return Promise.all([window.EH.loadProgress(), window.EH.attemptRows(2000), window.EH.examHistory(20)]).then(function (r) {
+        var p = r[0], rows = r[1] || [], exams = r[2] || [];
+        var now = Date.now(), due = 0;
+        Object.keys(p.srs || {}).forEach(function (k) { var s = p.srs[k]; if (s && s.due && new Date(s.due).getTime() <= now) due++; });
+        var right = rows.filter(function (x) { return x.correct; }).length;
+        var acc = rows.length ? Math.round(right * 100 / rows.length) : 0;
+
+        var html = '<div class="stats">' +
+          stat(rows.length, 'answers saved') +
+          stat(acc + '%', 'correct overall') +
+          stat(due, 'due for review') +
+          stat((p.lectures || []).length, 'lectures done') +
+          stat(exams.length, 'exams taken') + '</div>';
+
+        var byBranch = {};
+        rows.forEach(function (x) {
+          if (!x.branch) return;
+          var b = byBranch[x.branch] = byBranch[x.branch] || { n: 0, ok: 0 };
+          b.n++; if (x.correct) b.ok++;
+        });
+        var keys = Object.keys(byBranch);
+        if (keys.length) {
+          html += '<section class="block"><h2>By branch</h2><div class="bars">' + keys.map(function (k) {
+            var b = byBranch[k], pc = Math.round(b.ok * 100 / b.n);
+            return '<div class="bar"><span class="lab">' + esc(branchName(k)) + '</span>' +
+              '<span class="track"><i class="fill" style="width:' + pc + '%"></i></span>' +
+              '<span class="num">' + pc + '%</span></div>';
+          }).join('') + '</div></section>';
+        }
+
+        html += '<section class="block"><h2>Exams</h2>' + (exams.length
+          ? '<ul class="hist">' + exams.map(function (e) {
+              return '<li><span class="p">' + (e.pct || 0) + '%</span><span>' + esc((e.correct || 0) + ' / ' + (e.total || 0)) + '</span>' +
+                '<span class="d">' + esc(fmtWhen(e.taken_at)) + '</span></li>';
+            }).join('') + '</ul>'
+          : '<div class="pending">No exams saved yet. <a href="#/exam">Take the comprehensive exam</a>.</div>') + '</section>';
+
+        html += '<div class="actions"><a class="primary" href="#/today">Today\u2019s questions</a><a class="ghost" href="#/exam">New exam</a></div>';
+        app.innerHTML = head + html;
+        bindTop();
+      });
+    }).catch(function () {
+      var m = document.getElementById('pMsg');
+      if (m) m.textContent = 'Could not load your progress.';
+    });
   }
 
   /* ---------- routing ---------- */
@@ -505,6 +811,9 @@
     if (parts[0] === 'quiz') return startQuiz(parts[1] || 'all', parts[2] || 'all');
     if (parts[0] === 'review') return renderReview();
     if (parts[0] === 'exam') return startExam();
+    if (parts[0] === 'today') return renderToday();
+    if (parts[0] === 'account') return renderAccount();
+    if (parts[0] === 'progress') return renderProgress();
     return renderHub();
   }
 
@@ -513,6 +822,16 @@
   load().then(function () {
     window.addEventListener('hashchange', route);
     route();
+    if (window.EH && window.EH.configured) {
+      window.EH.ready().then(function (u) {
+        if (!u) return;
+        return window.EH.loadProgress().then(function (p) {
+          DONE = {};
+          (p.lectures || []).forEach(function (n) { DONE[n] = 1; });
+          fillAccountLine();
+        });
+      }).catch(function () {});
+    }
   }).catch(function () {
     app.innerHTML = topbar() + '<div class="pending">Could not load the study data. Check the connection and reload.</div>';
     bindTop();

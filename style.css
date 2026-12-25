@@ -190,3 +190,32 @@ footer.foot{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);co
 .short .sq-q { margin: 0 0 8px; line-height: 1.65; }
 .short .keys { margin: 10px 0 0; padding-inline-start: 20px; line-height: 1.7; }
 .short .keys li { margin: 4px 0; }
+
+/* accounts, daily set, progress */
+.acct-line{font-size:14.5px;color:var(--muted);margin:0 0 12px}
+.acct-line b{color:var(--ink);font-weight:600}
+.fld{display:block;margin:0 0 12px;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.fld input{display:block;width:100%;margin-top:6px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 14px;font-size:16px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--ink);font-family:inherit}
+.fld input:focus{outline:2px solid var(--teal2);outline-offset:1px}
+.hint{font-size:13.5px;color:var(--muted);line-height:1.5;margin:10px 0 0}
+.msg{font-size:13.5px;margin:10px 0 0;color:var(--muted)}
+.msg.bad{color:var(--bad)}
+.msg.ok{color:var(--ok)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(136px,1fr));gap:10px;margin:0 0 24px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.stat b{display:block;font-size:24px;line-height:1.15;letter-spacing:-.02em;color:var(--teal2);font-variant-numeric:tabular-nums}
+.stat span{display:block;margin-top:2px;font-size:12.5px;color:var(--muted)}
+.bars{margin:0}
+.bar{display:flex;align-items:center;gap:10px;margin-bottom:9px;font-size:13.5px}
+.bar .lab{flex:0 0 104px;color:var(--muted)}
+.bar .track{flex:1 1 auto;height:8px;background:var(--soft);border-radius:6px;overflow:hidden}
+.bar .fill{display:block;height:100%;background:var(--teal2);border-radius:6px}
+.bar .num{flex:0 0 46px;text-align:right;font-variant-numeric:tabular-nums;color:var(--ink);font-weight:600}
+.hist{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow:hidden}
+.hist li{display:flex;align-items:baseline;gap:12px;padding:12px 15px;border-bottom:1px solid var(--line);font-size:14px}
+.hist li:last-child{border-bottom:0}
+.hist .p{font-weight:700;color:var(--teal2);font-variant-numeric:tabular-nums;min-width:44px}
+.hist .d{color:var(--muted);font-size:12.5px;margin-left:auto;text-align:right;white-space:nowrap}
+form.block{margin:0 0 30px}
+form.block h2{font-size:20px;letter-spacing:-.01em;margin:0 0 12px;font-weight:700}
+form.block .hint:first-of-type{margin-top:0}

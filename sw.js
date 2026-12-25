@@ -1,5 +1,5 @@
 /* Exam hub service worker — bump VERSION on every release */
-const VERSION = 'exam-v9';
+const VERSION = 'exam-v10';
 const CACHE = VERSION;
 
 const ASSETS = [
@@ -7,6 +7,8 @@ const ASSETS = [
   './index.html',
   './style.css',
   './app.js',
+  './backend.js',
+  './supabase.min.js',
   './manifest.webmanifest',
   './branches.json',
   './questions-hep.json',

@@ -50,3 +50,15 @@ The simplest way to get this right is to copy it from `git5.html` — search for
 
 Drop any `pagename.html` at the root: it is served at `/pagename`. Add a card to `index.html`.
 Pages that are not in the service worker's `ASSETS` are always loaded fresh from the network, so they never go stale.
+
+## Accounts, saved progress, and the daily set (added 2026-12-25)
+
+- `backend.js` — Supabase client and every write: email/password accounts, saved answers, spaced repetition, "lecture done" flags, exam results. It fails soft: no account, no connection, or no backend leaves the rest of the site working exactly as before.
+- `supabase.min.js` — supabase-js v2 (UMD), vendored so the offline cache still works.
+- New routes in `app.js`: `#/account` (sign up / sign in / sign out / reset), `#/today` (20 questions), `#/progress` (stats, per-branch accuracy, exam history).
+- Tables: `attempts`, `srs`, `lectures_done`, `exams`. Row level security is on for all four: `auth.uid() = user_id`, so one account can never read another's rows. Schema SQL lives in the Supabase project's SQL editor history.
+- **Question ids** are computed in the browser from branch + lecture + question text (`qidFor` in `app.js`). Editing a question's wording changes its id, so that question's saved history starts over — fine for typos, worth knowing before rewording many.
+- **Spaced repetition**: a wrong answer comes back after 1 day; each correct answer on a review moves it to 3 days, then 7, 14, 30. `#/today` shows due reviews first (max 12), then fills to 20 with questions from lectures marked done.
+- `.github/workflows/keepalive.yml` pings the database daily so the free Supabase project does not pause after a week idle.
+
+Bump `VERSION` in `sw.js` whenever you change `app.js`, `backend.js`, `supabase.min.js`, `style.css`, `index.html` or a precached data file, or phones will keep the old copy.
