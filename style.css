@@ -182,3 +182,11 @@ footer.foot{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);co
 /* alignment follows each block's own direction (Arabic right, Latin-heavy left) */
 .notes p, .notes li, .notes h3, .notes td, .notes th,
 .hot li, .notes .tbl { text-align: start; }
+
+/* comprehensive exam: short answers */
+.examlink { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
+.short .hint { color: var(--muted); font-size: 13px; margin: 0 0 14px; }
+.short .sq { border-top: 1px solid var(--line); padding: 14px 0; }
+.short .sq-q { margin: 0 0 8px; line-height: 1.65; }
+.short .keys { margin: 10px 0 0; padding-inline-start: 20px; line-height: 1.7; }
+.short .keys li { margin: 4px 0; }
