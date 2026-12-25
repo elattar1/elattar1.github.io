@@ -174,3 +174,7 @@ footer.foot{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);co
 .tbl th,.tbl td{border:1px solid var(--line);padding:7px 9px;text-align:right;vertical-align:top}
 .tbl th{background:var(--soft);font-weight:650}
 .tbl td{line-height:1.4}
+
+/* bidi: keep mixed Arabic/English lines readable */
+.notes,.hot li{unicode-bidi:plaintext;text-align:start}
+.notes bdi,.hot bdi{unicode-bidi:isolate}
