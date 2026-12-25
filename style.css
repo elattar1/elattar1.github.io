@@ -178,3 +178,7 @@ footer.foot{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);co
 /* bidi: keep mixed Arabic/English lines readable */
 .notes,.hot li{unicode-bidi:plaintext;text-align:start}
 .notes bdi,.hot bdi{unicode-bidi:isolate}
+
+/* alignment follows each block's own direction (Arabic right, Latin-heavy left) */
+.notes p, .notes li, .notes h3, .notes td, .notes th,
+.hot li, .notes .tbl { text-align: start; }
