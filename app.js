@@ -107,21 +107,35 @@
 
 
   /* mixed Arabic/English: isolate Latin runs so the line reads correctly */
+  function hasArabic(x) { return /[\u0600-\u06FF]/.test(x); }
+  function dirAttr(x) { return hasArabic(x) ? 'rtl' : 'ltr'; }
+
   function isolateLatin(escaped) {
-    return escaped.split(/(&[a-zA-Z]+;|&#\d+;)/).map(function (part, k) {
-      if (k % 2) return part;
-      return part.replace(/[A-Za-z0-9][A-Za-z0-9 \t.,:\/\-+%()'"!?]*/g, function (m, offset, whole) {
-        var trail = '';
-        var t = m.replace(/[\s.,:!?]+$/, function (x) { trail = x; return ''; });
-        if (!/[A-Za-z]/.test(t) || t.length < 2) return m;
-        var prev = offset > 0 ? whole.charAt(offset - 1) : '';
-        if (/[\u0600-\u06FF\u0640]/.test(prev)) return m;
-        return '<bdi dir="ltr">' + t + '</bdi>' + trail;
-      });
+    return escaped.split(/(<[^>]+>)/).map(function (seg) {
+      if (/^</.test(seg)) return seg;
+      return seg.split(/(&[a-zA-Z]+;|&#\d+;)/).map(function (part, k) {
+        if (k % 2) return part;
+        return part.replace(/[A-Za-z0-9][A-Za-z0-9 \t.,:\/\-+%()'"!?]*/g, function (m, offset, whole) {
+          var trail = '';
+          var t = m.replace(/[\s.,:!?]+$/, function (x) { trail = x; return ''; });
+          if (!/[A-Za-z]/.test(t) || t.length < 2) return m;
+          var prev = offset > 0 ? whole.charAt(offset - 1) : '';
+          if (/[\u0600-\u06FF\u0640]/.test(prev)) return m;
+          return '<bdi dir="ltr">' + t + '</bdi>' + trail;
+        });
+      }).join('');
     }).join('');
   }
+
   function rich(x) {
-    return isolateLatin(esc(x)).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/`(.+?)`/g, '<code>$1</code>');
+    var s = String(x == null ? '' : x).replace(/[\u00AB\u00BB\u201C\u201D\u2018\u2019"]/g, '');
+    s = esc(s);
+    // a parenthesised Latin group is one LTR unit, so its brackets never mirror
+    s = s.replace(/\(([^()]*[A-Za-z][^()]*)\)/g, '<bdi dir="ltr">($1)</bdi>');
+    s = isolateLatin(s);
+    s = s.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/`(.+?)`/g, '<code>$1</code>');
+    if (hasArabic(s)) s = s.replace(/\s+[\u2014\u2013-]\s+/g, '\u060C ');
+    return s;
   }
 
   /* ---------- tiny markdown renderer for the lecture notes ---------- */
@@ -132,7 +146,7 @@
     while (i < lines.length) {
       var line = lines[i];
       if (/^\s*$/.test(line)) { i++; continue; }
-      if (/^###\s+/.test(line)) { out.push('<h3>' + inline(line.replace(/^###\s+/, '')) + '</h3>'); i++; continue; }
+      if (/^###\s+/.test(line)) { var h = line.replace(/^###\s+/, ''); out.push('<h3 dir="' + dirAttr(h) + '">' + inline(h) + '</h3>'); i++; continue; }
       if (/^\s*\|/.test(line)) {
         var rows = [];
         while (i < lines.length && /^\s*\|/.test(lines[i])) { rows.push(lines[i].trim()); i++; }
@@ -146,18 +160,18 @@
       if (/^\s*[-*]\s+/.test(line)) {
         var items = [];
         while (i < lines.length && /^\s*[-*]\s+/.test(lines[i])) { items.push(lines[i].replace(/^\s*[-*]\s+/, '')); i++; }
-        out.push('<ul>' + items.map(function (t) { return '<li>' + inline(t) + '</li>'; }).join('') + '</ul>');
+        out.push('<ul>' + items.map(function (t) { return '<li dir="' + dirAttr(t) + '">' + inline(t) + '</li>'; }).join('') + '</ul>');
         continue;
       }
       if (/^\s*\d+[.)]\s+/.test(line)) {
         var oitems = [];
         while (i < lines.length && /^\s*\d+[.)]\s+/.test(lines[i])) { oitems.push(lines[i].replace(/^\s*\d+[.)]\s+/, '')); i++; }
-        out.push('<ol>' + oitems.map(function (t) { return '<li>' + inline(t) + '</li>'; }).join('') + '</ol>');
+        out.push('<ol>' + oitems.map(function (t) { return '<li dir="' + dirAttr(t) + '">' + inline(t) + '</li>'; }).join('') + '</ol>');
         continue;
       }
       var para = [];
       while (i < lines.length && !/^\s*$/.test(lines[i]) && !/^\s*(#|\||[-*]\s|\d+[.)]\s)/.test(lines[i])) { para.push(lines[i]); i++; }
-      out.push('<p>' + inline(para.join(' ')) + '</p>');
+      var ptxt = para.join(' '); out.push('<p dir="' + dirAttr(ptxt) + '">' + inline(ptxt) + '</p>');
     }
     return out.join('');
   }
@@ -288,7 +302,7 @@
 
     if (l.hot && l.hot.length) {
       html += '<section class="block"><h2>Hot points</h2><ul class="hot">' +
-        l.hot.map(function (h) { return '<li dir="auto">' + rich(h) + '</li>'; }).join('') + '</ul></section>';
+        l.hot.map(function (h) { return '<li dir="' + dirAttr(h) + '">' + rich(h) + '</li>'; }).join('') + '</ul></section>';
     }
     if (l.notesMd) {
       html += '<section class="block"><h2>Notes</h2><div class="notes" dir="auto">' + mdToHtml(l.notesMd) + '</div></section>';
