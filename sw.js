@@ -1,5 +1,5 @@
 /* Exam hub service worker — bump VERSION on every release */
-const VERSION = 'exam-v6';
+const VERSION = 'exam-v7';
 const CACHE = VERSION;
 
 const ASSETS = [
